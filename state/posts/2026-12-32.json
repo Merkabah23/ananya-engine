@@ -1,6 +1,6 @@
 {
  "id": "2026-12-32",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-07T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -60,6 +60,300 @@
    "format_fit": "carousel"
   }
  },
- "history": [],
- "updated_at": "2026-11-25T14:18:58.689991+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "problems": [
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "The rhythm note is settled. Slides 3, 6 and 7 now put a long, concrete sentence next to a short punch, and slide 5 stands as one short line. Keep the edited lines exactly as they are.",
+     "slide 5: \"Because a reel can't be traced to a sale.\" is slightly stronger than the source. The marketers say tracing a reel to a sale is \"incredibly difficult\" and \"tricky\", not impossible. Keep it as his opinion but make it match the source: \"Because nobody can trace a reel to a sale.\" or \"Because no one can prove which reel sold the cream.\" Change only this line.",
+     "slide 4: the Storyboard18 fragments are a summary, not verbatim quotes. Before publishing, check that the page says brands ask for extra posts after an underperforming deal (not only that creators offer them). If the page frames it as creators offering, change \"brands ask for extra posts\" to \"extra posts get added\". The point stays the same."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "The fifth story isn't love. The first four didn't move enough tubes.",
+      "why": "engineered rhetoric, 'not love' reframe repeated from slide 1",
+      "try": "By the fifth story, she isn't recommending anything. The brand is making up for four that didn't move enough tubes."
+     },
+     {
+      "where": "slide 4",
+      "line": "Storyboard18 reported last month that influencer fees aren't falling. When a deal underperforms, brands ask for extra posts.",
+      "why": "stiff written word, 'underperforms'",
+      "try": "Storyboard18 reported last month that influencer fees aren't falling. When a deal flops, brands just ask for extra posts."
+     }
+    ],
+    "best": "Sunday, the discount code that \"ends at midnight.\" It's back on Monday."
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Not Varun (slide 8): 'The fifth story isn't love. The first four didn't move enough tubes.' reads as engineered rhetoric, 'not love' reframe repeated from slide 1. Say it the way he would, e.g. 'By the fifth story, she isn't recommending anything. The brand is making up for four that didn't move enough tubes.' (his register, your words, same facts).",
+    "Not Varun (slide 4): 'Storyboard18 reported last month that influencer fees aren't falling. When a deal underperforms, brands ask for extra posts.' reads as stiff written word, 'underperforms'. Say it the way he would, e.g. 'Storyboard18 reported last month that influencer fees aren't falling. When a deal flops, brands just ask for extra posts.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both notes from the last draft are fixed. Slide 8 now reads 'By story five, she isn't recommending anything. She's making up for four that didn't move enough tubes.' The 'not love' reframe no longer repeats slide 1. Slide 4 now reads 'When a deal flops, brands just ask for more posts.' It is plain and spoken, and it matches the source's meaning. No new hard failures came from these edits.",
+     "Optional polish, not blocking: slide 4's 'brands just ask for more posts' now nearly echoes slide 2's 'When posts don't sell, they ask for more.' To keep slide 4 working as the receipt and not a repeat, end it on the fee instead. For example: 'Storyboard18 reported last month that influencer fees aren't falling. A deal flops, the posts go up, the price doesn't.' Same facts, same source."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Sunday, the discount code that \"ends at midnight.\" It's back on Monday."
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "When a creator keeps posting the same product over and over, it usually means the brand's deal isn't selling, and brands ask for more posts instead of dropping the creator because sales from influencer posts can't be tracked.",
+    "reason": "A reel can't be traced to a sale, so brands and creators settle for showing posts as proof of effort instead of results.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "Day-by-day scene with 'her shelf' and 'she' appears suddenly; unclear who she is until later"
+     },
+     {
+      "slide": 4,
+      "why": "Storyboard18 report dropped in out of nowhere; had to re-read 'fee stays where it was' to link it to the previous slide"
+     },
+     {
+      "slide": 5,
+      "why": "'Because' answers a question never asked; had to guess it explains why brands can't judge results"
+     },
+     {
+      "slide": 6,
+      "why": "Sudden switch to 'you' and a Nykaa sale banner; took a moment to see it's about not knowing which ad caused a sale"
+     },
+     {
+      "slide": 7,
+      "why": "'Both sides' and 'proof of effort' are abstract; brand manager and boss appear suddenly"
+     }
+    ],
+    "ideas": [
+     "Repeated posts of one product signal a failed deal, not love, because sales can't be traced to a reel so brands pay for posts and ask for more"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'When a creator keeps posting the same product over and over, it usually means the brand's deal isn't selling, and brands ask for more posts instead of dropping the creator because sales from influencer posts can't be tracked.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear: a first-time reader took the reason as 'A reel can't be traced to a sale, so brands and creators settle for showing posts as proof of effort instead of results.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear (slide 3): a first-time reader got lost here: Day-by-day scene with 'her shelf' and 'she' appears suddenly; unclear who she is until later. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 4): a first-time reader got lost here: Storyboard18 report dropped in out of nowhere; had to re-read 'fee stays where it was' to link it to the previous slide. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: 'Because' answers a question never asked; had to guess it explains why brands can't judge results. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: Sudden switch to 'you' and a Nykaa sale banner; took a moment to see it's about not knowing which ad caused a sale. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Slide 2: the cover/slide 2 repeat note is the only open writing-rule issue. \"A weak deal gets more posts at the same price.\" says the cover's fact again. Swap it for the reader's version of the turn: \"Brands rarely drop a creator for a weak deal. They ask her to post more.\" The previous notes are settled. The take is plain on the cover. Slide 3 now introduces 'a creator you follow'. The Storyboard18 line now follows the overtime punch. Slide 6 states the because once, from the reader's side.",
+     "Slide 6: \"You bought the cream after her story\" assumes every reader bought it, which jars on a first read. Make it conditional: \"Say you bought the cream. Was it her story or a Nykaa sale banner? Even you can't say.\"",
+     "Slide 9: the slide counts \"stories\" and then says \"One post\" and \"Five posts\". Keep one word so the test is clean to repeat: \"One story means the brand paid. Five stories means the brand is still collecting.\"",
+     "Slide 3: every detail here is something you see. One beat beyond sight would land the scene, using only what's already in it. For example, the tap of the screen as you skip her story to the next one, and the cream is there again."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Slide 2: the cover/slide 2 repeat note is the only open writing-rule issue. \"A weak deal gets more posts at the same price.\" says the cover's fact again. Swap it for the reader's version of the turn: \"Brands rarely drop a creator for a weak deal. They ask her to post more.\" The previous notes are settled. The take is plain on the cover. Slide 3 now introduces 'a creator you follow'. The Storyboard18 line now follows the overtime punch. Slide 6 states the because once, from the reader's side.",
+    "Slide 6: \"You bought the cream after her story\" assumes every reader bought it, which jars on a first read. Make it conditional: \"Say you bought the cream. Was it her story or a Nykaa sale banner? Even you can't say.\"",
+    "Slide 9: the slide counts \"stories\" and then says \"One post\" and \"Five posts\". Keep one word so the test is clean to repeat: \"One story means the brand paid. Five stories means the brand is still collecting.\"",
+    "Slide 3: every detail here is something you see. One beat beyond sight would land the scene, using only what's already in it. For example, the tap of the screen as you skip her story to the next one, and the cream is there again."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-01T22:38:36.187328+00:00",
+ "sources": [
+  {
+   "url": "https://www.storyboard18.com/brand-marketing/influencer-fees-arent-falling-but-brands-are-demanding-more-for-their-money-115187.htm",
+   "fact": "Storyboard18 reports that India's influencer market is entering 'pricing rationalisation', yet fees are not falling. Brands ask for more deliverables, such as extra posts or extended campaigns, when a collaboration underperforms.",
+   "stance": "Supports the behaviour: fees hold and extra posts are added after an underperforming collaboration. It does not say why. The page ties negotiations to engagement quality and campaign performance, and does not blame an inability to measure. It also frames the extra posts as brands asking for more value, not as creators protecting their rate. The post's reason (bosses need proof, creators guard their rate) is the editorial's own inference.",
+   "excerpt": "The shift \"is not necessarily translating into lower commercial fees.\" The industry is \"entering a phase of pricing rationalisation.\" Creators are \"expected to deliver more value for the same price,\" with add-ons such as \"additional posts, extended campaign participation or supplementary content,\" which may be offered \"when an initial collaboration does not perform as expected.\" Negotiations extend beyond follower counts to \"engagement quality, audience relevance and campaign performance.\" [These are quoted fragments from the fetched page summary, not a full verbatim passage. Check them against the page before publishing.]",
+   "date": "2026-11-20"
+  },
+  {
+   "url": "https://www.storyboard18.com/how-it-works/influencer-marketing-booms-but-brands-still-flying-blind-66743.htm",
+   "fact": "Brand marketers at Dabur, Ferrero India and GCPL say influencer marketing still has no standard way to measure returns, and that pricing is opaque and inconsistent.",
+   "stance": "Supports the measurement half of the claim: brands cannot reliably measure what they buy. It does not discuss extra posts, and it does not say why fees stay flat. It is also from 2025, so it is background, not evidence of the 2026 behaviour.",
+   "excerpt": "Dabur's Jasleen Kaur Kohli said: \"There's still no common denominator.\" She added that \"Each platform operates in silos, making attribution, standard pricing, and ROI tracking incredibly difficult.\" Ferrero India's Zoher Kapuswala said \"isolating the impact of influencer content from other ongoing marketing is tricky.\" Kohli says rates are \"varying wildly across similar creators.\" [These are quoted fragments from the fetched page summary, not a full verbatim passage. Check them against the page before publishing.]",
+   "date": "2025-05-22"
+  },
+  {
+   "url": "https://www.storyboard18.com/influencer-marketing/influencers-with-1-3-million-followers-face-15-20-fee-cuts-as-brands-question-reach-premium-112150.htm",
+   "fact": "Storyboard18 reports that fees for influencers with 1–3 million followers are being cut by about 15–20%, or shifted to performance-linked deals, as brands question the premium on reach.",
+   "stance": "Contradicts the 'fees don't fall' claim in part: some mid-tier fees are reportedly falling, and the cut figure comes from agency executives' estimates, not a dataset. Top creators still command a premium. It does not mention extra posts. I did not open this page. The detail comes from a search summary and a secondary report (Lapaas Voice, 2026-10-08), so the date and excerpt below are unverified.",
+   "excerpt": "Fees for influencers in this segment are being cut by around 15–20% as marketers scrutinise actual reach, engagement and campaign outcomes more closely. [This is a Lapaas Voice paraphrase of the Storyboard18 report, not a verbatim quote from the Storyboard18 page.]",
+   "date": "2026-10-08"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "When a brand deal flops, the fee stays and [the posts multiply]",
+   "sub": "That fourth story about the same cream isn't love."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "When a brand deal flops, the creator's fee doesn't drop. The posts multiply.\nSwipe to read →"
+    ],
+    "why_swipe": "Why would a flop mean more posts instead of a smaller cheque?"
+   },
+   {
+    "paragraphs": [
+     "We assume brands pay for results and drop creators who don't deliver.",
+     "A weak deal gets more posts at the same price."
+    ],
+    "why_swipe": "What does that look like on my own phone?"
+   },
+   {
+    "paragraphs": [
+     "Take a creator you follow. Monday she unboxes a face cream. Wednesday it's on her shelf. Friday it's in a \"get ready with me.\""
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Sunday, the discount code that \"ends at midnight.\" It's back on Monday."
+    ],
+    "why_swipe": "So is she just a big fan of the cream?"
+   },
+   {
+    "paragraphs": [
+     "That isn't a fan. That's a deal running into overtime.",
+     "Storyboard18 reported last month that influencer fees aren't falling. When a deal underperforms, brands ask for extra posts instead."
+    ],
+    "why_swipe": "Why not just pay her less for a bad result?"
+   },
+   {
+    "paragraphs": [
+     "Paying less needs proof the posts failed. There is none.",
+     "You bought the cream after her story, or after a Nykaa sale banner, and even you can't say which."
+    ],
+    "why_swipe": "Then who gains from all the extra posts?"
+   },
+   {
+    "paragraphs": [
+     "So both sides settle for proof of effort.",
+     "The brand manager gets story screenshots to show the boss. The creator's rate card stays untouched."
+    ],
+    "why_swipe": "Does that make the creator a liar?"
+   },
+   {
+    "paragraphs": [
+     "It's not lying. The creator probably does use the cream.",
+     "By story five, she's making up for four that didn't move enough tubes."
+    ],
+    "why_swipe": "How do I read it next time?"
+   },
+   {
+    "paragraphs": [
+     "So count the stories.\nOne post means the brand paid.\nFive posts means the brand is still collecting."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Come back to this the next time one product fills a creator's stories all week.",
+   "send": "Send to the friend who thinks every creator genuinely loves what they're promoting.",
+   "promise": "How brands really sell to you."
+  },
+  "alt_text": "An eight-slide text post. It argues that when a brand deal with a creator flops, the creator's fee doesn't drop; the posts multiply instead. A creator you follow posts the same face cream on Monday, Wednesday, Friday and Sunday, with a discount code that 'ends at midnight' and comes back. Storyboard18 reported that influencer fees aren't falling and that brands ask for extra posts when a deal underperforms. Paying less would need proof the posts failed, and there is none: even you can't say whether you bought the cream because of her story or a Nykaa sale banner. So both sides settle for proof of effort: screenshots for the brand manager's boss, an untouched rate card for the creator. By the fifth story, the creator is making up for four that didn't sell enough. It ends: one post means the brand paid, five posts means the brand is still collecting.",
+  "claims": [
+   {
+    "text": "Storyboard18 reported that influencer fees aren't falling; when a deal underperforms, brands ask for extra posts or a longer campaign instead.",
+    "source_url": "https://www.storyboard18.com/brand-marketing/influencer-fees-arent-falling-but-brands-are-demanding-more-for-their-money-115187.htm"
+   },
+   {
+    "text": "Published last month (20 November 2026, relative to 1 December 2026).",
+    "source_url": "https://www.storyboard18.com/brand-marketing/influencer-fees-arent-falling-but-brands-are-demanding-more-for-their-money-115187.htm"
+   },
+   {
+    "text": "There's no proof of what a creator's posts sold (opinion, backed by marketers saying influencer marketing has no standard way to measure returns and that attribution is difficult).",
+    "source_url": "https://www.storyboard18.com/how-it-works/influencer-marketing-booms-but-brands-still-flying-blind-66743.htm"
+   }
+  ]
+ }
 }

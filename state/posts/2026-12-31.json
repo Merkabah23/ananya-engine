@@ -1,6 +1,6 @@
 {
  "id": "2026-12-31",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-05T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -75,6 +75,422 @@
    "format_fit": "single"
   }
  },
- "history": [],
- "updated_at": "2026-11-25T14:18:58.622136+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "11. 'I' in a post the topic marks as pure observation (lived is false). Slide 8: \"I don't think it's foolish.\""
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 3,
+     "eq": 3,
+     "iq": 3,
+     "story": 3,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 8: \"I don't think it's foolish.\" breaks the no-'I' rule for an observation post, and it is also a hedge. Say it straight, for example \"It isn't foolish. Nobody can test every sip in a country this big.\" Keep \"But a familiar label is doing a lab report's job.\" because it is the best line in the post.",
+     "slides 2-4: three news slides in a row read like a recap before the reader is shown anything they live. Merge them into two slides and lead with the irony, not the date. Use the detail the source gives: about 1,155 food safety officials sat at that Ghaziabad training with Bisleri bottles on the tables. That number is the receipt that makes the point bigger. Also fix \"its own training\": 'its' could mean Bisleri. Write \"FSSAI's own training\". Keep Bisleri's one-batch, five-of-six reply as a single concession line, not a full slide.",
+     "slide 5: the strongest insider detail is buried. You ask for \"ek Bisleri\" and take whatever is in the fridge, so you aren't even checking the brand. You trust the seal and the shape of the bottle. Say that out loud as the turn, one step past \"we trust the brand\". It is what the topic means by \"a sealed bottle feels safe because it is everywhere\". This is the slide that should make the reader see it differently. Keep the seal-crack sound.",
+     "slide 7: the 'because' needs the brand's side, not just the regulator's absence. Being on the wedding counter, the train berth and the dhaba fridge is itself the brand's work, and the regulator's work is invisible by design (the topic's mechanism). Show who gains in plain words. Swap \"It never gets loyalty\" for a sharper line about the regulator only ever arriving with bad news. Don't claim any spend figure or a deliberate plan.",
+     "slides 6 and 9: \"Trust in India comes from repetition, not proof\" and \"that isn't proof. That's their best ad\" use the same 'not X, Y' move twice, which flattens the close. Rewrite slide 6 as a plain observation, for example \"You've held that bottle a thousand times. That is the whole test.\" Then slide 9's \"That's their best ad\" lands alone as the line people repeat."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "11. 'I' in a post the topic marks as pure observation (lived is false). Slide 8: \"I don't think it's foolish.\"",
+    "slide 8: \"I don't think it's foolish.\" breaks the no-'I' rule for an observation post, and it is also a hedge. Say it straight, for example \"It isn't foolish. Nobody can test every sip in a country this big.\" Keep \"But a familiar label is doing a lab report's job.\" because it is the best line in the post.",
+    "slides 2-4: three news slides in a row read like a recap before the reader is shown anything they live. Merge them into two slides and lead with the irony, not the date. Use the detail the source gives: about 1,155 food safety officials sat at that Ghaziabad training with Bisleri bottles on the tables. That number is the receipt that makes the point bigger. Also fix \"its own training\": 'its' could mean Bisleri. Write \"FSSAI's own training\". Keep Bisleri's one-batch, five-of-six reply as a single concession line, not a full slide.",
+    "slide 5: the strongest insider detail is buried. You ask for \"ek Bisleri\" and take whatever is in the fridge, so you aren't even checking the brand. You trust the seal and the shape of the bottle. Say that out loud as the turn, one step past \"we trust the brand\". It is what the topic means by \"a sealed bottle feels safe because it is everywhere\". This is the slide that should make the reader see it differently. Keep the seal-crack sound.",
+    "slide 7: the 'because' needs the brand's side, not just the regulator's absence. Being on the wedding counter, the train berth and the dhaba fridge is itself the brand's work, and the regulator's work is invisible by design (the topic's mechanism). Show who gains in plain words. Swap \"It never gets loyalty\" for a sharper line about the regulator only ever arriving with bad news. Don't claim any spend figure or a deliberate plan.",
+    "slides 6 and 9: \"Trust in India comes from repetition, not proof\" and \"that isn't proof. That's their best ad\" use the same 'not X, Y' move twice, which flattens the close. Rewrite slide 6 as a plain observation, for example \"You've held that bottle a thousand times. That is the whole test.\" Then slide 9's \"That's their best ad\" lands alone as the line people repeat."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": false,
+    "violations": [
+     "7. Dead slide created by the edit, slide 6: \"You have never read a water test result in your life. / That's all the proof you've ever asked for.\" Slide 5 already lands the same beat (\"That's your lab test.\"), and slide 8 says it a third time (\"a familiar label is doing a lab report's job\"). The second line also doesn't parse: \"that\" seems to point at never reading a result, so the reader has to re-read it. That makes it a repeat and a muddle, not a new beat."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 3,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 3,
+     "informative": 4
+    },
+    "notes": [
+     "slides 5-6: cut slide 6. Fold its one good fact into slide 5 so the 'lab test' idea appears once before slide 8 pays it off. For example: \"You hear the seal crack and you drink. You've never read a water test result in your life. That crack is your lab test.\" This also restores the seal-crack sound from the last note, which this draft dropped.",
+     "slide 4: say the turn out loud, as the last note asked. Right now the slide stops at the fridge and hands the point to a vague why_swipe (\"what happens next?\"). Add one line, for example: \"Half the time it isn't even Bisleri. You never check.\" This is the step past 'we trust the brand' that makes the reader see it differently: they trust the seal and the shape, not even the name.",
+     "slide 3: keep this as the single concession the earlier note asked for. Tighten the second line so it is about us, not the reply: \"Most of us never waited for that reply. We just kept drinking.\" is fine; just drop \"But\" so the slide reads as a fact followed by a plain observation, not an argument with Bisleri.",
+     "slide 9: keep it exactly as is. \"That isn't proof. That's their best ad.\" now lands alone as the line people repeat. Once slide 6 is cut, check that slide 8's \"a familiar label is doing a lab report's job\" is the only other lab-report line before it."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "cut_slides": [
+    6
+   ],
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Settled: the 'I' is gone (slide 7 now reads \"It isn't foolish.\"), the news slides are merged and lead with the irony, \"FSSAI's own training\" is fixed, the brand-side 'because' is on slide 6, slide 5 no longer reuses the 'not X, Y' move, so \"That's their best ad\" lands alone, and the muddled slide is cut.",
+     "slide 4: \"You ask for \\\"ek Bisleri\\\" at a dhaba and take whatever's in the fridge.\" The turn is still implied, not said. A first-time reader may not see that the bottle often isn't Bisleri. Add one short line that says it, for example \"Half the time it isn't even Bisleri. You don't check.\" Then slide 5's seal-and-shape line becomes the step past 'we trust the brand' that the last notes asked for.",
+     "slide 5: the seal-crack sound the last notes asked you to keep has been dropped, and the post now has no detail beyond sight. Put it back here, for example \"You hear the seal crack and you trust it. That's your lab test.\"",
+     "slide 7: \"But a familiar label is doing a lab report's job.\" Keep the line, but slides 4-5 just showed that we don't even read the label. Swap \"label\" for \"bottle\" so the line agrees with the turn: \"But a familiar bottle is doing a lab report's job.\""
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "The brand sits on the wedding counter and the dhaba fridge. Being everywhere is its work. The regulator's work is invisible by design. It shows up with bad news.",
+      "why": "engineered mirrored pair, stiff essay words ('its work', 'invisible by design')",
+      "try": "Bisleri is on every wedding counter and in every dhaba fridge. That's the whole job. The regulator? You only hear from it when something's gone wrong."
+     },
+     {
+      "where": "slide 8",
+      "line": "Ask yourself why you trust your water brand.",
+      "why": "coach voice, an instruction he wouldn't give",
+      "try": "So why do you trust your water brand? If it's \"because it's always there\", that's not proof. That's their best ad."
+     },
+     {
+      "where": "slide 4",
+      "line": "You ask for \"ek Bisleri\" at a dhaba and take whatever's in the fridge.",
+      "why": "scene with no reframe, the point never lands",
+      "try": "You ask for \"ek Bisleri\" at a dhaba and take whatever's in the fridge. At that point Bisleri isn't a brand. It's just the word for water."
+     }
+    ],
+    "best": "You trust a seal and a familiar shape. That's your lab test."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 6): 'The brand sits on the wedding counter and the dhaba fridge. Being everywhere is its work. The regulator's work is invisible by design. It shows up with bad news.' reads as engineered mirrored pair, stiff essay words ('its work', 'invisible by design'). Say it the way he would, e.g. 'Bisleri is on every wedding counter and in every dhaba fridge. That's the whole job. The regulator? You only hear from it when something's gone wrong.' (his register, your words, same facts).",
+    "Not Varun (slide 8): 'Ask yourself why you trust your water brand.' reads as coach voice, an instruction he wouldn't give. Say it the way he would, e.g. 'So why do you trust your water brand? If it's \"because it's always there\", that's not proof. That's their best ad.' (his register, your words, same facts).",
+    "Not Varun (slide 4): 'You ask for \"ek Bisleri\" at a dhaba and take whatever's in the fridge.' reads as scene with no reframe, the point never lands. Say it the way he would, e.g. 'You ask for \"ek Bisleri\" at a dhaba and take whatever's in the fridge. At that point Bisleri isn't a brand. It's just the word for water.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 6: 'Bisleri is on every wedding counter and in every dhaba fridge.' The dhaba fridge was already the image on slide 4, so the new line repeats it. Swap it for another place every reader has seen the bottle, for example 'on every wedding counter and every office meeting table'. That gives slide 6 a fresh example and still points back to the bottles on FSSAI's own tables.",
+     "Earlier notes settled: slide 4 now lands the reframe ('It's just our word for water'). Slide 6 drops the mirrored pair and reads in his voice. Slide 8 is a question with a sting instead of an instruction. Keep these lines as they are."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Bisleri bottles were on the tables."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "We trust familiar brands like Bisleri out of habit and because they're everywhere, not because anyone has proven the water is safe, even when the food regulator is going after them.",
+    "reason": "Because the brand is always visible and the regulator is invisible until something goes wrong, so familiarity stands in for proof of safety.",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "Link between the Ghaziabad training and the Bisleri prosecution is unclear; why do the bottles on tables matter?"
+     },
+     {
+      "slide": 3,
+      "why": "'Most of us never waited for that reply' comes from nowhere; I wasn't told people knew about the case"
+     },
+     {
+      "slide": 5,
+      "why": "Very short, 'that's your lab test' feels abrupt and disconnected from the dhaba slide before"
+     },
+     {
+      "slide": 7,
+      "why": "Answers an objection ('it's foolish') I never raised; slightly repetitive of slide 5"
+     }
+    ],
+    "ideas": [
+     "We trust familiar water brands over regulators, and familiarity isn't proof of safety"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 2): a first-time reader got lost here: Link between the Ghaziabad training and the Bisleri prosecution is unclear; why do the bottles on tables matter?. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 3): a first-time reader got lost here: 'Most of us never waited for that reply' comes from nowhere; I wasn't told people knew about the case. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: Very short, 'that's your lab test' feels abrupt and disconnected from the dhaba slide before. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: Answers an objection ('it's foolish') I never raised; slightly repetitive of slide 5. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 7: the second line repeats slide 5. \"The bottle in front of us is all we check\" (slide 5) and \"A seal that clicks open and a label we know. That's our whole lab test.\" (slide 7) make the same point twice. Keep the sensory line on slide 7, because the click of the seal is the post's one non-visual detail. Cut slide 5's second sentence to something that leads into the dhaba, e.g. \"We just pick the bottle we already know.\"",
+     "slide 4: this gives only Bisleri's side. The sources also say a referral lab flagged a separate problem (PAHs), and that finding is why FSSAI called the sample unsafe. To stay fair to both the brand and the regulator, add one plain line: \"FSSAI's own referral lab flagged a different problem in the same sample.\" This also answers slide 3's why_swipe (\"who was right?\") with \"both sides have a lab report\", which sets up slide 5's \"we'll never read either\".",
+     "slide 2: drop the long \"1,155 food safety officials in Ghaziabad\" clause into a shorter rhythm so the slide reads in one pass. For example: \"FSSAI moved to prosecute Bisleri over a failed water sample. Days later, it trained 1,155 of its own food safety officials.\" Ghaziabad can go, because the city adds nothing for most readers.",
+     "alt_text: it says \"A seven-slide text post\" but the post has nine slides. Fix the count."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "slide 7: the second line repeats slide 5. \"The bottle in front of us is all we check\" (slide 5) and \"A seal that clicks open and a label we know. That's our whole lab test.\" (slide 7) make the same point twice. Keep the sensory line on slide 7, because the click of the seal is the post's one non-visual detail. Cut slide 5's second sentence to something that leads into the dhaba, e.g. \"We just pick the bottle we already know.\"",
+    "slide 4: this gives only Bisleri's side. The sources also say a referral lab flagged a separate problem (PAHs), and that finding is why FSSAI called the sample unsafe. To stay fair to both the brand and the regulator, add one plain line: \"FSSAI's own referral lab flagged a different problem in the same sample.\" This also answers slide 3's why_swipe (\"who was right?\") with \"both sides have a lab report\", which sets up slide 5's \"we'll never read either\".",
+    "slide 2: drop the long \"1,155 food safety officials in Ghaziabad\" clause into a shorter rhythm so the slide reads in one pass. For example: \"FSSAI moved to prosecute Bisleri over a failed water sample. Days later, it trained 1,155 of its own food safety officials.\" Ghaziabad can go, because the city adds nothing for most readers.",
+    "alt_text: it says \"A seven-slide text post\" but the post has nine slides. Fix the count."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All four notes from the last round are settled. Slide 2 now reads in one pass. Slide 4 gives both sides' lab results. Slide 5 now ends on \"We just pick the bottle we already know\" and no longer repeats slide 7's seal-and-label line. The alt_text count is now nine.",
+     "slide 4 (optional polish, not a failure): \"But FSSAI's own referral lab flagged a different problem.\" leaves a first-time reader asking \"different from what?\" Adding \"in the same sample\" back makes it plain that both labs looked at one bottle: \"But FSSAI's own referral lab flagged a different problem in the same sample.\" It is still under 22 words, and it matches the claims entry."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "Most of us will never read either lab report, not the one Bisleri points to and not the one FSSAI relies on. We just pick the bottle we already know.",
+      "why": "over-explained, stiff mirrored clause",
+      "try": "Be honest, none of us is reading either lab report. We just grab the bottle we already know."
+     },
+     {
+      "where": "slide 9",
+      "line": "So why do you trust your water brand?\nIf it's \"because it's always there\", that's not proof. That's their best ad.",
+      "why": "coach-style question to reader, repeats the Not X. Y. move from slide 6",
+      "try": "And if the only reason you trust your water brand is \"it's always there\"?\nThat's just their best ad doing its job."
+     },
+     {
+      "where": "end.send",
+      "line": "Send to the friend who refuses any water that isn't their one brand.",
+      "why": "stiff, written phrasing",
+      "try": "Send this to the friend who won't drink water unless the label says Bisleri."
+     }
+    ],
+    "best": "Bisleri isn't a brand anymore. It's our word for water."
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Not Varun (slide 5): 'Most of us will never read either lab report, not the one Bisleri points to and not the one FSSAI relies on. We just pick the bottle we already know.' reads as over-explained, stiff mirrored clause. Say it the way he would, e.g. 'Be honest, none of us is reading either lab report. We just grab the bottle we already know.' (his register, your words, same facts).",
+    "Not Varun (slide 9): 'So why do you trust your water brand?\nIf it's \"because it's always there\", that's not proof. That's their best ad.' reads as coach-style question to reader, repeats the Not X. Y. move from slide 6. Say it the way he would, e.g. 'And if the only reason you trust your water brand is \"it's always there\"?\nThat's just their best ad doing its job.' (his register, your words, same facts).",
+    "Not Varun (end.send): 'Send to the friend who refuses any water that isn't their one brand.' reads as stiff, written phrasing. Say it the way he would, e.g. 'Send this to the friend who won't drink water unless the label says Bisleri.' (his register, your words, same facts)."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-01T22:38:36.102632+00:00",
+ "sources": [
+  {
+   "url": "https://www.freepressjournal.in/viral/fssai-faces-criticism-over-bisleri-bottles-seen-at-food-safety-training-after-announcing-prosecution-against-the-brand",
+   "fact": "Photos from an FSSAI training at NTCFSS Ghaziabad, attended by 1,155 food safety officials, showed Bisleri bottles on the tables days after FSSAI announced prosecution of Bisleri, and some social media users said they trusted Bisleri more than the regulator.",
+   "stance": "Weakly supports. Some commenters said they trust the brand more than the regulator, which fits the claim. But these are anecdotal social media comments. The page has no survey data and says nothing about habit or about a bottle outweighing a lab report, so the 'habit versus only-when-things-go-wrong' reasoning is the post's own interpretation.",
+   "excerpt": "\"The training was organised at NTCFSS, Ghaziabad\" ... \"1,155 food safety officials from Central and State food safety authorities\" ... \"Bisleri water bottles placed on the tables in front of participants.\" ... \"A plastic Bisleri bottle sitting proudly on FSSAI's own table.\" ... \"Why are you using Bisleri here? We trust bisleri more than you and your officers.\" ... \"1,155 food safety officials and Bisleri on the table. That says a lot honestly.\"",
+   "date": "2026-11-25"
+  },
+  {
+   "url": "https://theprint.in/economy/fssai-files-case-against-bisleris-goa-official-over-alleged-failed-samples-of-drinking-water/3113643/",
+   "fact": "FSSAI filed a criminal case against a Bisleri International official in a Goa court after one of six samples from the Goa plant failed the bromate limit (12 vs 10 µg/L). Bisleri says the other five passed, and a referral lab found bromate within limits but flagged PAHs, which led FSSAI to declare the sample unsafe.",
+   "stance": "Neutral on the post's reason. It covers the prosecution and the lab dispute, not public trust. It does complicate the lab-report half of the claim: the regulator's and the company's lab results conflict, and the referral lab's PAH finding is a separate ground for the unsafe verdict.",
+   "excerpt": "FSSAI \"filed a criminal case against a Bisleri International official before a Goa district court\" ... sample \"found non-compliant with the prescribed bromate limits and declared unsafe under the FSS Act, 2006.\" ... FSSAI collected six samples from its Goa facility on September 30, 2025; \"five samples met all applicable standards.\" ... The sixth sample \"recorded a bromate level of 12 micrograms per litre, against the prescribed limit of 10 micrograms per litre.\" ... The referral lab \"found bromate in the sample within the prescribed limit\" but also \"separately flagged polynuclear aromatic hydrocarbons (PAHs) in the sample.\"",
+   "date": "2026-11-30"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "We trust the [bottle we see daily] more than the regulator",
+   "sub": "Even when the regulator has just taken that brand to court."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "We trust the bottle we see every day more than the regulator we never see.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "What happened that proves it?"
+   },
+   {
+    "paragraphs": [
+     "FSSAI moved to prosecute Bisleri over a failed water sample. Days later, it trained 1,155 food safety officials."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "The water on their tables was Bisleri."
+    ],
+    "why_swipe": "So who was right about the water?"
+   },
+   {
+    "paragraphs": [
+     "Bisleri says it was one batch from its Goa plant, and five of six samples passed.",
+     "But FSSAI's own referral lab flagged a different problem."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Most of us will never read either lab report, not the one Bisleri points to and not the one FSSAI relies on. We just pick the bottle we already know."
+    ],
+    "why_swipe": "So what do we actually check?"
+   },
+   {
+    "paragraphs": [
+     "You ask for \"ek Bisleri\" at a dhaba and take whatever's in the fridge.",
+     "Bisleri isn't a brand anymore. It's our word for water."
+    ],
+    "why_swipe": "So what are we actually trusting?"
+   },
+   {
+    "paragraphs": [
+     "Once a brand becomes the word, nobody checks what's inside.",
+     "A seal that clicks open and a label we know. That's our whole lab test."
+    ],
+    "why_swipe": "So how does a brand earn that kind of trust?"
+   },
+   {
+    "paragraphs": [
+     "Bisleri is on every wedding counter and in every dhaba fridge. Showing up is the whole job.",
+     "The regulator? You only hear from it when something has gone wrong."
+    ],
+    "why_swipe": "So what's your own reason for trusting it?"
+   },
+   {
+    "paragraphs": [
+     "So why do you trust your water brand?",
+     "If it's \"because it's always there\", that's not proof. That's their best ad."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again the next time you say \"only this brand\" at a counter.",
+   "send": "Send to the friend who refuses any water that isn't their one brand.",
+   "promise": "How brands earn trust in India."
+  },
+  "alt_text": "A nine-slide text post on a plain card. It argues that Indians trust the bottle they see every day more than the regulator they never see. It notes that FSSAI moved to prosecute Bisleri over a failed water sample, and days later trained 1,155 food safety officials, with Bisleri water on their tables. It gives Bisleri's reply that one Goa batch was involved and five of six samples passed, and adds that FSSAI's own referral lab flagged a different problem in the same sample. Most of us will never read either lab report; we just pick the bottle we already know. It points out that people ask for 'ek Bisleri' at a dhaba and take whatever is in the fridge, so the brand name has become the word for water. Once a brand becomes the word, nobody checks what's inside: a seal that clicks open and a familiar label are our whole lab test. It says Bisleri's job is to show up everywhere, while we only hear from the regulator when something has gone wrong. It ends by asking why you trust your water brand: if it's because it's always there, that's not proof, that's their best ad.",
+  "claims": [
+   {
+    "text": "FSSAI moved to prosecute Bisleri over a failed water sample.",
+    "source_url": "topic"
+   },
+   {
+    "text": "Days later, FSSAI trained 1,155 food safety officials, and Bisleri bottles were on the tables.",
+    "source_url": "https://www.freepressjournal.in/viral/fssai-faces-criticism-over-bisleri-bottles-seen-at-food-safety-training-after-announcing-prosecution-against-the-brand"
+   },
+   {
+    "text": "Bisleri says it was one batch from its Goa plant, and five of six samples passed.",
+    "source_url": "topic"
+   },
+   {
+    "text": "FSSAI's referral lab flagged a different problem (PAHs) in the same sample.",
+    "source_url": "https://theprint.in/economy/fssai-files-case-against-bisleris-goa-official-over-alleged-failed-samples-of-drinking-water/3113643/"
+   }
+  ]
+ }
 }
