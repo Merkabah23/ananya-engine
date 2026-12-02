@@ -1,6 +1,6 @@
 {
  "id": "2026-12-39",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-05T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,540 @@
     "because": 4
    },
    "format_fit": "carousel"
-  }
+  },
+  "shape": "numbers"
  },
- "history": [],
- "updated_at": "2026-12-02T11:07:36.336070+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "4. No payoff for its shape (numbers): the post's only number is \"That's nine years of posters made to fit you.\" (slide 4). It is a date subtraction, not a number that sounds wrong. It never reaches the reader's life, and the close is a test (\"Tonight, open your home screen next to a friend's\") instead of the number turned into the reader's own years or shows.",
+     "19. Off-shape: slide 1 uses the reveal-only \"it isn't X, it's really Y\" turn (\"you didn't really pick that show. The app picked its poster for you first.\"). Slides 2-3 build a reveal scene. A numbers post should open on the surprising number and stay curious and sharp, not unveil a twist.",
+     "7. Dead slide: slide 6 (\"An image that pulls one person in can leave another cold. So the app predicts which image works on you.\") repeats what slides 4 and 5 already showed: artwork picked per person from viewing history. It adds no new example, consequence or turn."
+    ],
+    "scores": {
+     "hook": 3,
+     "relatable": 3,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 3,
+     "voice": 3,
+     "eq": 3,
+     "iq": 4,
+     "story": 3,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Shape fix (slides 1, 4, 9): make the sourced 2017 date the number that carries the post, and turn it into the reader's life. Open on it as a claim, e.g. \"Netflix has been picking a different poster for you since 2017.\" Then cash it in at the close: for a 24-32 reader, that is every show they have called 'their type' since college or their first job. Keep the friend's-screen test as part of that close, not as a separate ending, so there is one landing.",
+     "Slide 1: drop \"Swipe to read →\". It is filler on the cover. Also replace the \"you didn't pick it, the app did\" reveal frame with the number-led hook above. Slide 2 then shouldn't open with \"So\", since nothing comes before it to pick up from. Start straight on the friend's line about the series being a love story.",
+     "Slide 4: \"posters made to fit you\" overstates the mechanism. Both sources say artwork is picked for each member from a set of existing images, not made for them. Change it to \"picked for you\" or \"chosen for you from a stack\".",
+     "Slide 6: cut it, and fold its one new fact into slide 5. Every show has a set of candidate images, and you get the one your history predicts. For example: \"Every show carries a stack of posters. Binge rom-coms and you get the couple. Click one actor enough, and his face finds you.\" Slide 5 is also where one non-visual detail fits: the trailer that starts playing with sound the second you hover. It's everyday texture and makes the steering physical.",
+     "Slide 7: the because is right for the topic, but \"A new poster is cheaper than a better show\" is his read, not something the sources say. Anchor it to what is sourced: the January 2026 paper names engagement as the goal. Then say the opinion straight as his take, so it lands as a sharp view and not a hidden motive stated as fact. Example: \"Netflix calls it helping you find the right title. The research calls it engagement. Either way, a new poster costs less than a better show.\""
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "4. No payoff for its shape (numbers): the post's only number is \"That's nine years of posters made to fit you.\" (slide 4). It is a date subtraction, not a number that sounds wrong. It never reaches the reader's life, and the close is a test (\"Tonight, open your home screen next to a friend's\") instead of the number turned into the reader's own years or shows.",
+    "19. Off-shape: slide 1 uses the reveal-only \"it isn't X, it's really Y\" turn (\"you didn't really pick that show. The app picked its poster for you first.\"). Slides 2-3 build a reveal scene. A numbers post should open on the surprising number and stay curious and sharp, not unveil a twist.",
+    "7. Dead slide: slide 6 (\"An image that pulls one person in can leave another cold. So the app predicts which image works on you.\") repeats what slides 4 and 5 already showed: artwork picked per person from viewing history. It adds no new example, consequence or turn.",
+    "Shape fix (slides 1, 4, 9): make the sourced 2017 date the number that carries the post, and turn it into the reader's life. Open on it as a claim, e.g. \"Netflix has been picking a different poster for you since 2017.\" Then cash it in at the close: for a 24-32 reader, that is every show they have called 'their type' since college or their first job. Keep the friend's-screen test as part of that close, not as a separate ending, so there is one landing.",
+    "Slide 1: drop \"Swipe to read →\". It is filler on the cover. Also replace the \"you didn't pick it, the app did\" reveal frame with the number-led hook above. Slide 2 then shouldn't open with \"So\", since nothing comes before it to pick up from. Start straight on the friend's line about the series being a love story.",
+    "Slide 4: \"posters made to fit you\" overstates the mechanism. Both sources say artwork is picked for each member from a set of existing images, not made for them. Change it to \"picked for you\" or \"chosen for you from a stack\".",
+    "Slide 6: cut it, and fold its one new fact into slide 5. Every show has a set of candidate images, and you get the one your history predicts. For example: \"Every show carries a stack of posters. Binge rom-coms and you get the couple. Click one actor enough, and his face finds you.\" Slide 5 is also where one non-visual detail fits: the trailer that starts playing with sound the second you hover. It's everyday texture and makes the steering physical.",
+    "Slide 7: the because is right for the topic, but \"A new poster is cheaper than a better show\" is his read, not something the sources say. Anchor it to what is sourced: the January 2026 paper names engagement as the goal. Then say the opinion straight as his take, so it lands as a sharp view and not a hidden motive stated as fact. Example: \"Netflix calls it helping you find the right title. The research calls it engagement. Either way, a new poster costs less than a better show.\""
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 6: 'Hover for a second and the trailer is already playing, sound on.' was meant to go inside slide 5, not stand alone. On its own it reads as a separate one-liner and breaks the poster thread. Add it as the last line of slide 5, e.g. '...and his face finds you. Hover for a second and his trailer is already playing, sound on.' Then cut slide 6 and move its why_swipe ('Why go to all this trouble?') to slide 5. That leaves eight slides, which matches the alt_text.",
+     "slide 4: 'Netflix said this out loud back in 2017' repeats the date slide 1 just gave. Open on what is new instead: 'Netflix said it out loud. Each member gets title artwork picked from what they watched before.' Keep 'That's nine years of posters picked for you.' as the beat that turns the date into a number.",
+     "slide 9: the close now carries three moves: the number, then the test, then the line. Keep all three, but join the test to the sting so it lands once: 'Compare home screens with a friend tonight. Your thriller is their love story, and the app sold it to both.'"
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 4",
+      "line": "Netflix said this out loud back in 2017. Each member gets title artwork picked from what they watched before.",
+      "why": "stiff written words ('member', 'title artwork')",
+      "try": "Netflix said it openly back in 2017. The poster you see is picked from what you've already watched."
+     },
+     {
+      "where": "slide 2",
+      "line": "Your friend says the new series is a love story. You had skipped it as one more dark thriller, all guns and night roads.",
+      "why": "writerly scene narration, 'all guns and night roads' is a novelist's phrase",
+      "try": "Your friend says the new series is a love story. You skipped it because it looked like one more dark thriller. Guns, night roads, the usual."
+     }
+    ],
+    "best": "Either way, a new poster costs less than a better show."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 4): 'Netflix said this out loud back in 2017. Each member gets title artwork picked from what they watched before.' reads as stiff written words ('member', 'title artwork'). Say it the way he would, e.g. 'Netflix said it openly back in 2017. The poster you see is picked from what you've already watched.' (his register, your words, same facts).",
+    "Not Varun (slide 2): 'Your friend says the new series is a love story. You had skipped it as one more dark thriller, all guns and night roads.' reads as writerly scene narration, 'all guns and night roads' is a novelist's phrase. Say it the way he would, e.g. 'Your friend says the new series is a love story. You skipped it because it looked like one more dark thriller. Guns, night roads, the usual.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 4: settled. 'Netflix said it openly back in 2017. The poster you see is picked from what you've already watched.' is in his register with the same facts. Keep it.",
+     "slide 2: settled. 'You skipped it because it looked like one more dark thriller. Guns, a chase at night, the usual.' now sounds like talk, not narration. Keep it.",
+     "No new hard failures in the edited lines. Both edits kept the facts inside the Dezeen source and repeat no other slide. Send to the owner as is."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Either way, a new poster costs less than a better show."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Netflix shows different people different posters for the same show based on their watch history, so what you think is your taste is partly shaped by the app.",
+    "reason": "Because a new poster is cheaper than making a better show, and it drives engagement, Netflix picks posters to match what you've already watched.",
+    "lost": [
+     {
+      "slide": 4,
+      "why": "'nine years of posters picked for you' is a bit odd, as it says 2017 and then counts nine years; had to do the math"
+     },
+     {
+      "slide": 6,
+      "why": "trailer autoplay seems like a side point, not clearly connected to posters"
+     },
+     {
+      "slide": 7,
+      "why": "'the research' appears from nowhere, no study named"
+     },
+     {
+      "slide": 8,
+      "why": "'it worked... you told everyone it was your kind of show' is a jump, unclear what exactly worked and why it stings"
+     }
+    ],
+    "ideas": [
+     "Netflix personalises posters per viewer based on watch history",
+     "Trailers autoplay on hover",
+     "Posters are a cheap engagement tactic that shapes what you think is your taste"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 4): a first-time reader got lost here: 'nine years of posters picked for you' is a bit odd, as it says 2017 and then counts nine years; had to do the math. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: trailer autoplay seems like a side point, not clearly connected to posters. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: 'the research' appears from nowhere, no study named. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 'it worked... you told everyone it was your kind of show' is a jump, unclear what exactly worked and why it stings. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 3 separate ideas (Netflix personalises posters per viewer based on watch history; Trailers autoplay on hover; Posters are a cheap engagement tactic that shapes what you think is your taste). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 6: 'names the goal plainly: engagement' is stronger than the source, which says 'improving user satisfaction and engagement'. Cutting 'satisfaction' makes the paper look like it exposes a motive Netflix hid, and it doesn't. Fix: 'A 2026 research paper on these posters puts it more simply: satisfaction and engagement.' Or: 'names engagement as a goal.' The point still lands.",
+     "slide 4: 'Netflix said so openly back in 2017' repeats the 2017 date from slide 1. Drop the year here: 'And it's on purpose. Netflix said so openly. The poster you get is picked from what you've already watched.'",
+     "slide 7: 'Either way, a new poster costs less than a better show' is an opinion, which is fine. Make it sound like his own read so it isn't taken as a sourced fact. Example: 'And a new poster is a lot cheaper than a better show.'",
+     "slide 2: every example so far is visual. Give the thriller poster one non-sight detail where it fits, for example the trailer's thud as it autoplays on the poster. Keep it to the poster; don't bring back a separate autoplay argument."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "And here's the sting. The poster did its job. You clicked the chase scene, loved the show, and told everyone thrillers are your type.",
+      "why": "coach-style announcer ('here's the') before the turn",
+      "try": "And the poster did its job. You clicked the chase scene, loved the show, and now you tell everyone thrillers are your type."
+     },
+     {
+      "where": "slide 9",
+      "line": "So compare home screens with a friend tonight.",
+      "why": "advice the reader didn't ask for, a coach-style homework close",
+      "try": "Open a friend's home screen sometime."
+     },
+     {
+      "where": "slide 6",
+      "line": "A 2026 research paper on these posters names the goal plainly: engagement.",
+      "why": "stiff, written phrasing ('names the goal plainly')",
+      "try": "A 2026 research paper on these posters just calls it what it is. Engagement."
+     }
+    ],
+    "best": "Either way, a new poster costs less than a better show."
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Not Varun (slide 8): 'And here's the sting. The poster did its job. You clicked the chase scene, loved the show, and told everyone thrillers are your type.' reads as coach-style announcer ('here's the') before the turn. Say it the way he would, e.g. 'And the poster did its job. You clicked the chase scene, loved the show, and now you tell everyone thrillers are your type.' (his register, your words, same facts).",
+    "Not Varun (slide 9): 'So compare home screens with a friend tonight.' reads as advice the reader didn't ask for, a coach-style homework close. Say it the way he would, e.g. 'Open a friend's home screen sometime.' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'A 2026 research paper on these posters names the goal plainly: engagement.' reads as stiff, written phrasing ('names the goal plainly'). Say it the way he would, e.g. 'A 2026 research paper on these posters just calls it what it is. Engagement.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All three notes are settled. Slide 8 now reads 'And the poster did its job...' with no announcer. Slide 9 now reads 'Open a friend's home screen sometime.' and is no longer homework. Slide 6 now uses plain spoken phrasing. The edits broke nothing else, and no slide now repeats another.",
+     "slide 6 (optional polish, not a failure): 'just says it out loud. Engagement.' makes the paper sound like an exposé. The source names 'user satisfaction and engagement' as its goal and does not present this as a hidden motive. To stay level with the source and keep the bite, try 'A 2026 research paper on these posters skips the polite version. Engagement.' Or keep the line as it is, since the meaning still holds."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Either way, a new poster costs less than a better show."
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Netflix shows different people different posters for the same show, based on their viewing history, to get them to click and keep watching.",
+    "reason": "Netflix says it helps you find the right title, but the post says the real aim is engagement, and a new poster is cheaper than making a better show.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "'A 2026 research paper' appears from nowhere, with no name or detail, and 'just says it out loud. Engagement.' is terse and I had to guess what it meant"
+     },
+     {
+      "slide": 7,
+      "why": "'Either way, a new poster costs less than a better show' is a jump; the cost claim is not backed up and I had to work out the link to the previous slide"
+     },
+     {
+      "slide": 8,
+      "why": "Shifts to 'you' clicking the chase scene and telling everyone thrillers are your type; unclear how it follows from slide 7 and I had to re-read to see the poster shaped my taste"
+     }
+    ],
+    "ideas": [
+     "Netflix personalizes posters per viewer based on watch history",
+     "The real motive is engagement and cheap persuasion, not helping you find shows",
+     "Posters can shape your own sense of your taste"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader counted 3 separate ideas (Netflix personalizes posters per viewer based on watch history; The real motive is engagement and cheap persuasion, not helping you find shows; Posters can shape your own sense of your taste). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Last round's note is settled: the post now carries one idea, that Netflix picks the poster per viewer from what they watched. Its reason is on slide 6, and the engagement-and-cost motive is gone. Don't add it back.",
+     "slide 6: 'Because the picture that pulls you in can push your friend away.' opens on 'Because' with no question before it, so it reads like an answer to a question nobody asked. Tie it to slide 5's stack of posters. For example: 'It needs the stack, because the picture that pulls you in can push your friend away.' The meaning and source stay the same, and it reads as one thought.",
+     "slide 6: once linked, add one short line that lands the 'steered' feeling on the reader. For example: 'So the one that pulled you in was picked for you.' That gives the 'I've been steered and I liked it' sting room before the close. Keep it in plain words and add no new fact."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "Because the picture that pulls you in can push your friend away.",
+      "why": "orphaned 'Because' answering nothing, mirrored pull/push pair",
+      "try": "The poster that gets you to click is often the exact one that makes your friend scroll right past. So everyone gets their own."
+     },
+     {
+      "where": "slide 2",
+      "line": "Your friend says the new series is a love story. You skipped it because it looked like one more dark thriller. Guns, a chase at night, the usual.",
+      "why": "three lines of scene narration before any point",
+      "try": "Ever had a friend call a series a love story when you skipped it as one more dark thriller? Guns, a night chase, the usual."
+     },
+     {
+      "where": "slide 7",
+      "line": "Your thriller is their love story, and the app sold it to both.",
+      "why": "generic 'the app' when Netflix is the point",
+      "try": "Your thriller is their love story. Netflix sold it to both of you."
+     },
+     {
+      "where": "cover",
+      "line": "Your taste had help, and you never saw it.",
+      "why": "soft, slightly wistful abstraction",
+      "try": "You thought you picked the show. The poster picked you first."
+     }
+    ],
+    "best": "Binge rom-coms and you get the couple. Click one actor enough, and his face finds you."
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Not Varun (slide 6): 'Because the picture that pulls you in can push your friend away.' reads as orphaned 'Because' answering nothing, mirrored pull/push pair. Say it the way he would, e.g. 'The poster that gets you to click is often the exact one that makes your friend scroll right past. So everyone gets their own.' (his register, your words, same facts).",
+    "Not Varun (slide 2): 'Your friend says the new series is a love story. You skipped it because it looked like one more dark thriller. Guns, a chase at night, the usual.' reads as three lines of scene narration before any point. Say it the way he would, e.g. 'Ever had a friend call a series a love story when you skipped it as one more dark thriller? Guns, a night chase, the usual.' (his register, your words, same facts).",
+    "Not Varun (slide 7): 'Your thriller is their love story, and the app sold it to both.' reads as generic 'the app' when Netflix is the point. Say it the way he would, e.g. 'Your thriller is their love story. Netflix sold it to both of you.' (his register, your words, same facts).",
+    "Not Varun (cover): 'Your taste had help, and you never saw it.' reads as soft, slightly wistful abstraction. Say it the way he would, e.g. 'You thought you picked the show. The poster picked you first.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 4
+    },
+    "notes": [
+     "Revision check: all four notes are settled. Slide 2 now opens as one question plus the 'Guns, a chase at night, the usual' tag. Slide 6 drops the orphaned 'Because' and the pull/push pair. Slide 7 names Netflix. The cover sub reads 'You thought you picked the show. The poster picked you first.' None of the edits repeats another slide, adds an invented specific or claims a mechanism the sources don't back.",
+     "slide 6: 'can be the exact one your friend scrolls right past' matches the paper's 'may not resonate with another'. Keep 'can be'. Don't harden it to 'always' or 'is' in any later pass.",
+     "slide 7: the close holds. Keep the test and the Netflix line exactly as they are. Don't add a third beat or a moral after 'Netflix sold it to both of you.'"
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Your thriller is their love story. Netflix sold it to both of you."
+   }
+  },
+  {
+   "attempt": 6,
+   "reader": {
+    "point": "Netflix shows different people different posters for the same show, based on what each person has watched, so your friend may see a totally different version of a show than you.",
+    "reason": "Netflix picks the poster from your watch history, choosing the one most likely to get you to click.",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "Starts with a friend I've never been told about; took a moment to see where this was going"
+     },
+     {
+      "slide": 5,
+      "why": "'His face finds you' came from nowhere, which actor, and a bit abrupt after the rom-com example"
+     }
+    ],
+    "ideas": [
+     "Netflix personalises show posters based on your watch history, so you and your friend see different posters for the same show"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Netflix picks the poster from your watch history, choosing the one most likely to get you to click.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T12:29:06.580719+00:00",
+ "sources": [
+  {
+   "url": "https://www.dezeen.com/2017/12/20/netflix-targets-film-artwork-depending-users-viewing-habits-design-technology/",
+   "fact": "Netflix confirmed it tailors title artwork to each member's viewing history, and says the aim is to show the right titles to each member. It does not mention subscription retention or cost savings. This is a global Netflix practice, and the page has no India-specific data.",
+   "stance": "neutral: Netflix's stated reason is helping members find titles and improving the member experience. The page neither supports nor contradicts the claim that it is cheaper than making a better show.",
+   "excerpt": "the main goal of the Netflix personalized recommendation system\" ... \"put its best foot forward for every member",
+   "date": "2017-12-20"
+  },
+  {
+   "url": "https://arxiv.org/html/2601.02764v1",
+   "fact": "A January 2026 research paper on Netflix artwork personalization says artwork is chosen per user from a set of candidate images, because an image that appeals to one user may not appeal to another.",
+   "stance": "neutral: the stated goal is user satisfaction and engagement. It says nothing about subscription retention or cost compared with making better shows.",
+   "excerpt": "personalized artwork recommendations according to diverse user preferences\" ... \"an artwork that appeals to one type of user may not resonate with another\" ... \"predicting which artwork, from a set of candidate images, would appeal most to specific users\" ... \"improving user satisfaction and engagement",
+   "date": "2026-01-06"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Netflix has been picking your [poster] for you since 2017",
+   "sub": "You thought you picked the show. The poster picked you first."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Netflix has been picking a different poster for you since 2017. Same show, different face."
+    ],
+    "why_swipe": "A different face for the same show? How?"
+   },
+   {
+    "paragraphs": [
+     "Ever had a friend call a series a love story, when you skipped it as one more dark thriller? Guns, a chase at night, the usual."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "You're both right. You were each shown a different poster."
+    ],
+    "why_swipe": "Is this a glitch, or done on purpose?"
+   },
+   {
+    "paragraphs": [
+     "And it's on purpose. Netflix said so openly back in 2017. The poster you get is picked from what you've already watched."
+    ],
+    "why_swipe": "How does it decide which one is mine?"
+   },
+   {
+    "paragraphs": [
+     "Every show carries a stack of posters. Binge rom-coms and you get the couple. Click one actor enough, and his face finds you."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "The poster that gets you to click can be the exact one your friend scrolls right past. So everyone gets their own."
+    ],
+    "why_swipe": "How do I check this on my own phone?"
+   },
+   {
+    "paragraphs": [
+     "Open a friend's home screen sometime.",
+     "Your thriller is their love story. Netflix sold it to both of you."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Come back to this the next time a friend calls your thriller a love story.",
+   "send": "Send to the friend who swears he only watches what he likes.",
+   "promise": "How what we watch gets sold to us."
+  },
+  "alt_text": "A seven-slide text post. It says Netflix has shown different poster images for the same show to different people since 2017, picked from what each person watched before. A friend calls a series a love story while you skipped it as a thriller, because each of you saw a different poster. Each show has a stack of posters, and the poster that gets one person to click can be the one another person scrolls past, so everyone gets their own. It ends by suggesting the reader open a friend's home screen: your thriller is their love story, and Netflix sold it to both of you.",
+  "claims": [
+   {
+    "text": "Netflix said openly in 2017 that the poster each member sees is picked from what they have already watched.",
+    "source_url": "https://www.dezeen.com/2017/12/20/netflix-targets-film-artwork-depending-users-viewing-habits-design-technology/"
+   },
+   {
+    "text": "Every show carries a stack of posters, and the app predicts which one will appeal to each user.",
+    "source_url": "https://arxiv.org/html/2601.02764v1"
+   },
+   {
+    "text": "The poster that gets one viewer to click may not appeal to another, which is why artwork is picked per user.",
+    "source_url": "https://arxiv.org/html/2601.02764v1"
+   }
+  ]
+ }
 }

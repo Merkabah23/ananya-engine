@@ -1,6 +1,6 @@
 {
  "id": "2026-12-40",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-07T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -58,8 +58,503 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "reveal"
  },
- "history": [],
- "updated_at": "2026-12-02T11:07:36.403212+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "6. Facts as the hero: slides 4 to 7 read like a recap of the Business Today piece. They stack the Dubai price, the Delhi price, 40 g, 20 g, the more-than-a-year rule, 15%, May, ₹1,36,364 and ₹5,304. That is about nine figures in four slides, against a persona limit of one or two facts per post. The opinion only arrives on slide 8.",
+     "14. No relatability: the post shows only one moment (slide 2: \"Jewellery Dubai se le aana, wahan sasta hai.\"). Slide 3 (\"someone in the family did it years ago and still talks about it\") states the pattern instead of showing it. There are fewer than three exact examples every reader has seen."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 3,
+     "fresh_angle": 3,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 3,
+     "eq": 3,
+     "iq": 4,
+     "story": 3,
+     "tight": 3,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slides 4-7: cut the numbers down to the two that carry the point and merge into two slides. Keep one comparison the reader can feel: ₹1,31,060 in a Delhi shop against about ₹1,36,364 once 10 extra grams from Dubai clear duty. Fold the allowance into one plain line covering 40 g for women, 20 g for others, and only after more than a year abroad. Slide 6 (\"A short shopping trip doesn't count at all.\") should join that line instead of standing alone. Drop the Dubai shop price as a separate beat, or keep it in a half-sentence.",
+     "slides 2-3: merge them into one slide and add two more exact moments readers have lived. These should be typical scenes, not one-off events. One is the cousin in Dubai getting a WhatsApp photo of a necklace before flying home. Another is the relative back from the Gulf who is asked \"kitne ka pada?\" before anyone admires the design. Also stop opening slides 3, 4 and 5 with \"And\" / \"But\"; it reads like stacked fragments.",
+     "slide 7: show that the tip was true once, so the cover's [expiry date] lands. The source gives it: duty went from 6% to 15% on 13 May 2026. Write it as \"Till May, duty was 6%. Now it's 15%.\" That one jump explains the whole post better than the allowance detail does.",
+     "slide 8: the because is vague (\"repeating it costs nothing\"). Sharpen why nobody corrects the tip, using the topic's mechanism. The person who saved money years ago tells the story at every function. The person who paid extra at customs quietly doesn't. Keep \"Nobody lied to you\", but then show the lopsided retelling instead of the abstract \"trust in whoever said it first\". That is the insider detail the post is missing.",
+     "slide 7 (airport beat): every detail is visual or numeric. Add one physical moment at customs, such as the bag going back through the scanner or the walk to the red channel counter, so the bill feels paid in person and not on a spreadsheet. Keep the close (\"The tip came from the family. / The bill comes from customs.\") exactly as it is; it works."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "6. Facts as the hero: slides 4 to 7 read like a recap of the Business Today piece. They stack the Dubai price, the Delhi price, 40 g, 20 g, the more-than-a-year rule, 15%, May, ₹1,36,364 and ₹5,304. That is about nine figures in four slides, against a persona limit of one or two facts per post. The opinion only arrives on slide 8.",
+    "14. No relatability: the post shows only one moment (slide 2: \"Jewellery Dubai se le aana, wahan sasta hai.\"). Slide 3 (\"someone in the family did it years ago and still talks about it\") states the pattern instead of showing it. There are fewer than three exact examples every reader has seen.",
+    "slides 4-7: cut the numbers down to the two that carry the point and merge into two slides. Keep one comparison the reader can feel: ₹1,31,060 in a Delhi shop against about ₹1,36,364 once 10 extra grams from Dubai clear duty. Fold the allowance into one plain line covering 40 g for women, 20 g for others, and only after more than a year abroad. Slide 6 (\"A short shopping trip doesn't count at all.\") should join that line instead of standing alone. Drop the Dubai shop price as a separate beat, or keep it in a half-sentence.",
+    "slides 2-3: merge them into one slide and add two more exact moments readers have lived. These should be typical scenes, not one-off events. One is the cousin in Dubai getting a WhatsApp photo of a necklace before flying home. Another is the relative back from the Gulf who is asked \"kitne ka pada?\" before anyone admires the design. Also stop opening slides 3, 4 and 5 with \"And\" / \"But\"; it reads like stacked fragments.",
+    "slide 7: show that the tip was true once, so the cover's [expiry date] lands. The source gives it: duty went from 6% to 15% on 13 May 2026. Write it as \"Till May, duty was 6%. Now it's 15%.\" That one jump explains the whole post better than the allowance detail does.",
+    "slide 8: the because is vague (\"repeating it costs nothing\"). Sharpen why nobody corrects the tip, using the topic's mechanism. The person who saved money years ago tells the story at every function. The person who paid extra at customs quietly doesn't. Keep \"Nobody lied to you\", but then show the lopsided retelling instead of the abstract \"trust in whoever said it first\". That is the insider detail the post is missing.",
+    "slide 7 (airport beat): every detail is visual or numeric. Add one physical moment at customs, such as the bag going back through the scanner or the walk to the red channel counter, so the bill feels paid in person and not on a spreadsheet. Keep the close (\"The tip came from the family. / The bill comes from customs.\") exactly as it is; it works."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 5
+    },
+    "notes": [
+     "Slides 4 to 7: the last note asked for two slides, and this draft still uses four short fact slides in a row ('Then the airport has its rules.' / allowance / 'Till May, it was 6%. Now it's 15%.' / red channel). Merge slides 6 and 7 into one: 'Above that, you pay duty. Till May it was 6%. Now it's 15%. So you walk to the red channel counter and pay.' Then put the Delhi comparison on the same slide or the next one. That removes a beat and keeps the 6% to 15% jump next to the bill it causes.",
+     "Slide 4: 'Then the airport has its rules.' is the thinnest line in the post. If you keep slide 4 separate, carry it into the allowance line so it reads as one thought. For example: 'The shop price does look cheaper. Then you land, and the allowance is 40 grams for women, 20 for others, and only after more than a year abroad.'",
+     "Slides 3 and 7 both open with 'So'. Change one of them. Slide 7 could start 'At the red channel counter, you pay.' so the physical moment leads the slide.",
+     "Slide 8: keep 'Nobody lied to you. The tip was true once.' and the lopsided retelling exactly as written. This settles the earlier note and gives the post its because. Don't add anything to it."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Slides 4 to 7: the last note asked for two slides, and this draft still uses four short fact slides in a row ('Then the airport has its rules.' / allowance / 'Till May, it was 6%. Now it's 15%.' / red channel). Merge slides 6 and 7 into one: 'Above that, you pay duty. Till May it was 6%. Now it's 15%. So you walk to the red channel counter and pay.' Then put the Delhi comparison on the same slide or the next one. That removes a beat and keeps the 6% to 15% jump next to the bill it causes.",
+    "Slide 4: 'Then the airport has its rules.' is the thinnest line in the post. If you keep slide 4 separate, carry it into the allowance line so it reads as one thought. For example: 'The shop price does look cheaper. Then you land, and the allowance is 40 grams for women, 20 for others, and only after more than a year abroad.'",
+    "Slides 3 and 7 both open with 'So'. Change one of them. Slide 7 could start 'At the red channel counter, you pay.' so the physical moment leads the slide.",
+    "Slide 8: keep 'Nobody lied to you. The tip was true once.' and the lopsided retelling exactly as written. This settles the earlier note and gives the post its because. Don't add anything to it."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All four notes from the last round are settled. Slide 4 now carries the allowance as one thought ('Then you land, and the allowance is...'). Slide 6 keeps the 6% to 15% jump next to the red-channel bill and the Delhi price on one slide. Only slide 3 still opens with 'So'. Slide 7 is kept exactly as asked. No new hard failures in the edited lines.",
+     "Slide 6 (optional polish, not a blocker): the reader has to subtract the two prices themselves. The source gives the gap directly. You could add a short last line, 'About ₹5,304 more than just buying it at home.', so the number lands in the reader's pocket before the 'Nobody lied to you' turn. Keep it to one sentence so the slide doesn't get heavy.",
+     "Slide 6 (optional): the red channel counter is the post's one physical moment, and it is only seen. If it fits in the same line, one non-visual detail would make it felt, for example the wait at the counter or the receipt being printed. Keep it framed as typical, with no time or count attached."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 3",
+      "line": "So the Dubai cousin gets a WhatsApp photo of a necklace. The relative back from the Gulf hears \"kitne ka pada?\" before anyone admires the design.",
+      "why": "scene narration, a second slide of scene with no point",
+      "try": "So the Dubai cousin gets a WhatsApp photo of a necklace. And the relative back from the Gulf gets \"kitne ka pada?\" before anyone even looks at the design. Nobody's asking if it's pretty. They're asking what it cost."
+     },
+     {
+      "where": "cover",
+      "line": "The shop price still looks cheaper. The airport tells a different story.",
+      "why": "stock phrase, written not typed",
+      "try": "The shop price still looks cheaper. Then you reach customs."
+     }
+    ],
+    "best": "Nobody lied to you. The tip was true once."
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Not Varun (slide 3): 'So the Dubai cousin gets a WhatsApp photo of a necklace. The relative back from the Gulf hears \"kitne ka pada?\" before anyone admires the design.' reads as scene narration, a second slide of scene with no point. Say it the way he would, e.g. 'So the Dubai cousin gets a WhatsApp photo of a necklace. And the relative back from the Gulf gets \"kitne ka pada?\" before anyone even looks at the design. Nobody's asking if it's pretty. They're asking what it cost.' (his register, your words, same facts).",
+    "Not Varun (cover): 'The shop price still looks cheaper. The airport tells a different story.' reads as stock phrase, written not typed. Say it the way he would, e.g. 'The shop price still looks cheaper. Then you reach customs.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 5
+    },
+    "notes": [
+     "Both earlier notes are settled. Cover: 'Then you reach customs.' replaces the stock line and sounds typed, not written. Slide 3: the scene now carries his voice, and its point ('The question was never if it's pretty. It's what it cost.') moved to slide 4. Slide 4 works as a two-beat punch on slide 3 and repeats nothing, so the split broke nothing.",
+     "slide 7 (optional, clarity only): 'At the red channel counter, ten extra grams come to about ₹1,36,364' can read as if ₹1,36,364 is the duty alone. A one-swipe reader could misread the maths. Fix: 'Ten extra grams, with duty, come to about ₹1,36,364. A Delhi jeweller charges ₹1,31,060.' This keeps the sourced figures and their meaning, and makes clear the Dubai deal now costs more."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "The relative who saved money tells that story at every function. The one who paid extra at customs stays quiet."
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Buying gold in Dubai is no longer cheaper because India raised customs duty on gold brought in beyond the free allowance, so the old family tip no longer holds.",
+    "reason": "Customs duty on gold above the baggage allowance went from 6% to 15%, which wipes out the Dubai price advantage.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "jumps to WhatsApp photos and the Dubai cousin; unclear why this follows the 'sasta hai' quote, took a re-read"
+     },
+     {
+      "slide": 4,
+      "why": "'the question' seems to come from nowhere; unclear who is asking and how it ties to the price point"
+     },
+     {
+      "slide": 6,
+      "why": "'short shopping trip doesn't count' is vague; count for what, and how it relates to the 1-year rule"
+     },
+     {
+      "slide": 7,
+      "why": "'Till May' is unclear which year; the ₹1,36,364 vs ₹1,31,060 numbers are given without showing how they were calculated"
+     },
+     {
+      "slide": 8,
+      "why": "shifts to the relative who saved money and the one who stayed quiet; a new angle on who spreads the tip"
+     }
+    ],
+    "ideas": [
+     "Dubai gold is no longer cheaper because customs duty rose from 6% to 15% above the allowance",
+     "The tip survives in families because only the people who saved talk about it"
+    ],
+    "endings": 3,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'Buying gold in Dubai is no longer cheaper because India raised customs duty on gold brought in beyond the free allowance, so the old family tip no longer holds.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear: a first-time reader took the reason as 'Customs duty on gold above the baggage allowance went from 6% to 15%, which wipes out the Dubai price advantage.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both earlier notes are settled. Slide 2 now names the tip plainly as \"an old bargain story\", so with slide 1 a first-time reader gets the take. Slide 8 says the because once, from the reader's side: \"a bargain story costs nothing to pass on. Checking today's rate and duty takes effort.\"",
+     "slide 7: \"A Delhi jeweller charges ₹1,31,060\" reads as a standing, permanent price. The source gives it as about ₹1,31,060 on 5 November. Write \"In early November, a Delhi jeweller was charging about ₹1,31,060.\" That keeps the figure at the same strength as the source.",
+     "slide 7: the reader has to do the subtraction to see the loss. Add the sourced gap in plain words after the two prices: \"That's about ₹5,300 more for carrying it home.\" This lands the number in the reader's life, where the turn needs it."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "We keep repeating it because a bargain story costs nothing to pass on. Checking today's rate and duty takes effort.",
+      "why": "over-explained, essay voice spelling out the why",
+      "try": "Passing it on is free. Checking today's rate and duty is homework, and nobody's doing homework for a WhatsApp forward."
+     },
+     {
+      "where": "cover",
+      "line": "A gold tip that was true once, still repeated long after.",
+      "why": "wistful, written phrasing",
+      "try": "The tip worked once. Families are still running on it."
+     },
+     {
+      "where": "slide 4",
+      "line": "The question was never if it's pretty. It's what it cost.",
+      "why": "stiff grammar, another stacked 'never X. It's Y.' turn",
+      "try": "Nobody's asking if it's pretty. Everyone just wants the number."
+     }
+    ],
+    "best": "And the relative back from the Gulf gets \"kitne ka pada?\" before anyone even looks at the design."
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Not Varun (slide 8): 'We keep repeating it because a bargain story costs nothing to pass on. Checking today's rate and duty takes effort.' reads as over-explained, essay voice spelling out the why. Say it the way he would, e.g. 'Passing it on is free. Checking today's rate and duty is homework, and nobody's doing homework for a WhatsApp forward.' (his register, your words, same facts).",
+    "Not Varun (cover): 'A gold tip that was true once, still repeated long after.' reads as wistful, written phrasing. Say it the way he would, e.g. 'The tip worked once. Families are still running on it.' (his register, your words, same facts).",
+    "Not Varun (slide 4): 'The question was never if it's pretty. It's what it cost.' reads as stiff grammar, another stacked 'never X. It's Y.' turn. Say it the way he would, e.g. 'Nobody's asking if it's pretty. Everyone just wants the number.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 5
+    },
+    "notes": [
+     "All three earlier notes are settled. Slide 8 ('Checking today's rate and duty is homework, and the family WhatsApp group doesn't do homework') now sounds like him. The cover sub ('The tip worked once. Families still run on it.') is plain and not wistful. Slide 4 ('Forget whether it's pretty. Everyone just wants the number.') loses the stacked 'never X. It's Y.' turn.",
+     "slide 7: 'At the red channel counter, ten extra grams come to about ₹1,36,364' can read as if customs charges ₹1.36 lakh in duty. The source figure is the total cost of 10 extra grams after duty. Make that clear, e.g. 'Ten extra grams, after duty at the red channel, cost about ₹1,36,364 all in. A Delhi jeweller charges ₹1,31,060.' The facts stay the same; only the meaning gets sharper.",
+     "slide 4: This sits close to slide 3's 'before anyone even looks at the design'. It works as the line that names the rule, so keep it. Just don't let it add a third beat about the design."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Passing it on costs nothing. Checking today's rate and duty is homework, and the family WhatsApp group doesn't do homework."
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "The 'gold is cheaper in Dubai' tip is outdated, because bringing gold into India beyond the small allowance now attracts 15% customs duty, so the saving can vanish.",
+    "reason": "Customs duty on gold above the allowance went from 6% to 15% this year, making the Dubai price no longer cheaper than an Indian jeweller's.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'The customs bill stopped agreeing' is vague wording, had to guess what it meant"
+     },
+     {
+      "slide": 3,
+      "why": "Jumps to WhatsApp photo and Dubai cousin out of nowhere, unclear how it connects to the price claim"
+     },
+     {
+      "slide": 4,
+      "why": "Vague 'the number', had to guess it means price; feels like filler after slide 3"
+     },
+     {
+      "slide": 5,
+      "why": "Allowance rule is dense (40g women, 20g others, over a year abroad), had to re-read"
+     },
+     {
+      "slide": 7,
+      "why": "Numbers are hard to follow: unclear what ten extra grams at ₹1,36,364 is compared against, and 'red channel' is jargon"
+     },
+     {
+      "slide": 8,
+      "why": "Shifts to 'nobody lied' and the WhatsApp group homework, a new angle about blame that feels tacked on"
+     }
+    ],
+    "ideas": [
+     "Dubai gold tip is outdated because customs duty rose to 15% and the allowance is limited"
+    ],
+    "endings": 3,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'The 'gold is cheaper in Dubai' tip is outdated, because bringing gold into India beyond the small allowance now attracts 15% customs duty, so the saving can vanish.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear: a first-time reader took the reason as 'Customs duty on gold above the allowance went from 6% to 15% this year, making the Dubai price no longer cheaper than an Indian jeweller's.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 3,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 5
+    },
+    "notes": [
+     "Both earlier notes are settled. Slide 1 now states the take plainly: \"Families still trust the bargain story more than the bill.\" Slide 2 backs it with \"an old tip that nobody has rechecked.\" Slide 8 gives the because once, from the reader's side: \"We keep repeating it because it came from family, and that feels like proof enough.\" No new hard failures came from the edits.",
+     "Slide 7 (optional polish): the reader has to subtract ₹1,36,364 from ₹1,31,060 to see the loss. Add the gap from the source in plain words after the Delhi price: \"That's about ₹5,300 more for the 'bargain'.\" The number then lands in the reader's pocket without any maths."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Both earlier notes are settled. Slide 1 now states the take plainly: \"Families still trust the bargain story more than the bill.\" Slide 2 backs it with \"an old tip that nobody has rechecked.\" Slide 8 gives the because once, from the reader's side: \"We keep repeating it because it came from family, and that feels like proof enough.\" No new hard failures came from the edits.",
+    "Slide 7 (optional polish): the reader has to subtract ₹1,36,364 from ₹1,31,060 to see the loss. Add the gap from the source in plain words after the Delhi price: \"That's about ₹5,300 more for the 'bargain'.\" The number then lands in the reader's pocket without any maths."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T12:29:06.678456+00:00",
+ "sources": [
+  {
+   "url": "https://www.businesstoday.in/latest/trends/photo/how-much-gold-can-you-bring-from-dubai-40g-for-women-20g-for-others-566265-2026-11-07",
+   "fact": "Under the Baggage Rules effective 2 Feb 2026, a woman returning after more than a year abroad can bring 40 g of gold jewellery duty-free and other eligible passengers 20 g. Gold import duty was raised from 6% to 15% on 13 May 2026.",
+   "stance": "neutral: it confirms the allowances and the duty rise that the post relies on. It says nothing about families repeating 'Dubai mein sasta hai', or about incentives or who corrects the tip.",
+   "excerpt": "a woman returning after more than a year abroad can bring 40 grams of gold jewellery duty-free. | Other eligible passengers get 20 grams. | India raised gold import duty from 6% to 15% on 13 May 2026, made up of 10% basic customs duty and a 5% cess. | Under the Baggage Rules that took effect on 2 February 2026, a woman returning after more than a year abroad can bring 40 grams...",
+   "date": "2026-11-07"
+  },
+  {
+   "url": "https://gulfnews.com/business/tax-news/indian-expats-returning-from-dubai-why-custom-duty-on-your-gold-rises-with-time-1.500266100",
+   "fact": "Before the 2026 rules, Gulf News said the allowance was tied to value caps (20 g worth ₹50,000 for men, 40 g worth ₹1,00,000 for women), and that duty was 13.75% for stays of 6 months to 1 year and about 38.5% for shorter stays. This is older, pre-2026 information and conflicts with the newer figures.",
+   "stance": "neutral: it is a pre-2026 snapshot showing the rules changed over time, so an older tip can go stale. It does not directly address why the 'sasta' belief persists or who corrects it.",
+   "excerpt": "If you've been outside India for over a year, you get a small duty-free benefit — but only for jewellery: | Men: \"Up to 20g, worth ₹50,000\" | Women: \"Up to 40g, worth ₹1,00,000\" | Gold imports attract a concessional duty of 13.75% on up to 1kg (stays of 6 months to 1 year). | Stays under 6 months: duty rises to about 38.5%, with no allowance, not even for jewellery.",
+   "date": "2025-09-12"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Families trust the [Dubai bargain story] more than the bill.",
+   "sub": "The tip was true once. The family never updated it."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "\"Dubai mein sasta hai\" outlived the maths. Families still trust the bargain story more than the bill.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "If the maths changed, why does everyone still say it?"
+   },
+   {
+    "paragraphs": [
+     "Every wedding season, someone says it with full confidence: \"Jewellery Dubai se le aana, wahan sasta hai.\"",
+     "It sounds like a fact. It's an old tip that nobody has rechecked."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "So the Dubai cousin gets a WhatsApp photo of a necklace. And the relative back from the Gulf gets \"kitne ka pada?\" before anyone even looks at the design."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Forget whether it's pretty. Everyone just wants the number."
+    ],
+    "why_swipe": "Is it actually cheaper or not?"
+   },
+   {
+    "paragraphs": [
+     "The shop price does look cheaper. Then you land, and the allowance is 40 grams for women, 20 for others, and only after more than a year abroad."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "A short shopping trip doesn't count at all."
+    ],
+    "why_swipe": "What happens to the gold above the limit?"
+   },
+   {
+    "paragraphs": [
+     "Above that, you pay duty. Till May it was 6%. Now it's 15%.",
+     "At the red channel counter, ten extra grams come to about ₹1,36,364. A Delhi jeweller charges ₹1,31,060."
+    ],
+    "why_swipe": "Then why does everyone still say it?"
+   },
+   {
+    "paragraphs": [
+     "Nobody lied. We keep repeating it because it came from family, and that feels like proof enough.",
+     "Checking takes effort, and the family WhatsApp group doesn't do homework."
+    ],
+    "why_swipe": "Who ends up paying for the story?"
+   },
+   {
+    "paragraphs": [
+     "The tip came from the family.",
+     "The bill comes from customs."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Come back to this before anyone books a Dubai trip for wedding jewellery.",
+   "send": "Send to the uncle or cousin already planning to bring the wedding gold from Dubai.",
+   "promise": "How money and status really move in India."
+  },
+  "alt_text": "A nine-slide text post. It says the tip 'Dubai mein sasta hai' has outlived the maths, and families still trust the bargain story more than the bill. Every wedding season, someone at a family gathering says to buy the jewellery in Dubai, an old tip nobody has rechecked. Families send WhatsApp photos of necklaces to cousins there and ask Gulf-returning relatives 'kitne ka pada?' before anyone looks at the design, because everyone just wants the number. The shop price does look cheaper, but the duty-free allowance is 40 grams for women and 20 grams for others, only after more than a year abroad, and a short trip doesn't count. Above that, duty went from 6% to 15% in May. At the red channel counter, ten extra grams from Dubai come to about ₹1,36,364, against ₹1,31,060 at a Delhi jeweller. The tip was true once, and we keep repeating it because it came from family and that feels like proof enough, while checking today's rate and duty takes effort the family WhatsApp group doesn't make. The post ends: the tip came from the family, the bill comes from customs.",
+  "claims": [
+   {
+    "text": "A woman returning after more than a year abroad can bring 40 grams of gold jewellery duty-free; other eligible passengers get 20 grams.",
+    "source_url": "https://www.businesstoday.in/latest/trends/photo/how-much-gold-can-you-bring-from-dubai-40g-for-women-20g-for-others-566265-2026-11-07"
+   },
+   {
+    "text": "A short shopping trip doesn't qualify for the allowance, since it applies to people returning after more than a year abroad.",
+    "source_url": "https://www.businesstoday.in/latest/trends/photo/how-much-gold-can-you-bring-from-dubai-40g-for-women-20g-for-others-566265-2026-11-07"
+   },
+   {
+    "text": "Gold import duty was raised from 6% to 15% in May 2026.",
+    "source_url": "https://www.businesstoday.in/latest/trends/photo/how-much-gold-can-you-bring-from-dubai-40g-for-women-20g-for-others-566265-2026-11-07"
+   },
+   {
+    "text": "10 extra grams of 22-carat gold from Dubai come to about ₹1,36,364 after duty, against ₹1,31,060 for 10 grams in Delhi.",
+    "source_url": "topic"
+   }
+  ]
+ }
 }
