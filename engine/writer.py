@@ -530,8 +530,11 @@ def reader_check(post: dict, draft: dict) -> dict:
         return {"error": str(e)[:200]}
 
 
-def reader_problems(check: dict, shape: str | None = None) -> list[str]:
-    """The reader check's findings as notes the writer can act on. Empty when a first-time reader followed the post."""
+def reader_problems(check: dict, shape: str | None = None, late: bool = False) -> list[str]:
+    """The reader check's findings as notes the writer can act on. Empty when a first-time reader followed the post.
+    `late` (from the fourth attempt): a stumble on one slide no longer blocks, only a misread of the whole post does.
+    2 Dec: a fresh reader finds a new slide to trip on every round (38 of ~120 December attempts died here, each on a
+    different slide), so drafts the editor and the voice check had passed never shipped."""
     if check.get("error"):
         return []
     out = []
@@ -542,7 +545,7 @@ def reader_problems(check: dict, shape: str | None = None) -> list[str]:
     if shape not in NO_REASON and (not reason or reason.lower() == "none" or check.get("reason_matches") is False):
         out.append(f"Unclear: a first-time reader took the reason as '{reason or 'none'}'. Say the because once, plainly, on "
                    "one slide, from the reader's side of the screen.")
-    for lost in (check.get("lost") or [])[:4]:
+    for lost in ([] if late else (check.get("lost") or [])[:4]):
         if isinstance(lost, dict):
             out.append(f"Unclear (slide {lost.get('slide', '?')}): a first-time reader got lost here: {lost.get('why', '')}. "
                        "Rewrite that slide so it follows from the one before, or cut it.")
@@ -560,11 +563,12 @@ def passes(review: dict) -> bool:
     scores = review.get("scores") or {}
     keys = ("hook", "relatable", "fresh_angle", "pull", "payoff", "voice", "story", "tight")
     vals = [_score(scores, k) for k in keys] + [_score(scores, "eq"), _score(scores, "iq")]
-    if "informative" in scores:
-        vals.append(_score(scores, "informative"))
     if "clear" in scores and _score(scores, "clear") < 4:  # a post the reader can't follow fails, whatever else it does
         return False
-    return (not review.get("violations") and min(vals) >= 3 and sum(vals) / len(vals) >= 4
+    # 2 Dec: "informative" counts toward the floor of 3 but not the average. A roast or a rant isn't meant to inform,
+    # and a 3 there pulled all-4 drafts the editor called settled to 3.91 (5 of 111 December reviews).
+    floor = vals + ([_score(scores, "informative")] if "informative" in scores else [])
+    return (not review.get("violations") and min(floor) >= 3 and sum(vals) / len(vals) >= 4
             and max(_score(scores, "eq"), _score(scores, "iq")) >= 4)
 
 
@@ -639,7 +643,7 @@ def write_post(post: dict, notes: str = "") -> dict:
             if passes(review):  # fresh eyes on the whole draft, every attempt: never in revision mode
                 reader = reader_check(post, draft)
                 post["history"].append({"attempt": attempt, "reader": reader})
-                unclear = reader_problems(reader, topic.get("shape"))
+                unclear = reader_problems(reader, topic.get("shape"), late=attempt >= 3)
                 if unclear:
                     review = {"violations": unclear}
             if passes(review):

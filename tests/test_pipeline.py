@@ -595,3 +595,19 @@ def test_a_roast_needs_no_because_and_gets_no_wistful_examples():
     assert writer.reader_problems(check, "roast") == []
     assert writer.reader_problems(check, "reveal")
     assert "### Example" not in writer.voice_examples(1, shape="roast")
+
+
+def test_informative_counts_to_the_floor_not_the_average():
+    from engine import writer
+    s = {k: 4 for k in ("hook", "relatable", "fresh_angle", "pull", "payoff", "voice", "story", "tight", "eq", "iq")}
+    assert writer.passes({"scores": {**s, "clear": 5, "informative": 3}, "violations": []})
+    assert not writer.passes({"scores": {**s, "clear": 5, "informative": 2}, "violations": []})
+
+
+def test_late_reader_stumbles_do_not_block_but_a_misread_does():
+    from engine import writer
+    lost = {"point": "p", "point_matches": True, "reason": "r", "reason_matches": True,
+            "lost": [{"slide": 3, "why": "jump"}], "ideas": ["one"]}
+    assert writer.reader_problems(lost)
+    assert writer.reader_problems(lost, late=True) == []
+    assert writer.reader_problems({**lost, "point_matches": False}, late=True)
