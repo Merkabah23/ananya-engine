@@ -1,6 +1,6 @@
 {
  "id": "2026-12-33",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-05T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -58,8 +58,264 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "roast"
  },
- "history": [],
- "updated_at": "2026-12-01T23:00:39.521913+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "problems": [
+    "Slide 5 is too thin (2 words); give it a real beat.",
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Both earlier notes are fixed. Slide 5 now has a real beat: \"met their new team lead in an HR email. They replied with a clap emoji. / Nobody asked them either.\" Rhythm now varies on slides 3, 4 and 6, with a longer concrete sentence beside a short punch. Leave these lines as they are.",
+     "slide 4 (optional, only if you touch it again): every detail is something seen. One sound would add texture without a new fact, such as the phone buzzing nonstop on the desk during the hearing. Keep it to a clause inside the existing sentence so the slide stays the same length.",
+     "slide 7: two slides now open with \"Then\" (slide 3's \"Then the teams start arriving\" and slide 7's \"Then Monday comes\"). If you want slide 7 to land harder, open on \"Monday,\" with no \"Then\", for example \"Monday. The promotion list drops.\" Keep the punchline exactly as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "They also heard \"next cycle pakka\" in the appraisal meeting. They nodded through a speech about bandwidth. Then they typed back, \"Sure, thanks.\"",
+      "why": "stacked three-beat list, narrates instead of landing",
+      "try": "Same guys heard \"next cycle pakka\" in their appraisal and sat through a whole speech on bandwidth. Their full review of it: \"Sure, thanks.\""
+     },
+     {
+      "where": "slide 3",
+      "line": "Then the teams start arriving. Each has a batting order, a backup keeper and a note: \"trust me on this.\"",
+      "why": "scene narration, list-y build",
+      "try": "Then everyone posts their own XI, batting order and backup keeper included. Signed off with \"trust me on this.\""
+     },
+     {
+      "where": "slide 7",
+      "line": "Then Monday comes. The promotion list drops. The chat that sacked Gambhir by tea writes to the boss. \"Congrats, well deserved!\"",
+      "why": "choppy scene narration, another 'Then'",
+      "try": "Monday, the promotion list drops. The chat that sacked Gambhir by tea has one line for the boss: \"Congrats, well deserved!\""
+     },
+     {
+      "where": "cover",
+      "line": "Ten selectors in every group chat. Zero say at the office.",
+      "why": "engineered mirrored pair",
+      "try": "Every group chat has ten selectors. Not one of them gets a say at work."
+     },
+     {
+      "where": "end.save",
+      "line": "Read it again the next time the XI drops before your appraisal.",
+      "why": "stiff, written phrasing",
+      "try": "Save it for the next time the XI drops in appraisal week."
+     }
+    ],
+    "best": "Your office group needed less time. Gambhir was found guilty before the anthem ended."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 6): 'They also heard \"next cycle pakka\" in the appraisal meeting. They nodded through a speech about bandwidth. Then they typed back, \"Sure, thanks.\"' reads as stacked three-beat list, narrates instead of landing. Say it the way he would, e.g. 'Same guys heard \"next cycle pakka\" in their appraisal and sat through a whole speech on bandwidth. Their full review of it: \"Sure, thanks.\"' (his register, your words, same facts).",
+    "Not Varun (slide 3): 'Then the teams start arriving. Each has a batting order, a backup keeper and a note: \"trust me on this.\"' reads as scene narration, list-y build. Say it the way he would, e.g. 'Then everyone posts their own XI, batting order and backup keeper included. Signed off with \"trust me on this.\"' (his register, your words, same facts).",
+    "Not Varun (slide 7): 'Then Monday comes. The promotion list drops. The chat that sacked Gambhir by tea writes to the boss. \"Congrats, well deserved!\"' reads as choppy scene narration, another 'Then'. Say it the way he would, e.g. 'Monday, the promotion list drops. The chat that sacked Gambhir by tea has one line for the boss: \"Congrats, well deserved!\"' (his register, your words, same facts).",
+    "Not Varun (cover): 'Ten selectors in every group chat. Zero say at the office.' reads as engineered mirrored pair. Say it the way he would, e.g. 'Every group chat has ten selectors. Not one of them gets a say at work.' (his register, your words, same facts).",
+    "Not Varun (end.save): 'Read it again the next time the XI drops before your appraisal.' reads as stiff, written phrasing. Say it the way he would, e.g. 'Save it for the next time the XI drops in appraisal week.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All five notes are settled. Slide 3 now reads as one flowing line ('Then everyone drops their own XI, batting order and backup keeper sorted'). Slide 6 lands with 'Their entire review of it: \"Sure, thanks.\"' Slide 7 ends on the callback punchline. The cover sub is no longer a mirrored pair, and the save line is plain speech. No new hard failures: Siraj at Wellington, Gill's \"quite tough\" and the anger at Gambhir all match the sources, 'last month' holds against the 19 November date, and there is no 'I' and no invented meeting or result. Ship as is."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Your office group needed less time. Gambhir was found guilty before the anthem ended."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "People who loudly judge the cricket team selection in the group chat stay silent and polite when it comes to real decisions about their own jobs and bosses.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "Siraj, Wellington, Gill's quote and Gambhir dropped in with no setup; had to guess it's about team selection and the coach"
+     },
+     {
+      "slide": 5,
+      "why": "Jump from cricket chat to office team lead and HR email; 'Nobody asked them either' is unclear about who wasn't asked what"
+     },
+     {
+      "slide": 6,
+      "why": "'Next cycle pakka' and bandwidth speech need guessing, it's a promotion being deferred; link to the previous slide is loose"
+     },
+     {
+      "slide": 7,
+      "why": "Promotion list and 'boss' appear suddenly; had to connect Gambhir sacked by tea with congratulating the boss"
+     }
+    ],
+    "ideas": [
+     "Indians are fierce cricket-selection critics in group chats but meek and agreeable toward their own workplace authority"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'People who loudly judge the cricket team selection in the group chat stay silent and polite when it comes to real decisions about their own jobs and bosses.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear (slide 2): a first-time reader got lost here: Siraj, Wellington, Gill's quote and Gambhir dropped in with no setup; had to guess it's about team selection and the coach. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: Jump from cricket chat to office team lead and HR email; 'Nobody asked them either' is unclear about who wasn't asked what. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: 'Next cycle pakka' and bandwidth speech need guessing, it's a promotion being deferred; link to the previous slide is loose. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: Promotion list and 'boss' appear suddenly; had to connect Gambhir sacked by tea with congratulating the boss. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Slide 3 has 32 words; the limit is 30. It is too much to read on one screen: cut an extra example or repeated line, or move a beat to its own slide.",
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T10:48:19.937623+00:00",
+ "sources": [
+  {
+   "url": "https://www.wisden.com/series/new-zealand-vs-india-m-2026/cricket-news/mohammed-siraj-dropped-decoding-indias-shock-selection-call",
+   "fact": "India left Siraj out of the Wellington Test XI, and the decision was publicly criticised straight away by Gavaskar and Bhogle, while captain Gill and the bowling coach defended it as a hard call.",
+   "stance": "neutral: The page confirms the news peg and the public, emotional reaction to the selection. It says nothing about workplaces or employee influence, so it neither supports nor contradicts the reason. It also shows the decision was reasoned (batting depth, form, workload) and that the final call rested with the captain, not fans.",
+   "excerpt": "Captain Shubman Gill said depth would shape the XI, noting \"Akash can bat a bit, Anshul can bat a bit.\" Akash Deep and Anshul Kamboj were picked over Siraj. Siraj took five wickets at 28.60 in three Tests this year, and his pace dipped during the Sri Lanka series. Sunil Gavaskar: \"I don't think he has let India down. He has never let India down.\" Harsha Bhogle: \"Flabbergasted and disappointed that India have left out Siraj.\" Morne Morkel called Siraj \"a world-class performer\" and said the final call rested with Gill. Gill said it was \"Quite tough, you know.\"",
+   "date": "2026-11-19"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "India's XI is the one [boss's call] we all overrule",
+   "sub": "Ten selectors in every group chat. Zero at the appraisal."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "We pick India's XI better than the selectors. It's the only boss's call we ever get to overrule.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Which call, and who's overruling it?"
+   },
+   {
+    "paragraphs": [
+     "Last month India dropped Siraj for the Wellington Test. Captain Gill called it \"quite tough.\"",
+     "Your group chat found it easy. Coach Gambhir got blamed before the first ball."
+    ],
+    "why_swipe": "What does the chat do after the verdict?"
+   },
+   {
+    "paragraphs": [
+     "Then everyone posts their own XI. It has the batting order and the backup keeper. It even has a Ranji bowler nobody's heard of.",
+     "Each one ends with \"trust me on this.\""
+    ],
+    "why_swipe": "How serious does it get?"
+   },
+   {
+    "paragraphs": [
+     "By lunch it's a full hearing. The loudest voice is one guy. He stays on mute through every Monday stand-up.",
+     "Now he types three paragraphs on bowling workload."
+    ],
+    "why_swipe": "What's he like when his own office makes a call?"
+   },
+   {
+    "paragraphs": [
+     "Yet his own office picked a new team lead. He heard about it in an HR email. His whole reaction was a clap emoji."
+    ],
+    "why_swipe": "And when the call is about his own career?"
+   },
+   {
+    "paragraphs": [
+     "Same with his appraisal. His manager pushed his promotion to next year. All he got was \"next cycle pakka.\"",
+     "The great selector said, \"Sure, thanks.\""
+    ],
+    "why_swipe": "So what happens when the office team sheet comes out?"
+   },
+   {
+    "paragraphs": [
+     "So when his office's promotion list drops, there's no rival XI. By tea he had sacked Gambhir. In the team group he types one line: \"Congrats, well deserved!\""
+    ]
+   }
+  ],
+  "end": {
+   "save": "Keep it for the next time the XI drops in appraisal week.",
+   "send": "Send to the friend with a full XI ready at every toss. He never asks why he missed the new project.",
+   "promise": "How Indians really think, minus the filter."
+  },
+  "alt_text": "A seven-slide text post roasting how we overrule India's team selection in group chats but accept every call our own bosses make. When India dropped Siraj for the Wellington Test and Gill called it quite tough, the group chat blamed coach Gambhir before the first ball and everyone posted their own XI, down to the backup keeper. The loudest voice is the guy who stays on mute through every Monday stand-up. Yet he learned about his new team lead from an HR email and replied with a clap emoji, and when his promotion was pushed with 'next cycle pakka' he said 'Sure, thanks.' It ends with the man who sacked Gambhir by tea typing 'Congrats, well deserved!' when the office promotion list comes out.",
+  "claims": [
+   {
+    "text": "Siraj was left out of India's XI for the Test at Wellington (Basin Reserve) on November 19, 2026, which was last month.",
+    "source_url": "topic"
+   },
+   {
+    "text": "Captain Gill called the decision \"quite tough.\"",
+    "source_url": "https://www.wisden.com/series/new-zealand-vs-india-m-2026/cricket-news/mohammed-siraj-dropped-decoding-indias-shock-selection-call"
+   },
+   {
+    "text": "Fans aimed their anger at coach Gambhir.",
+    "source_url": "https://khelnow.com/cricket/nz-vs-ind-fans-mohammed-sirajs-omission-202611"
+   }
+  ]
+ }
 }

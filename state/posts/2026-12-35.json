@@ -1,6 +1,6 @@
 {
  "id": "2026-12-35",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-09T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -59,8 +59,456 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "numbers"
  },
- "history": [],
- "updated_at": "2026-12-01T23:00:39.522300+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "9. Question hook: slide 1 ends on \"Cleaner feed, or we stopped asking?\" The account's hook must be a claim that already holds the turn, never a riddle or a question.",
+     "4. No payoff for the numbers shape: the one number (\"report recommended reels half as often\") never reaches the reader's life. The post drops it after slide 2, never answers the cover's either/or, and the close (\"On day 8, open Explore\") makes no link back to the halved reports."
+    ],
+    "scores": {
+     "hook": 3,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 3,
+     "payoff": 3,
+     "voice": 3,
+     "eq": 3,
+     "iq": 3,
+     "story": 3,
+     "tight": 3,
+     "clear": 3,
+     "informative": 3
+    },
+    "notes": [
+     "slide 1: Replace the question with a claim that holds the turn. Example: \"Meta says Indians report bad recommendations half as often now. Our thumbs never stopped asking for them.\" Also keep the source's wording. Meta says \"recommended content\", not \"reels\", so \"report recommended reels\" narrows the fact. Use \"recommended content\" or \"what Instagram recommends\".",
+     "slides 8-9: Make the number land in the reader's life and answer the cover. The halving counts complaints, not pauses: fewer people tap report, while the stops, comments and forwards from slides 5-6 carry on. Say that plainly on slide 8. Then let the close tie the test back to the number, so the last line turns \"half as often\" into the reader's own week (one tap of the button against every reel they stopped on). Keep one ending only: the test, with the sting folded in. Don't add a separate jab after it.",
+     "slides 2-3: Cut the origin line \"That's from Meta's own update on 16 November.\" It is a news recap and repeats slide 1. Fold what Meta tuned (less suggestive and violent stuff people said they didn't want) into slide 1 or 2 in one line. Merge \"So yes, someone was listening.\" into slide 4's concession so the post reaches the reader's own scroll by slide 3 instead of slide 5.",
+     "slide 5 or 8: The because is missing. The post says the system counts watch time but never says who gains. Add one plain line from the topic's because: Meta makes its money selling ads against the minutes you spend, so every pause is worth something to it and a complaint isn't. Do not claim a pause outweighs the button by a set amount. Meta publishes no weights, so keep it to 'your stops happen far more often than your taps'.",
+     "slide 6: Every detail is visual. Add one sound where it fits, for example the reel's audio blaring at full volume at 1 am before you fumble to mute it, then watching it anyway. That makes the 'caught' feeling physical."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "9. Question hook: slide 1 ends on \"Cleaner feed, or we stopped asking?\" The account's hook must be a claim that already holds the turn, never a riddle or a question.",
+    "4. No payoff for the numbers shape: the one number (\"report recommended reels half as often\") never reaches the reader's life. The post drops it after slide 2, never answers the cover's either/or, and the close (\"On day 8, open Explore\") makes no link back to the halved reports.",
+    "slide 1: Replace the question with a claim that holds the turn. Example: \"Meta says Indians report bad recommendations half as often now. Our thumbs never stopped asking for them.\" Also keep the source's wording. Meta says \"recommended content\", not \"reels\", so \"report recommended reels\" narrows the fact. Use \"recommended content\" or \"what Instagram recommends\".",
+    "slides 8-9: Make the number land in the reader's life and answer the cover. The halving counts complaints, not pauses: fewer people tap report, while the stops, comments and forwards from slides 5-6 carry on. Say that plainly on slide 8. Then let the close tie the test back to the number, so the last line turns \"half as often\" into the reader's own week (one tap of the button against every reel they stopped on). Keep one ending only: the test, with the sting folded in. Don't add a separate jab after it.",
+    "slides 2-3: Cut the origin line \"That's from Meta's own update on 16 November.\" It is a news recap and repeats slide 1. Fold what Meta tuned (less suggestive and violent stuff people said they didn't want) into slide 1 or 2 in one line. Merge \"So yes, someone was listening.\" into slide 4's concession so the post reaches the reader's own scroll by slide 3 instead of slide 5.",
+    "slide 5 or 8: The because is missing. The post says the system counts watch time but never says who gains. Add one plain line from the topic's because: Meta makes its money selling ads against the minutes you spend, so every pause is worth something to it and a complaint isn't. Do not claim a pause outweighs the button by a set amount. Meta publishes no weights, so keep it to 'your stops happen far more often than your taps'.",
+    "slide 6: Every detail is visual. Add one sound where it fits, for example the reel's audio blaring at full volume at 1 am before you fumble to mute it, then watching it anyway. That makes the 'caught' feeling physical."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 7: \"Fewer of us tap the button\" mixes up two actions. 'The button' on slide 3 is Not Interested, but Meta's number counts reports. Write \"Fewer of us report\" so the number stays exactly what Meta measured. Also cut \"the pauses, comments and forwards never went anywhere\" down to \"the stops never went anywhere\". Slide 6 already counted those three votes, so saying them again makes slide 7 repeat it.",
+     "slide 1: \"report what Instagram recommends half as often\" drops Meta's own hedge. The source says \"about half as often\". Write \"about half as often\" so the wording is no stronger than the source.",
+     "slide 2: \"It tuned the India feed...\" Here \"It\" could mean Instagram or Meta. Start with \"Meta tuned the India feed...\" so a first-time reader doesn't stop to work out who did it.",
+     "alt_text: it says \"A seven-slide text post\", but the post has nine slides. Fix the count so the description matches what screen-reader users get."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "That's why the feed never feels fixed. The halving counts reports, not stops. Fewer of us tap the button, but the pauses, comments and forwards never went anywhere.",
+      "why": "over-explained; restates the turn slide 6 and the cover already landed, with a second 'X, not Y'",
+      "try": "That's why the feed never feels fixed. Fewer of us hit report. The pausing, commenting and forwarding never slowed down one bit."
+     },
+     {
+      "where": "slide 5",
+      "line": "You tap the button once. Then the next reel blares, you fumble for mute and watch it anyway. You open the comments and send it to the group.",
+      "why": "scene narration; three beats of action before any point",
+      "try": "One tap on 'Not Interested'. Then you watch the next one on mute anyway, read the comments and forward it to the group."
+     }
+    ],
+    "best": "That's one complaint and three votes."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 7): 'That's why the feed never feels fixed. The halving counts reports, not stops. Fewer of us tap the button, but the pauses, comments and forwards never went anywhere.' reads as over-explained; restates the turn slide 6 and the cover already landed, with a second 'X, not Y'. Say it the way he would, e.g. 'That's why the feed never feels fixed. Fewer of us hit report. The pausing, commenting and forwarding never slowed down one bit.' (his register, your words, same facts).",
+    "Not Varun (slide 5): 'You tap the button once. Then the next reel blares, you fumble for mute and watch it anyway. You open the comments and send it to the group.' reads as scene narration; three beats of action before any point. Say it the way he would, e.g. 'One tap on 'Not Interested'. Then you watch the next one on mute anyway, read the comments and forward it to the group.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both notes are settled. Slide 5 ('You tap 'Not Interested' once. Then you watch the next one on mute anyway, read the comments and forward it to the group.') now makes its point in one line instead of narrating a scene. Slide 7 ('Fewer of us hit report these days. The pausing, commenting and forwarding kept going all along.') no longer repeats the 'X, not Y' turn. Neither edit repeats another slide or adds an invented specific.",
+     "slide 7: the 'pausing, commenting and forwarding' list echoes slide 5's three actions closely. That is acceptable as a callback. If the writer touches it, 'The pausing never stopped' alone would carry the beat with less repetition. Optional, not required."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [],
+    "best": "Meta sells ads between those reels, so every second you stay is worth money. A complaint isn't."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Indians report fewer unwanted reels, but the feed still isn't fixed because Meta's system goes by what we watch, comment on and forward, not what we tap 'Not Interested' on.",
+    "reason": "Meta earns from ads between reels, so the time we spend watching counts as votes, while a complaint earns nothing.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'report what Instagram recommends half as often' is a bit of a stretch to parse, and the thumbs line is vague"
+     },
+     {
+      "slide": 3,
+      "why": "slightly unclear whether 'someone was listening' is praise or setup for a twist"
+     },
+     {
+      "slide": 8,
+      "why": "'scroll past if your mom was watching' came out of nowhere, a sudden shift to a challenge"
+     },
+     {
+      "slide": 9,
+      "why": "'That's the feed you said you wanted' is not explained, why Explore and why day 8"
+     }
+    ],
+    "ideas": [
+     "Complaints are fewer but watching, commenting and forwarding signal what we really want, so the feed isn't fixed",
+     "One-week challenge to stop engaging with stuff you'd be embarrassed by"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 1): a first-time reader got lost here: 'report what Instagram recommends half as often' is a bit of a stretch to parse, and the thumbs line is vague. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 3): a first-time reader got lost here: slightly unclear whether 'someone was listening' is praise or setup for a twist. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 'scroll past if your mom was watching' came out of nowhere, a sudden shift to a challenge. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 9): a first-time reader got lost here: 'That's the feed you said you wanted' is not explained, why Explore and why day 8. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Settled: slide 1 now parses on one read ('report Instagram's suggested posts half as often as last year. We still stop on them.'). Slide 3 reads clearly as a concession. Slide 8 is set up by slide 7's question. Slide 9 explains what Explore is and why you check it on day 8.",
+     "slide 3: 'the button works too' points to a button the reader hasn't met yet, because slide 2 is about Meta's tuning. Name it on first mention so the pickup is instant, for example 'And credit where it's due, your own button works too. Tap Not Interested and Meta says that creator goes.' Polish only, not a blocker.",
+     "slide 8: 'any reel you'd scroll past if your mom was sitting next to you' reads in a slightly roundabout way. 'Any reel you'd quickly scroll past if your mom was sitting next to you' keeps the same test and makes the embarrassment land faster. Optional."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "That's why the feed never feels fixed. Fewer of us hit report these days. The pausing, commenting and forwarding kept going all along.",
+      "why": "over-explained recap, triple list after slide 6 already landed it",
+      "try": "That's why the feed never feels fixed. We got lazy about hitting report. Pausing, commenting, forwarding? Never took a day off."
+     }
+    ],
+    "best": "So the dance reel you 'didn't mean to' see twice counts as a vote."
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Instagram's feed doesn't feel fixed because it goes by how long we watch, comment and forward, not by our complaints or 'Not Interested' taps, so test it by not stopping on anything for a week.",
+    "reason": "Meta earns from ads between reels, so time spent watching is worth money to it while a complaint is not.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "Opening stat about reporting suggested posts half as often is a bit hard to follow; unclear why it matters yet"
+     },
+     {
+      "slide": 2,
+      "why": "Jump to Meta tuning the India feed feels like it came from nowhere; the 'we said we didn't want' claim isn't explained"
+     },
+     {
+      "slide": 8,
+      "why": "Shift from explanation to a weekly test; the 'mom sitting next to you' rule needed a re-read"
+     },
+     {
+      "slide": 9,
+      "why": "'Don't report anything' and 'who was choosing' needed a re-read; unclear what Explore change proves"
+     }
+    ],
+    "ideas": [
+     "Meta says the feed was tuned and Not Interested works",
+     "Watch time counts as votes, so complaints are outweighed because ads make attention valuable",
+     "One-week test of not stopping on reels and checking Explore"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear (slide 1): a first-time reader got lost here: Opening stat about reporting suggested posts half as often is a bit hard to follow; unclear why it matters yet. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 2): a first-time reader got lost here: Jump to Meta tuning the India feed feels like it came from nowhere; the 'we said we didn't want' claim isn't explained. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: Shift from explanation to a weekly test; the 'mom sitting next to you' rule needed a re-read. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 9): a first-time reader got lost here: 'Don't report anything' and 'who was choosing' needed a re-read; unclear what Explore change proves. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 3 separate ideas (Meta says the feed was tuned and Not Interested works; Watch time counts as votes, so complaints are outweighed because ads make attention valuable; One-week test of not stopping on reels and checking Explore). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 3,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Slide 1: the earlier note is mostly settled, but \"Yet we still stop.\" leaves a first-time reader asking 'stop what?'. Name the action: \"Yet we still stop on them mid-scroll.\" or \"Yet our thumbs still stop on them.\" That one word makes the claim clear in two seconds without giving away the votes idea.",
+     "Slide 7: settled, but \"don't stop on any reel you'd swipe past fast if your mom could see your screen\" has two motions ('don't stop', 'swipe past fast') in one rule. Use one: \"Just don't pause on any reel you'd hide if your mom looked at your screen.\" It reads in a single pass and keeps the sting.",
+     "Slide 8: settled. The ending now says plainly what Explore proves. Keep \"day 8\" and \"your pauses were picking the feed all along\" as they are, because that line is the one people will repeat.",
+     "Slide 2: settled. It now explains the change Meta made and the people who didn't want it. Leave it, and don't add the reports figure back here, because the cover already carries it.",
+     "Slide 6: keep \"The pausing, commenting and forwarding kept going all along\" framed as the account's read of the number, as it is now. Don't harden it into a claim that Meta's data shows this, because the sources give no figure on watch behaviour."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "That's why the feed never feels fixed. Fewer of us hit report these days. The pausing, commenting and forwarding kept going all along.",
+      "why": "over-explained, turn spelled out after slide 5 landed it, plus a triple list",
+      "try": "So that halving isn't the feed getting cleaner. It's just fewer of us bothering to hit report. The thumb never stopped stopping."
+     },
+     {
+      "where": "cover",
+      "line": "The feed counts what you stop on, not what you report.",
+      "why": "engineered mirrored 'X, not Y' pair",
+      "try": "Your report is one tap. Your pause is the real vote."
+     },
+     {
+      "where": "slide 1",
+      "line": "Meta says Indians report Instagram's suggested reels half as often as last year. Yet we still stop.",
+      "why": "stiff written 'Yet', punch lands flat",
+      "try": "Meta says Indians report Instagram's suggested reels half as much as last year. Funny thing is, we're still stopping on them."
+     },
+     {
+      "where": "slide 2",
+      "line": "Meta says it tuned the India feed. It now pushes less of the suggestive and violent stuff people didn't want. Tap 'Not Interested' and Meta says that creator goes.",
+      "why": "press-release narration, 'Meta says' stacked, no attitude",
+      "try": "Meta's version: it tuned the India feed to push less of the suggestive and violent stuff people didn't want. Hit 'Not Interested' and that creator is gone. Apparently."
+     },
+     {
+      "where": "slide 7",
+      "line": "So run a test on yourself for one week. Report nothing. Just don't stop on any reel you'd swipe past fast if your mom could see your screen.",
+      "why": "coach voice opener, 'run a test on yourself'",
+      "try": "Try this for one week. Report nothing. Just don't stop on any reel you'd swipe past fast if your mom could see your screen."
+     }
+    ],
+    "best": "Send to the friend who keeps saying their feed is full of junk and forwards you that junk every night."
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Not Varun (slide 6): 'That's why the feed never feels fixed. Fewer of us hit report these days. The pausing, commenting and forwarding kept going all along.' reads as over-explained, turn spelled out after slide 5 landed it, plus a triple list. Say it the way he would, e.g. 'So that halving isn't the feed getting cleaner. It's just fewer of us bothering to hit report. The thumb never stopped stopping.' (his register, your words, same facts).",
+    "Not Varun (cover): 'The feed counts what you stop on, not what you report.' reads as engineered mirrored 'X, not Y' pair. Say it the way he would, e.g. 'Your report is one tap. Your pause is the real vote.' (his register, your words, same facts).",
+    "Not Varun (slide 1): 'Meta says Indians report Instagram's suggested reels half as often as last year. Yet we still stop.' reads as stiff written 'Yet', punch lands flat. Say it the way he would, e.g. 'Meta says Indians report Instagram's suggested reels half as much as last year. Funny thing is, we're still stopping on them.' (his register, your words, same facts).",
+    "Not Varun (slide 2): 'Meta says it tuned the India feed. It now pushes less of the suggestive and violent stuff people didn't want. Tap 'Not Interested' and Meta says that creator goes.' reads as press-release narration, 'Meta says' stacked, no attitude. Say it the way he would, e.g. 'Meta's version: it tuned the India feed to push less of the suggestive and violent stuff people didn't want. Hit 'Not Interested' and that creator is gone. Apparently.' (his register, your words, same facts).",
+    "Not Varun (slide 7): 'So run a test on yourself for one week. Report nothing. Just don't stop on any reel you'd swipe past fast if your mom could see your screen.' reads as coach voice opener, 'run a test on yourself'. Say it the way he would, e.g. 'Try this for one week. Report nothing. Just don't stop on any reel you'd swipe past fast if your mom could see your screen.' (his register, your words, same facts)."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T10:48:20.115688+00:00",
+ "sources": [
+  {
+   "url": "https://transparency.meta.com/features/explaining-ranking/ig-explore/",
+   "fact": "Meta's Explore ranking page lists predicted viewing time and the likelihood of clicking 'Not Interested' as separate inputs, so a stated 'Not Interested' is a real signal but one among many.",
+   "stance": "contradicts: the page shows 'Not Interested' is a modelled signal and does not say dwell time outweighs it. It also does not say the platform earns from time spent, and it gives no weights.",
+   "excerpt": "Prediction: \"The amount of time you’re predicted to spend watching a reel\" | Signal: \"The amount of time you've spent watching reels\" | Prediction: \"How likely you are to click “Not Interested” on a post\" | Signal: \"How many short, squared posts you’ve clicked not interested in the recent past\"",
+   "date": "2026-06-22"
+  },
+  {
+   "url": "https://transparency.meta.com/features/explaining-ranking/ig-feed-recommendations",
+   "fact": "Meta says choosing 'Not Interested' stops posts from that author and tries to demote similar content, while the ranking also uses time-spent predictions.",
+   "stance": "contradicts: the page describes 'Not Interested' as having a concrete effect and does not describe it as a polite lie. It does confirm that time-spent predictions are used, and it does not mention revenue or the relative weight of the signals.",
+   "excerpt": "\"The system will no longer show you posts from that author and will attempt to demote similar content in the future.\" | Prediction: \"How long will the user spend in reels after clicking into a reels post in home feed.\" | Signal: \"How much time spent a viewer on an author for the past 84 days.\"",
+   "date": "2026-06-29"
+  },
+  {
+   "url": "https://dailypioneer.com/india/meta-details-instagram-recommendation-changes-in-india-following-government-review-request",
+   "fact": "Meta says it tuned Instagram recommendations in India to promote less sexually suggestive and violent content, and that Indian users now report recommended content about half as often as a year ago.",
+   "stance": "neutral: the page lists 'Not Interested' and Sensitive Content Control as user controls and does not say whether watch behaviour outweighs stated preferences. It does not discuss revenue from time spent. Other reports said Meta gave no underlying figures.",
+   "excerpt": "Meta says \"these changes have helped reduce the amount of content in India that doesn’t meet its guidelines.\" | \"Sensitive Content Control (which enables users to see less sensitive content in their recommendations).\" | \"Meta is very clear that these are changes to what the platform promotes rather than changes to banning content.\"",
+   "date": "2026-11-18"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Meta says we [report half as often]. Our pauses never stopped.",
+   "sub": "The feed counts what you stop on, not what you report."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Meta says Indians report Instagram's suggested reels half as often as last year. Yet we still stop.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "If we still stop on them, why did the reports drop?"
+   },
+   {
+    "paragraphs": [
+     "Meta says it tuned the India feed. It now pushes less of the suggestive and violent stuff people didn't want. Tap 'Not Interested' and Meta says that creator goes."
+    ],
+    "why_swipe": "So where does the junk keep coming from?"
+   },
+   {
+    "paragraphs": [
+     "But the system counts how long you watch. So the dance reel you 'didn't mean to' see twice counts as a vote."
+    ],
+    "why_swipe": "How many votes are you casting?"
+   },
+   {
+    "paragraphs": [
+     "You tap 'Not Interested' once. Then you watch the next one on mute anyway, read the comments and forward it to the group."
+    ],
+    "why_swipe": "Why does that count for more than the tap?"
+   },
+   {
+    "paragraphs": [
+     "That's one complaint and three votes.",
+     "Meta sells ads between those reels, so every second you stay is worth money. A complaint isn't."
+    ],
+    "why_swipe": "So what did that halving really measure?"
+   },
+   {
+    "paragraphs": [
+     "That's why the feed never feels fixed. Fewer of us hit report these days. The pausing, commenting and forwarding kept going all along."
+    ],
+    "why_swipe": "How do you check whose choice the feed is?"
+   },
+   {
+    "paragraphs": [
+     "So run a test on yourself for one week. Report nothing. Just don't stop on any reel you'd swipe past fast if your mom could see your screen."
+    ],
+    "why_swipe": "And what do you look at after the week?"
+   },
+   {
+    "paragraphs": [
+     "Then open Explore on day 8. If it looks different, your pauses were picking the feed all along."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Come back to this the next time you're about to say your feed has gone bad.",
+   "send": "Send to the friend who keeps saying their feed is full of junk and forwards you that junk every night.",
+   "promise": "Why we do what we do online."
+  },
+  "alt_text": "An eight-slide text post. Meta says Indians report Instagram's suggested reels about half as often as a year ago, after it tuned the India feed to push less suggestive and violent content, and says the Not Interested button removes that creator. But the system also counts how long you watch, and Meta earns from ads shown while you stay. You tap the button once, then pause, comment and share many more times. So the halving counts fewer reports, not fewer stops. It ends with a test: for one week, report nothing and don't stop on any reel you'd swipe past if your mom could see your screen, then open Explore on day 8. If it looks different, your pauses were picking the feed.",
+  "claims": [
+   {
+    "text": "Meta says people in India report recommended content about half as often as a year earlier.",
+    "source_url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/"
+   },
+   {
+    "text": "Meta said it adjusted its recommendation systems for India to catch more sexually suggestive and violent content that Indian users said they don't want to see.",
+    "source_url": "topic"
+   },
+   {
+    "text": "Choosing 'Not Interested' stops posts from that author and tries to demote similar content.",
+    "source_url": "https://transparency.meta.com/features/explaining-ranking/ig-feed-recommendations"
+   },
+   {
+    "text": "Instagram's ranking uses the time you spend watching reels as a signal.",
+    "source_url": "https://transparency.meta.com/features/explaining-ranking/ig-explore/"
+   },
+   {
+    "text": "The platform earns from time spent: Meta sells ads shown between the reels you watch.",
+    "source_url": "topic"
+   }
+  ]
+ }
 }
