@@ -1,6 +1,6 @@
 {
  "id": "2026-12-37",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-07T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -53,8 +53,486 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "rant"
  },
- "history": [],
- "updated_at": "2026-12-02T10:48:20.114989+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 6: \"a rule nobody wrote can't be argued with. It can only be obeyed\" is a near-mirrored line. It also clashes with the close, where one question breaks the rule. Name the real mechanism the topic gives instead: with no text, there is nothing to check, so the same few people on the committee decide what it means and never have to prove anything. Fix: \"There's nothing written to check. So the same few people on the committee decide what it means, and they never have to show you anything.\" Keep the words plain and drop the pair.",
+     "slide 8: \"Here's the joke.\" is a stock connector, and \"moral diktats\" is not a 5th-grade word. Rewrite in plain words that stay within the Tribune source, which covers moral and social diktats and says no RWA can define your guests. For example: \"They have no legal power to police your clothes or pick your guests. And if they try anyway, you're the one who has to prove it.\" Say it with heat. It should read as one more reason to be angry, not a neutral legal aside.",
+     "slides 4-5: the rant is missing the 'excuse they give' beat, so the pile-up stalls on slide 5. Add the line the committee always hides behind, framed as typical, such as \"it's about mutual respect\" or \"it's for everyone's comfort\". This matches the respect defence in the ThePrint source. Let slide 5 hit back at it, so the reader's pulse goes up before the because. Right now slide 5 is one calm sentence. Make it blunter.",
+     "slide 2: add one detail beyond sight that lands the feeling of being watched in your own home. For example, the group pinging all evening while 200 neighbours read a message with your flat number in it. Also make it clear this is aimed at you in public: 'with your flat number in it' is easy to miss. Something like \"Flat B-704, kindly note...\" works, framed as a typical message.",
+     "slide 1: \"Swipe to read →\" is filler on a card that should carry the anger. Replace it with a second line that sets the rant's stakes, for example \"And it's the one they enforce the hardest.\" Then slide 1 promises a fight, not just a fact."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "slide 6: \"a rule nobody wrote can't be argued with. It can only be obeyed\" is a near-mirrored line. It also clashes with the close, where one question breaks the rule. Name the real mechanism the topic gives instead: with no text, there is nothing to check, so the same few people on the committee decide what it means and never have to prove anything. Fix: \"There's nothing written to check. So the same few people on the committee decide what it means, and they never have to show you anything.\" Keep the words plain and drop the pair.",
+    "slide 8: \"Here's the joke.\" is a stock connector, and \"moral diktats\" is not a 5th-grade word. Rewrite in plain words that stay within the Tribune source, which covers moral and social diktats and says no RWA can define your guests. For example: \"They have no legal power to police your clothes or pick your guests. And if they try anyway, you're the one who has to prove it.\" Say it with heat. It should read as one more reason to be angry, not a neutral legal aside.",
+    "slides 4-5: the rant is missing the 'excuse they give' beat, so the pile-up stalls on slide 5. Add the line the committee always hides behind, framed as typical, such as \"it's about mutual respect\" or \"it's for everyone's comfort\". This matches the respect defence in the ThePrint source. Let slide 5 hit back at it, so the reader's pulse goes up before the because. Right now slide 5 is one calm sentence. Make it blunter.",
+    "slide 2: add one detail beyond sight that lands the feeling of being watched in your own home. For example, the group pinging all evening while 200 neighbours read a message with your flat number in it. Also make it clear this is aimed at you in public: 'with your flat number in it' is easy to miss. Something like \"Flat B-704, kindly note...\" works, framed as a typical message.",
+    "slide 1: \"Swipe to read →\" is filler on a card that should carry the anger. Replace it with a second line that sets the rant's stakes, for example \"And it's the one they enforce the hardest.\" Then slide 1 promises a fight, not just a fact."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 8: \"you're the one who has to prove it\" leaves the reader asking: prove what? Say what has to be proved and keep the heat: \"But if they try anyway, you're the one who has to prove them wrong.\" This stays within the Tribune line that the burden of proof falls on the resident.",
+     "slide 2: the flat number now reads as public, so that part of the note is settled. It still has no detail beyond sight. Add one sound, in the same plain words, for example: \"It lands on the society WhatsApp group, and your phone keeps buzzing all evening while every neighbour reads it.\" That carries the feeling of being watched in your own home.",
+     "slide 1: \"And they enforce it the hardest.\" doesn't say who \"they\" are, because the committee hasn't come up yet. Make it \"And the committee enforces it the hardest.\" A stranger then knows who the fight is with.",
+     "alt_text: it still mentions \"residents who pay the same maintenance get inspected in the lobby\", which is no longer on any slide. Change it to match slide 5 (\"Respect, from the people tracking your guests and your gym tights\") so the alt text describes the post as it now reads."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "end.send",
+      "line": "Send to the friend who rents and has stopped asking questions so the owner never gets a call.",
+      "why": "stiff, over-explained, runs on",
+      "try": "Send to the friend who rents and just changes before going down."
+     },
+     {
+      "where": "slide 9",
+      "line": "Next time someone quotes a society rule at you, ask one thing, calmly: \"Which page?\"",
+      "why": "coach voice, 'ask one thing, calmly'",
+      "try": "Next time someone quotes a society rule at you, just ask: \"Which page?\""
+     }
+    ],
+    "best": "And if you rent, forget it. The owner is one phone call away, so you nod, delete the message and change before you go down."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (end.send): 'Send to the friend who rents and has stopped asking questions so the owner never gets a call.' reads as stiff, over-explained, runs on. Say it the way he would, e.g. 'Send to the friend who rents and just changes before going down.' (his register, your words, same facts).",
+    "Not Varun (slide 9): 'Next time someone quotes a society rule at you, ask one thing, calmly: \"Which page?\"' reads as coach voice, 'ask one thing, calmly'. Say it the way he would, e.g. 'Next time someone quotes a society rule at you, just ask: \"Which page?\"' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both revision notes are settled. end.send now reads 'Send to the friend who rents and just changes before going down.', which is short and in his voice. Slide 9 now reads 'Next time someone quotes a society rule at you, just ask: \"Which page?\"', so the coach phrasing is gone and the dare lands flat and unpolite, as a rant should.",
+     "No new hard failures from the edits. Slide 9 and the send line don't repeat any other slide. Slide 8 stays within the Tribune source: no legal authority over moral or social diktats or guests, and the onus is on the resident. The 'mutual respect' line matches ThePrint. The B-704 / 10 pm message is framed as a typical scene, so it is texture, not data.",
+     "No further changes needed. Send to the owner."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Then watch how fast the rule turns into a request."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Housing society committees enforce unwritten rules through public messages and vague phrases like 'mutual respect', but they have no legal power over your clothes or guests, so you should ask them to show the written rule.",
+    "reason": "Because the rules aren't written anywhere, nothing can be checked, so a few committee members decide what they mean and never have to show proof.",
+    "lost": [
+     {
+      "slide": 4,
+      "why": "'Then it spreads' feels like a jump; gym tights example comes from nowhere, unclear whose message or rule it is"
+     },
+     {
+      "slide": 5,
+      "why": "'the line they always hide behind' - who is 'they' and who said it, not set up"
+     },
+     {
+      "slide": 7,
+      "why": "jump to renters and owner being a phone call away; owner's role not explained, seems like a new point"
+     },
+     {
+      "slide": 8,
+      "why": "claim about no legal power is stated flatly with no source, then 'you have to prove it' is confusing, prove what"
+     }
+    ],
+    "ideas": [
+     "Unwritten society rules are enforced hard and publicly without any bylaw backing",
+     "Vague 'mutual respect' lets a few committee members decide with no accountability",
+     "Tenants are especially pressured to comply",
+     "Committee has no legal power, so ask 'Which page?'"
+    ],
+    "endings": 3,
+    "point_matches": false,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'Housing society committees enforce unwritten rules through public messages and vague phrases like 'mutual respect', but they have no legal power over your clothes or guests, so you should ask them to show the written rule.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear (slide 4): a first-time reader got lost here: 'Then it spreads' feels like a jump; gym tights example comes from nowhere, unclear whose message or rule it is. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: 'the line they always hide behind' - who is 'they' and who said it, not set up. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: jump to renters and owner being a phone call away; owner's role not explained, seems like a new point. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: claim about no legal power is stated flatly with no source, then 'you have to prove it' is confusing, prove what. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 4 separate ideas (Unwritten society rules are enforced hard and publicly without any bylaw backing; Vague 'mutual respect' lets a few committee members decide with no accountability; Tenants are especially pressured to comply; Committee has no legal power, so ask 'Which page?'). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 4
+    },
+    "notes": [
+     "Revision note on sentence length is settled. Slide 2 now pairs a long scene sentence with the quoted message. Slide 4 sets a long, concrete committee sentence against the short \"Not in the bylaws either.\" Slide 7 builds from short beats into the longer, stinging \"So you nod, delete it and change before you go down.\" The rhythm now varies and reads like a person.",
+     "slide 2: optional. Nothing in the post goes beyond sight. One sound would put the reader inside the moment, for example the group pinging while you're mid-dinner just before the message lands. Keep it to a few words so the slide stays tight."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "So the same few people on the committee decide what it means. They never have to show you anything.",
+      "why": "over-explained, slightly essay ('decide what it means')",
+      "try": "So it means whatever the same few committee uncles say it means. And they never have to show you a thing."
+     }
+    ],
+    "best": "Ask the secretary where it's written. You don't get a page number. You get \"it's about mutual respect.\""
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Housing society committees enforce unwritten rules that aren't in the bylaws, and renters especially are pressured into obeying them, so you should ask which page the rule is written on.",
+    "reason": "Because nothing is written down to check, the same few committee members get to decide what the rules mean without ever having to show anyone proof.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "Slide starts with 'Because there's nothing written' and the 'It' being explained is a bit vague; had to re-read to link it to the committee's power"
+     },
+     {
+      "slide": 7,
+      "why": "Jump to renters and owner getting a call, a new angle; the 'he' (owner) appears suddenly and the change-clothes line needed a re-read"
+     }
+    ],
+    "ideas": [
+     "Societies enforce unwritten rules through committee power, hitting renters hardest, and asking 'Which page?' exposes them"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'Housing society committees enforce unwritten rules that aren't in the bylaws, and renters especially are pressured into obeying them, so you should ask which page the rule is written on.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear (slide 6): a first-time reader got lost here: Slide starts with 'Because there's nothing written' and the 'It' being explained is a bit vague; had to re-read to link it to the committee's power. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: Jump to renters and owner getting a call, a new angle; the 'he' (owner) appears suddenly and the change-clothes line needed a re-read. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Note 1 is settled. Slide 1 now states the take plainly: \"strictest rules were never written down. They run on who says them.\" Slide 2 then shows a real-looking group message right away. A first-time reader gets the point by slide 2.",
+     "Note 2 (slide 6) is settled. \"And 'respect' means whatever the committee says it means that week\" picks up the secretary's line from slide 5, and the power point now follows in plain words. Keep it as is.",
+     "Note 3 (slide 7) is settled. The sudden 'he' is gone. \"They call your flat's owner\" links the committee to the renter's risk in one step, and the gym-tights line moved to slide 8, where it reads as the result. Keep it as is.",
+     "Slide 8 is optional, not required. It is the one quiet beat in a rant. If the writer touches it again, end it on the tired anger the topic names, for example by adding a short flat line about having to explain yourself in your own building. It must not read as acceptance."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "Since nothing is written, the same few people get to decide. They never have to prove anything to you.",
+      "why": "over-explained, essay logic spelled out after the respect line already landed",
+      "try": "Nothing on paper, nothing to check. So the same few people decide, and they never owe you a reason."
+     }
+    ],
+    "best": "So you stop asking, and you change out of the gym tights before going down."
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "Housing society committees enforce rules that aren't in the written bylaws, and because nothing is written they can make people comply without ever having to justify it, so you should ask which page the rule is on.",
+    "reason": "Since the rules are unwritten, the same few committee people decide what they mean and never have to prove anything, and they can pressure renters through their owners.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "two ideas packed in one slide: 'respect' meaning whatever they say, then a separate line about the same few people deciding; had to re-read"
+     },
+     {
+      "slide": 7,
+      "why": "jump to renters and the owner being called, seems to come from nowhere after the secretary scene"
+     },
+     {
+      "slide": 8,
+      "why": "'you stop asking' and changing out of gym tights is a quick jump back to the earlier example, slightly unclear link"
+     }
+    ],
+    "ideas": [
+     "Societies enforce unwritten rules through committee authority, and asking 'which page?' exposes that they're just requests"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Unclear (slide 6): a first-time reader got lost here: two ideas packed in one slide: 'respect' meaning whatever they say, then a separate line about the same few people deciding; had to re-read. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: jump to renters and the owner being called, seems to come from nowhere after the secretary scene. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 'you stop asking' and changing out of gym tights is a quick jump back to the earlier example, slightly unclear link. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All three notes are settled. Slide 6 now carries one idea that follows from slide 5's 'mutual respect': respect isn't written either, so it means whatever the committee decides and they never have to prove anything. Slide 7 is now tied to slide 6 with 'Which is why'. Slide 8 follows from slide 7, since the renter quietly complies. No new hard failures.",
+     "Slide 7 (optional polish, not required to pass): 'Which is why renters almost never push back' links to slide 6, but the logic between them is implied. If it fits naturally, add a few words so the reader sees why it hits renters hardest: there is no page to argue with, only a phone call to the owner. Keep it to one sentence and keep the rant's edge."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "Which is why renters almost never push back. If you rent, the committee doesn't argue with you. It calls your flat's owner. Then your lease renewal starts to look shaky.",
+      "why": "hedged and polite where he'd be blunt",
+      "try": "And renters don't push back. The committee won't even argue with you. It calls your flat's owner. Suddenly your lease renewal is \"dekhte hain.\""
+     },
+     {
+      "where": "slide 6",
+      "line": "And \"respect\" isn't written anywhere either. It means whatever the committee decides that week. So they never have to prove anything to you.",
+      "why": "over-explained; the turn already landed",
+      "try": "And \"respect\" isn't in the bylaws either. It means whatever the committee decides that week. Very convenient."
+     }
+    ],
+    "best": "Ask the secretary where it's written. You don't get a page number. You get \"it's about mutual respect.\""
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Not Varun (slide 7): 'Which is why renters almost never push back. If you rent, the committee doesn't argue with you. It calls your flat's owner. Then your lease renewal starts to look shaky.' reads as hedged and polite where he'd be blunt. Say it the way he would, e.g. 'And renters don't push back. The committee won't even argue with you. It calls your flat's owner. Suddenly your lease renewal is \"dekhte hain.\"' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'And \"respect\" isn't written anywhere either. It means whatever the committee decides that week. So they never have to prove anything to you.' reads as over-explained; the turn already landed. Say it the way he would, e.g. 'And \"respect\" isn't in the bylaws either. It means whatever the committee decides that week. Very convenient.' (his register, your words, same facts)."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T11:07:36.336568+00:00",
+ "sources": [
+  {
+   "url": "https://www.tribuneindia.com/news/archive/features/rwas-can-t-be-urban-khaps-584357",
+   "fact": "Legal opinion cited by The Tribune says an RWA has no legal authority to issue moral or social diktats, but the burden of proving a diktat is illegal falls on the resident.",
+   "stance": "Partly supports: it says RWAs routinely issue unwritten-style diktats to residents, including single tenants, and the onus is on the victim, which favours whoever interprets the rule. It also contradicts the claim's framing, because it says such rules have no legal force and a resident can sue.",
+   "excerpt": "issue moral and ethical diktats to the residents as a routine. | issued diktats to single tenants against entertaining guests of the opposite sex. | has no legal authority to issue moral, ethical and social diktats to its residents | any bylaw can't ever be in contravention to the law of the land. | can file a suit under Section 6 of the Societies Registration Act, 1960. | the onus of proving the illegal dictat is on the victim. | no RWA or landlord can define who should be their guest",
+   "date": "2018-05-05"
+  },
+  {
+   "url": "https://theprint.in/india/respect-each-other-greater-noida-society-bans-nighties-lungis-in-common-areas/1626259",
+   "fact": "In June 2023 the RWA of Himsagar Apartments, Greater Noida, issued a written notice asking residents not to wear lungis and nighties in common areas, and its president defended it as a matter of mutual respect.",
+   "stance": "Contradicts in part: this dress rule was put in writing as a circular, not left unwritten. It supports the point that committees set dress norms by appeal to 'respect' and that residents pushed back online.",
+   "excerpt": "Dress code for walking in the premises of the society | everyone is requested not to roam around wearing lungi and nightie which are home wear. | has sparked much protest online | So we need to respect each other.",
+   "date": "2023-06-14"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Your society's strictest rules are the ones [never written down]",
+   "sub": "They run on who says them, not on any bylaw."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Your housing society's strictest rules were never written down. They run on who says them, not on paper.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Which rule? Every reader already has one in mind."
+   },
+   {
+    "paragraphs": [
+     "It lands on the society WhatsApp group, between the plumber's number and the Diwali photos. It reads like law: \"Flat B-704, kindly note, guests are not allowed after 10 pm.\""
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "So you dig out the bylaws. There's no such line."
+    ],
+    "why_swipe": "If it isn't written, where did it come from, and how many more are there?"
+   },
+   {
+    "paragraphs": [
+     "It's never only guests. The committee calls your gym tights in the clubhouse \"not suitable.\" Not in the bylaws either."
+    ],
+    "why_swipe": "So what do they say when you ask?"
+   },
+   {
+    "paragraphs": [
+     "Ask the secretary where it's written. You don't get a page number. You get \"it's about mutual respect.\""
+    ],
+    "why_swipe": "Why do these rules keep winning?"
+   },
+   {
+    "paragraphs": [
+     "And \"respect\" isn't written anywhere either. It means whatever the committee decides that week. So they never have to prove anything to you."
+    ],
+    "why_swipe": "And who has it worst?"
+   },
+   {
+    "paragraphs": [
+     "Which is why renters almost never push back. If you rent, the committee doesn't argue with you. It calls your flat's owner. Then your lease renewal starts to look shaky."
+    ],
+    "why_swipe": "So what does the renter do?"
+   },
+   {
+    "paragraphs": [
+     "So you stop asking where it's written. You just change out of the gym tights before you go down to the clubhouse."
+    ],
+    "why_swipe": "So what do you actually do the next time it happens?"
+   },
+   {
+    "paragraphs": [
+     "Next time someone quotes a society rule, just ask: \"Which page?\"",
+     "Then watch how fast the rule turns into a request."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open this again the next time your flat number shows up in the society group.",
+   "send": "Send to the friend who rents and just changes before going down.",
+   "promise": "How Indian homes really run."
+  },
+  "alt_text": "A nine-slide text post arguing that the strictest rules in Indian housing societies were never written down and run on who says them, not on paper. A typical message on the society WhatsApp group reads like law, calling out a flat number over a 10 pm guest curfew that isn't in the bylaws. The same committee calls gym tights in the clubhouse 'not suitable', also not in the bylaws. Ask the secretary where it's written and you get 'it's about mutual respect' instead of a page number. Since 'respect' isn't written anywhere either, it means whatever the committee decides that week, so they never have to prove anything. That's why renters rarely push back: the committee calls the flat's owner and the lease renewal starts to look shaky. So renters stop asking and change out of the gym tights before going to the clubhouse. The post ends by daring the reader to ask 'Which page?' when a rule is quoted, and watch it turn into a request.",
+  "claims": [
+   {
+    "text": "Committees defend dress rules as a matter of mutual respect.",
+    "source_url": "https://theprint.in/india/respect-each-other-greater-noida-society-bans-nighties-lungis-in-common-areas/1626259"
+   }
+  ]
+ }
 }

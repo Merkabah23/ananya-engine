@@ -1,6 +1,6 @@
 {
  "id": "2026-12-38",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-09T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,443 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "rant"
  },
- "history": [],
- "updated_at": "2026-12-02T10:48:20.196085+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "7. Dead slide, slide 6: \"So the title can't sort anyone anymore.\" It only restates slide 5, where everyone is already a manager or a lead. It adds no new example, consequence or feeling.",
+     "20. Not smooth: there are three hard two-beat punches, on slide 3 (\"Rent, car, salary. Sorted before the cake is cut.\"), slide 6 (\"So the title can't sort anyone anymore.\") and slide 8 (\"You pay rent on it every month.\"). Slides 5, 6 and 7 read as stacked one-liners instead of one argument that flows."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 3,
+     "eq": 3,
+     "iq": 4,
+     "story": 3,
+     "tight": 2,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 6: Cut this slide. Carry the logic straight from slide 5 into slide 7. For example, end slide 5 on the Team Lead line, then open slide 7 with \"A society name can't be inflated like that.\" The reader goes from inflated titles to the address in one move, with no restating slide in between.",
+     "slide 8: \"You pay rent on it every month\" repeats \"You pay ₹70,000 a month\" one line earlier, so cut it. Use the space for the rant's \"and another thing\": a rented society name is just an inflated title made of bricks. You're paying ₹70,000 a month for the same kind of label you just mocked on LinkedIn. That makes the reader's pulse go up and ties back to slide 5.",
+     "slides 2-4: This is a rant, but these slides read like calm reporting. Bring in the topic's feeling, \"I'm being priced by my pin code\", and say it bluntly. Merge slides 3 and 4 so one beat leads into the next: the rent, car and salary are sorted before the cake is cut, then the job you've spent years on gets a polite nod because the gate already answered. That removes a punch slide and raises the anger.",
+     "slide 1: Delete \"Swipe to read →\". It is filler. Make the stance land as a hard line on its own, and swap the vague \"In Indian cities now\" for the topic's sharper moment: in a new city, people ask which society you live in before they ask what you do.",
+     "slide 7: \"It all says what the title won't\" is vague, so name what it says: your rent band and what stage of life you're at. Keep the gate-app ping, since it is the post's one sound detail. Make it the detail that gives you away, e.g. the whole party hears your society's name every time your Swiggy order reaches the gate."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "7. Dead slide, slide 6: \"So the title can't sort anyone anymore.\" It only restates slide 5, where everyone is already a manager or a lead. It adds no new example, consequence or feeling.",
+    "20. Not smooth: there are three hard two-beat punches, on slide 3 (\"Rent, car, salary. Sorted before the cake is cut.\"), slide 6 (\"So the title can't sort anyone anymore.\") and slide 8 (\"You pay rent on it every month.\"). Slides 5, 6 and 7 read as stacked one-liners instead of one argument that flows.",
+    "slide 6: Cut this slide. Carry the logic straight from slide 5 into slide 7. For example, end slide 5 on the Team Lead line, then open slide 7 with \"A society name can't be inflated like that.\" The reader goes from inflated titles to the address in one move, with no restating slide in between.",
+    "slide 8: \"You pay rent on it every month\" repeats \"You pay ₹70,000 a month\" one line earlier, so cut it. Use the space for the rant's \"and another thing\": a rented society name is just an inflated title made of bricks. You're paying ₹70,000 a month for the same kind of label you just mocked on LinkedIn. That makes the reader's pulse go up and ties back to slide 5.",
+    "slides 2-4: This is a rant, but these slides read like calm reporting. Bring in the topic's feeling, \"I'm being priced by my pin code\", and say it bluntly. Merge slides 3 and 4 so one beat leads into the next: the rent, car and salary are sorted before the cake is cut, then the job you've spent years on gets a polite nod because the gate already answered. That removes a punch slide and raises the anger.",
+    "slide 1: Delete \"Swipe to read →\". It is filler. Make the stance land as a hard line on its own, and swap the vague \"In Indian cities now\" for the topic's sharper moment: in a new city, people ask which society you live in before they ask what you do.",
+    "slide 7: \"It all says what the title won't\" is vague, so name what it says: your rent band and what stage of life you're at. Keep the gate-app ping, since it is the post's one sound detail. Make it the detail that gives you away, e.g. the whole party hears your society's name every time your Swiggy order reaches the gate."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 3: \"You've just been priced by your pin code.\" clashes with the close, which tells the reader to \"say the area. Skip the society.\" The area is the pin code, so the dare would still give you away. Swap \"pin code\" for the gate, e.g. \"You've just been priced by your gate.\" That keeps the topic's feeling and lets slide 4's \"The gate already answered\" and the close's dare line up.",
+     "slide 6: \"Even the gate app gives you away.\" lost the sound the last note asked to keep. Make it the moment the room hears it, e.g. \"Even the gate app gives you away: your Swiggy order pings with the society's name, and the whole party hears it.\" It is the post's one detail beyond sight and its most insider beat.",
+     "slide 7: \"a name that gets you a nod at parties\" reuses \"polite nod\" from slide 4, where the nod went to your job, so the two slides blur. Name what the rent actually buys instead, e.g. \"You pay ₹70,000 a month so strangers at a party can place you.\" That keeps the rant's anger rising into slide 8."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 2",
+      "line": "You're at a birthday party in someone's flat. Someone asks where you stay. You say the name, and you can watch them place you.",
+      "why": "scene narration, three beats before the point",
+      "try": "Birthday party, someone's flat. \"Where do you stay?\" You say the name and watch them place you on the spot."
+     },
+     {
+      "where": "slide 8",
+      "line": "That's an inflated title made of bricks, the same kind of label you mocked on LinkedIn.",
+      "why": "over-explained, spells out the callback",
+      "try": "Congrats. You're a \"Team Lead\" too. Yours is just made of bricks."
+     },
+     {
+      "where": "cover",
+      "line": "In a new city, your [society name] gets asked before your job",
+      "why": "stiff passive he wouldn't type",
+      "try": "In a new city, people ask your [society name] before your job"
+     }
+    ],
+    "best": "Your college friend with one intern is a \"Team Lead\"."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 2): 'You're at a birthday party in someone's flat. Someone asks where you stay. You say the name, and you can watch them place you.' reads as scene narration, three beats before the point. Say it the way he would, e.g. 'Birthday party, someone's flat. \"Where do you stay?\" You say the name and watch them place you on the spot.' (his register, your words, same facts).",
+    "Not Varun (slide 8): 'That's an inflated title made of bricks, the same kind of label you mocked on LinkedIn.' reads as over-explained, spells out the callback. Say it the way he would, e.g. 'Congrats. You're a \"Team Lead\" too. Yours is just made of bricks.' (his register, your words, same facts).",
+    "Not Varun (cover): 'In a new city, your [society name] gets asked before your job' reads as stiff passive he wouldn't type. Say it the way he would, e.g. 'In a new city, people ask your [society name] before your job' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All three notes from the last round are settled. Slide 2 now reads as one quick scene ('Birthday party, someone's flat. \"Where do you stay?\"…') instead of three steps of narration. Slide 8 lands the callback in his register ('Congrats. You're a \"Team Lead\" too. Yours is just made of bricks.'). The cover is active voice ('people ask your [society name] before your job').",
+     "The edits broke nothing. Slide 8 calls back to slide 5's LinkedIn titles with a reversal and does not repeat it. Slide 2 still makes the topic clear by the end of the slide. No new invented specifics, no 'I', no persona breach. The ₹70,000 rent on slide 7 sits inside the current 2BHK band, so it reads as typical texture, not data.",
+     "The rant holds its shape to the end. It opens with the hard stance, piles on evidence (the party, the pin code, inflated titles, the gate app), escalates on slide 7 with renting, and closes on a dare that refuses to be polite. Ready for the owner."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Congrats. You're a \"Team Lead\" too. Yours is just made of bricks."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "People in Indian cities judge your income and status by the housing society you name, so you should say just the area instead and make them guess.",
+    "reason": "Job titles have been inflated on LinkedIn and mean nothing, while a society name can't be inflated and reveals your rent band and life stage.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "Opens with 'Because' answering a question never asked; jump to LinkedIn and job titles feels like it comes from nowhere"
+     },
+     {
+      "slide": 6,
+      "why": "'Even the gate app gives you away' is unclear, had to guess what the gate app means"
+     },
+     {
+      "slide": 8,
+      "why": "'Team Lead made of bricks' metaphor needed a re-read to get that the society is your inflated title"
+     }
+    ],
+    "ideas": [
+     "People judge your wealth and status by your society name, so say the area instead"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'People in Indian cities judge your income and status by the housing society you name, so you should say just the area instead and make them guess.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear (slide 5): a first-time reader got lost here: Opens with 'Because' answering a question never asked; jump to LinkedIn and job titles feels like it comes from nowhere. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: 'Even the gate app gives you away' is unclear, had to guess what the gate app means. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 'Team Lead made of bricks' metaphor needed a re-read to get that the society is your inflated title. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Earlier notes, all settled: Slide 1 states the take plainly, and slide 2 shows it at the party. Slide 5 now picks up from slide 4's 'polite nod' with 'And titles stopped meaning much'. The gate-app line and the 'Team Lead made of bricks' metaphor are gone. The post reads in one swipe.",
+     "slide 6: 'One word tells people your rent and your stage of life' repeats slide 4's 'Your rent, your car and your salary are sorted'. Keep the 'harder to puff up' line and point it back at the title: 'Anyone can call themselves a lead. Nobody can fake the rent on a Sobha flat.' Use a typical, widely known project name only if it is everyday texture. Otherwise use 'that tower', so the slide adds a new beat instead of repeating the price tag.",
+     "slide 7: the renter beat is the one that should raise the pulse, so make the anger land. After '₹70,000 a month for a name that gets you a nod at parties', add a short flat line that names the absurdity. For example, the nod is the only thing that society name ever pays you back. Keep it blunt and don't soften it."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 2",
+      "line": "At a birthday party, someone asks \"Where do you stay?\" before \"What do you do?\" You say the society name. Then you watch them place you on the spot.",
+      "why": "scene narration where he'd give commentary",
+      "try": "Nobody at a birthday party opens with \"What do you do?\" anymore. It's \"Where do you stay?\" Say the society name and you've been placed before you finish the sentence."
+     }
+    ],
+    "best": "Your friend with one intern is a \"Team Lead\"."
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "People in a new city judge you by your housing society name, which signals your rent and life stage more than your job title does, so tell people the area instead of the society.",
+    "reason": "Job titles have become inflated and meaningless, while a society name is hard to fake and quickly signals rent and stage of life.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "'Priced by your pin code' is a sudden shift from society name to pin code; slightly confusing and feels like a restatement"
+     },
+     {
+      "slide": 7,
+      "why": "Jumps to renters paying ₹70,000 for a name; unclear why it 'gets worse' or how it follows from the title point"
+     },
+     {
+      "slide": 8,
+      "why": "Advice to say the area seems to come from nowhere; unclear why hiding the society would help or what it proves, and area is also a kind of pin code signal"
+     }
+    ],
+    "ideas": [
+     "Society name is the new status marker, judged before your job",
+     "Job titles are inflated so they mean little",
+     "Renters pay a lot for a society name that only earns a nod"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear (slide 3): a first-time reader got lost here: 'Priced by your pin code' is a sudden shift from society name to pin code; slightly confusing and feels like a restatement. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: Jumps to renters paying ₹70,000 for a name; unclear why it 'gets worse' or how it follows from the title point. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: Advice to say the area seems to come from nowhere; unclear why hiding the society would help or what it proves, and area is also a kind of pin code signal. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 3 separate ideas (Society name is the new status marker, judged before your job; Job titles are inflated so they mean little; Renters pay a lot for a society name that only earns a nod). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "All four earlier notes are settled. Slide 3 now follows straight from 'watch them place you' with no pin-code jump. The ₹70,000 renters slide and the 'say the area' advice are gone. The post holds one idea (your society name introduces you before your job title) and one reason (titles got vague, a society name can't be puffed up).",
+     "Slide 7: 'listen' points the reader at the other person, but the test is about what the reader says. Make it one clear dare aimed at the reader, for example 'So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.' That keeps the rant's edge and stops a first-time reader stalling on who they should be listening to."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "All four earlier notes are settled. Slide 3 now follows straight from 'watch them place you' with no pin-code jump. The ₹70,000 renters slide and the 'say the area' advice are gone. The post holds one idea (your society name introduces you before your job title) and one reason (titles got vague, a society name can't be puffed up).",
+    "Slide 7: 'listen' points the reader at the other person, but the test is about what the reader says. Make it one clear dare aimed at the reader, for example 'So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.' That keeps the rant's edge and stops a first-time reader stalling on who they should be listening to."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "Slide 7: settled. It is now one clear dare aimed at the reader ('So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.'). It leads straight into slide 8's flat close, 'Your gate is.', so the rant ends on a dare and a line that refuses to be polite, with no softening.",
+     "Slide 2 (optional): every detail in the post is something you see. If it fits, add one sound to the moment they place you, such as the drawn-out 'Oh, achha' that comes right after the society name. This is a small polish, not a condition for passing."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Slide 7: settled. It is now one clear dare aimed at the reader ('So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.'). It leads straight into slide 8's flat close, 'Your gate is.', so the rant ends on a dare and a line that refuses to be polite, with no softening.",
+    "Slide 2 (optional): every detail in the post is something you see. If it fits, add one sound to the moment they place you, such as the drawn-out 'Oh, achha' that comes right after the society name. This is a small polish, not a condition for passing."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "Slide 8 (the dare): settled. 'So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.' is one clear dare aimed at the reader. It hands straight to the flat close, 'Your gate is.', so the rant ends hard with no softening.",
+     "Slide 3: settled. The long 'Oh, achha.' now gives the moment of being placed a sound, which makes the scene more vivid. No further change needed.",
+     "No new hard failures. Every scene is framed as typical, the persona rules hold, there is no 'I', and the mechanism (vague titles, so the address does the sorting) matches the topic. Ready for the owner."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Slide 8 (the dare): settled. 'So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first.' is one clear dare aimed at the reader. It hands straight to the flat close, 'Your gate is.', so the rant ends hard with no softening.",
+    "Slide 3: settled. The long 'Oh, achha.' now gives the moment of being placed a sound, which makes the scene more vivid. No further change needed.",
+    "No new hard failures. Every scene is framed as typical, the persona rules hold, there is no 'I', and the mechanism (vague titles, so the address does the sorting) matches the topic. Ready for the owner."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-02T11:07:36.403731+00:00",
+ "sources": [
+  {
+   "url": "https://blogs.lse.ac.uk/southasia/2023/11/06/aspiring-the-uncommon-life-in-india/",
+   "fact": "An LSE South Asia blog post on Indian cities says the middle class marks its distinction through lifestyle and classificatory practices, and that gated communities are built on exclusionary, elite ideas.",
+   "stance": "neutral: The page supports the general idea that where you live signals class and status. It says nothing about people asking 'which society' before 'what do you do', and nothing about job titles being inflated, so it does not back the post's stated reason.",
+   "excerpt": "The central notion of the gated community is to have a space unencumbered by the chaos of outside society. Built on capitalist and élite ideas, gated communities embody exclusionary notions and harbour spaces of discrimination. [The middle class] marks its distinction via representational and classificatory practices, [...] tries to preserve their social standing [...]",
+   "date": "2023-11-06"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "In a new city, your [society name] says more than your job title",
+   "sub": "Titles got vague. So people sort you by where you live."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "In a new city, your society name says more about you than your job title.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Why would anyone care where I live more than what I do?"
+   },
+   {
+    "paragraphs": [
+     "At a birthday party, someone asks \"Where do you stay?\" They ask it before \"What do you do?\""
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "You say the society name. You get a long \"Oh, achha.\" Then you watch them place you."
+    ],
+    "why_swipe": "What did they work out from one name?"
+   },
+   {
+    "paragraphs": [
+     "Your rent, your car and your salary are sorted. This happens before the cake is cut. Then the job you've spent years on gets a nod. The gate answered."
+    ],
+    "why_swipe": "Why did the job stop mattering?"
+   },
+   {
+    "paragraphs": [
+     "And titles stopped meaning much. Every second person is a manager or a lead. Or the head of something. Your friend with one intern is a \"Team Lead\"."
+    ],
+    "why_swipe": "So what sorts people instead?"
+   },
+   {
+    "paragraphs": [
+     "A society name is much harder to puff up like that. One word tells people your rent and your stage of life."
+    ],
+    "why_swipe": "Is it just other people doing this?"
+   },
+   {
+    "paragraphs": [
+     "And the worst part is, you do it too. Someone says a project name you know. You've worked out their rent before they finish."
+    ],
+    "why_swipe": "So what does that say about you?"
+   },
+   {
+    "paragraphs": [
+     "So next time someone asks where you stay, catch yourself. Notice what comes out of your mouth first."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "If it's the society name, your job isn't introducing you anymore. Your gate is."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again before the next housewarming where someone asks where you stay.",
+   "send": "Send to the friend who just moved into a gated society and has mentioned the clubhouse four times this week.",
+   "promise": "How status really works in India."
+  },
+  "alt_text": "An eight-slide text post. In a new Indian city, your housing society name says more about you than your job title. At a party, people ask where you stay before what you do, and when you say the society name you get a long 'Oh, achha' as they place you. The name tells them your rent, car and salary before the cake is cut. Job titles have become vague because everyone is a manager or a lead, so the address does the sorting instead. And you do it too, working out someone's rent from their project name. It ends with a dare: catch yourself and notice what you say first when someone asks where you stay, because if it's the society name, your gate is introducing you, not your job.",
+  "claims": []
+ }
 }
