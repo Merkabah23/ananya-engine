@@ -572,3 +572,26 @@ def test_a_take_every_source_contradicts_is_dropped_before_writing(monkeypatch):
     monkeypatch.setattr(writer, "find_sources", lambda t: [{"url": "https://x", "excerpt": "denied", "stance": "contradicts"}])
     out = writer.write_post({"id": "2099-11-08", "format": "carousel", "history": [], "topic": {"claim": "c"}})
     assert out["status"] == "rejected" and writes == []
+
+
+def test_shapes_rotate_and_reveals_stay_rare():
+    t = {"mood": "warm with a sting"}
+    assert writer.pick_shape(t, []) == "reveal"
+    assert writer.pick_shape(t, ["reveal"]) != "reveal"
+    assert writer.pick_shape(t, ["reveal", "defence"]) not in ("reveal", "defence")  # a reveal at most one in three
+    assert writer.pick_shape({"mood": "funny"}, ["roast"]) != "roast"
+    assert writer.pick_shape({"mood": "sharp"}, []) == "contrarian"
+    assert writer.pick_shape({"mood": "dark_pattern"}, ["rant"]) != "numbers"  # numbers needs facts behind it
+
+
+def test_every_shape_has_a_brief():
+    for s in writer.SHAPES:
+        brief = writer.shape_brief(s)
+        assert f"## {s}" in brief and "monotone" in brief and brief.count("## ") == 1
+
+
+def test_a_roast_needs_no_because_and_gets_no_wistful_examples():
+    check = {"point": "p", "reason": "none", "point_matches": True, "lost": [], "ideas": ["one"]}
+    assert writer.reader_problems(check, "roast") == []
+    assert writer.reader_problems(check, "reveal")
+    assert "### Example" not in writer.voice_examples(1, shape="roast")

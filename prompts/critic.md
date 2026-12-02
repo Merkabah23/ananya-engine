@@ -14,6 +14,10 @@ You are the editor before a post goes to the owner. The take was already chosen;
 ## Topic it was written from (moment, turn, because, payoff, lived)
 {topic}
 
+
+## The shape this post must hold
+{shape}
+
 ## Sources the writer was allowed to use (facts in these, the topic's proof or real_details count as sourced)
 {sources}
 
@@ -24,8 +28,8 @@ The post is shown as plain post cards, exactly as written: slide 1 is the cover 
 1. A persona hard rule is broken (invented credentials, meeting, client or result; an invented one-off event with other people; a real private person; mocking a protected group; copying another creator's sentences).
 2. An invented specific (scene detail the reader lives, like three hours or 6pm; everyday prices framed as typical, like a ₹999 app, a ₹10 lakh hatchback or a ₹3 crore flat; and brands, apps, shows and places every reader knows, like Swiggy, Hotstar or Game of Thrones, are texture, not data): a statistic, a figure presented as real data, a quote, a named person or company, or a specific event not in the sources, the topic's proof or real_details. Numbers listed in claims with a derived_from sum are allowed if the sum is right.
 3. Not relatable, or nothing new: an ordinary working Indian wouldn't think "this is me / this is exactly what happens", or they would but finish it without seeing it any differently.
-4. No turn: the post never says what's actually going on behind the obvious explanation.
-5. No because: it never explains why it works that way (who gains, or the hidden motive).
+4. No payoff for its shape (the topic's "shape"; prompts/shapes.md): a roast or field guide with no punchline, a rant that never lands its demand, a defence that never flips the mockery, a numbers post whose number never reaches the reader's life, a contrarian post that never makes its case, a reveal with no turn.
+5. No because, only for a reveal, numbers, contrarian or rant post: it never says why it works that way. A roast, field guide or letter needs no because; never ask one for it.
 6. Facts as the hero: it reads like a news recap or a data explainer, or rests on statistics, or a statistic is stated without a source. Everyday prices used as examples are fine.
 7. A dead slide: a slide that adds nothing at all (no new example, receipt, quote, consequence, turn or feeling), or that explains something every reader already knows. Name the slide. NOT dead, by the owner's approved voice: a short two-beat punch that sharpens the beat just before it ("The house is paid off. / The future isn't."), a line that names the rule the examples showed ("Same love, different accounting."), and a close that calls back to the cover's image with a reversal ("The money comes home every month. / Your friend comes home once a year."). Those are the account's signature; flag them only if three in a row add nothing.
 8. No payoff: the last slide doesn't leave a line to repeat, a test to run, what happens next, or a closer that stings. A wistful image, a moral or a lecture ("Checkout rule:", "do this") fails.
@@ -39,6 +43,8 @@ The post is shown as plain post cards, exactly as written: slide 1 is the cover 
 16. A template, not this post: a slide leans on stock scaffolding ("So here's the actual rule", "There's a second layer", "Do the maths") where fresh words would carry the turn, or a West/abroad comparison appears where it isn't the insight.
 17. Hard to follow on one read: more than one main idea (a second argument or side point), more than one ending (a lesson, then a test, then a jab), a jump to someone else's point of view the reader doesn't share ("anyone who has built an app knows"), or a slide that argues with a quote, denial or claim the reader was never told about. Name the slide.
 18. A stale price: an everyday price below today's level on the sheet below (₹4,000 sneakers, a ₹15,000 rent, a ₹500 dinner), so the reader thinks "who pays that?". Quote the line and give the current number.
+19. Off-shape or monotone: the post drifts out of its shape. The quiet "it isn't X, it's really Y" turn, a hidden-motive explanation or a wistful, sad close in anything but a reveal; a roast that turns tender; a rant that softens; the same emotion all the way through with no change in energy. Name the slide and the shape it should hold.
+20. Not smooth: read aloud, it sounds like a list of one-liners. Slides that don't pick up from the one before, stacked fragments, a quote standing alone as a slide, labels or headers ("Age 23:"), or more than two hard two-beat punches. Name the slides and say how they should link.
 
 {prices}
 
@@ -46,7 +52,7 @@ The post is shown as plain post cards, exactly as written: slide 1 is the cover 
 Also note, quoting the line: - Breaks one of the owner's writing rules in the writer prompt: a repeated fact between cover and slide 2, a sub-line that gives away the close, filler or origin-story lines, a decorative invented specific (a time, a reading, an amount), a vague mechanism where the real name exists ("the tax code" for Section 80D), the writer's own story instead of the reader's, a story where the post should share a thought (an observation, opinion or trend), a brand left vague ("a quick-commerce app") where naming it is the point, or a hedged opinion where Varun would say it straight. Quote the line and give the fix.
 
 ## Scores (1-5)
-- hook: would a stranger stop, and does slide 1 contain the turn without giving the answer away?
+- hook: would a stranger stop, and does slide 1 promise what this shape delivers (a laugh, a fight, a surprise, a defence, a turn) without giving it away?
 - relatable: would an ordinary working Indian say "this is me" or "this is exactly what happens"?
 - fresh_angle: do they see it differently by the end?
 - pull: does every slide make the next one necessary?

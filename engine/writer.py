@@ -33,8 +33,8 @@ POST_WORDS = (90, 200)   # owner, 25 Nov: 300-word posts were too long to hold; 
 MAX_FIGURES = 12         # everyday rupee receipts carry the argument now (owner, 10 Nov); statistics still need a source
 # Owner, 10 Nov 2026: "let's not drop the scanability, readability and ease of understanding". Every approved post
 # reads at Flesch-Kincaid grade 2-5.3 with sentences of 8-11 words; the reference creator reads at 6.5-9.3.
-MAX_GRADE = 6.0          # reading grade of the whole post
-MAX_AVG_SENT = 12        # average words per sentence
+MAX_GRADE = 6.5  # owner, 25 Nov: smooth ("not smooth") but easy ("reading can go more easy"): short plain sentences, linked
+MAX_AVG_SENT = 12  # short sentences that link with And / So / Then; any one sentence stops at 22
 MAX_LONG_WORDS = 13.0    # % of words with 3+ syllables
 MIN_RHYTHM = 3.5         # sentence-length spread; a metronome rhythm (every sentence ~8 words) reads as AI
 # "isn't X, it's Y" closes many of the reference creator's best posts; repeated mid-post it reads as a template.
@@ -350,10 +350,16 @@ def approved_posts() -> list[dict]:
     return json.loads((config.DATA / "approved_posts.json").read_text())
 
 
-def voice_examples(seed: int, k: int = 3) -> str:
+def voice_examples(seed: int, k: int = 3, shape: str | None = None) -> str:
     """The owner's story standard, one more owner-approved post and one top post by the reference creator, rotating
-    so no single example's scaffolding takes over."""
+    so no single example's scaffolding takes over. The approved bank is all reveals, so another shape gets only the
+    shape's own example moves: the bank would pull every post back into the same wistful arc."""
     bank, rnd = approved_posts(), random.Random(seed)
+    if shape and shape != "reveal":  # the standard carries the approach; the older bank posts are all wistful reveals
+        std = [b for b in bank if b.get("standard")]
+        return ("\n\n".join(f"### The standard: {p['title']}\n" + "\n\n".join(f"[slide {i}] {s}" for i, s in enumerate(p["slides"], 1))
+                            for p in std) + f"\n\nThis post is a {shape}: keep the standard's approach and voice, "
+                "not its subject, and take the shape from its brief.")
     standard = [b for b in bank if b.get("standard")]  # the owner's story standard is always shown
     owner = [b for b in bank if b.get("source") != "reference creator" and not b.get("standard")]
     ref = [b for b in bank if b.get("source") == "reference creator"]
@@ -365,7 +371,46 @@ def voice_examples(seed: int, k: int = 3) -> str:
                        for p in picks)
 
 
-TOPIC_FIELDS = ("claim", "moment", "turn", "because", "payoff", "lived", "proof", "mood", "format_name", "send_to", "news_peg",
+# Owner, 25 Nov 2026: every post had the same structure and the same sadness. A post now has one shape (prompts/shapes.md)
+# that sets its emotion, wit, flow and ending; shapes rotate so neighbouring posts never feel alike.
+SHAPES = ("roast", "rant", "defence", "numbers", "contrarian", "field_guide", "letter", "reveal")
+NO_REASON = {"roast", "field_guide", "letter"}  # shapes that run on recognition, not on a stated because
+MOOD_SHAPES = {"funny": ["roast", "field_guide", "letter"], "rant": ["rant", "letter", "contrarian"],
+               "sharp": ["contrarian", "numbers", "rant"], "dark_pattern": ["rant", "numbers", "letter"],
+               "warm": ["defence", "reveal", "roast"], "mixed": ["reveal", "contrarian", "defence"],
+               "prediction": ["contrarian", "numbers"], "warm with a sting": ["reveal", "defence", "roast"]}
+
+
+def shape_brief(name: str) -> str:
+    """The shared intro of prompts/shapes.md plus the named shape's section."""
+    text = llm.prompt("shapes")
+    intro, _, rest = text.partition("\n## ")
+    sections = {s.split("\n", 1)[0].strip(): "## " + s for s in ("## " + rest).split("\n## ") if s.strip()}
+    sections = {k.lstrip("# ").strip(): v.replace("## ## ", "## ") for k, v in sections.items()}
+    return intro.strip() + "\n\n" + sections.get(name, sections["reveal"]).strip()
+
+
+def pick_shape(topic: dict, recent: list[str]) -> str:
+    """A shape that fits the topic's mood and differs from the last post's; a reveal at most one post in three; a numbers
+    post only when the topic has facts behind it."""
+    fits = MOOD_SHAPES.get(str(topic.get("mood") or "").lower(), []) + [s for s in SHAPES if s != "reveal"] + ["reveal"]
+    for s in dict.fromkeys(fits):
+        if recent[-1:] == [s] or (s == "reveal" and "reveal" in recent[-2:]):
+            continue
+        if s == "numbers" and not (topic.get("needs_facts") or topic.get("proof")):
+            continue
+        return s
+    return "roast"
+
+
+def recent_shapes(before: str) -> list[str]:
+    """Shapes of the posts due just before `before`, oldest first."""
+    live = [p for p in state.posts() if p.get("due") and p["due"] < before and p["status"] not in ("rejected", "cancelled")
+            and (p.get("topic") or {}).get("shape")]
+    return [p["topic"]["shape"] for p in sorted(live, key=lambda p: p["due"])[-3:]]
+
+
+TOPIC_FIELDS = ("shape", "claim", "moment", "turn", "because", "payoff", "lived", "proof", "mood", "format_name", "send_to", "news_peg",
                 "why_now", "behaviour", "mechanism", "group", "territory", "real_details",
                 "feeling", "villain", "story_type")
 
@@ -410,9 +455,10 @@ def critique(post: dict, draft: dict, seed: int, previous: list[str] | None = No
     try:
         return llm.call_json(config.MODEL_CRITIC, llm.fill(
             llm.prompt("critic"), persona=llm.prompt("persona"), post=json.dumps(draft, ensure_ascii=False, indent=1),
-            tone_examples=corpus.rhythm_examples(2, seed=seed + 101, fmt=fmt), voice_examples=voice_examples(seed),
+            tone_examples=corpus.rhythm_examples(2, seed=seed + 101, fmt=fmt), voice_examples=voice_examples(seed, shape=topic.get("shape")),
             topic=json.dumps({k: topic.get(k) for k in TOPIC_FIELDS}, ensure_ascii=False, indent=1),
             sources=json.dumps(evidence_for(post), ensure_ascii=False, indent=1) or "(none)",
+            shape=shape_brief(topic.get("shape") or "reveal"),
             revision=revision_block(previous or [], "critic")), stage="critic")
     except SystemExit:
         raise
@@ -427,7 +473,7 @@ def varun_check(post: dict, draft: dict, seed: int, previous: list[str] | None =
     try:
         return llm.call_json(config.MODEL_CRITIC, llm.fill(
             llm.prompt("varun"), varun_examples=corpus.rhythm_examples(3, seed=seed + 202, fmt=fmt),
-            voice_examples=voice_examples(seed + 202), post=json.dumps(draft, ensure_ascii=False, indent=1),
+            voice_examples=voice_examples(seed + 202, shape=(post.get("topic") or {}).get("shape")), post=json.dumps(draft, ensure_ascii=False, indent=1),
             revision=revision_block(previous or [], "varun")), stage="varun")
     except SystemExit:
         raise
@@ -483,7 +529,7 @@ def reader_check(post: dict, draft: dict) -> dict:
         return {"error": str(e)[:200]}
 
 
-def reader_problems(check: dict) -> list[str]:
+def reader_problems(check: dict, shape: str | None = None) -> list[str]:
     """The reader check's findings as notes the writer can act on. Empty when a first-time reader followed the post."""
     if check.get("error"):
         return []
@@ -492,7 +538,7 @@ def reader_problems(check: dict) -> list[str]:
     if not point or point.lower() == "unclear" or check.get("point_matches") is False:
         out.append(f"Unclear: a first-time reader took the point as '{point or 'unclear'}'. The cover and slide 2 must make "
                    "the take obvious in plain words.")
-    if not reason or reason.lower() == "none" or check.get("reason_matches") is False:
+    if shape not in NO_REASON and (not reason or reason.lower() == "none" or check.get("reason_matches") is False):
         out.append(f"Unclear: a first-time reader took the reason as '{reason or 'none'}'. Say the because once, plainly, on "
                    "one slide, from the reader's side of the screen.")
     for lost in (check.get("lost") or [])[:4]:
@@ -526,6 +572,8 @@ def write_post(post: dict, notes: str = "") -> dict:
     the fact gate send notes back to it. `notes` seeds the first attempt (an owner's rewrite request)."""
     from . import published
     topic = post["topic"]
+    if not topic.get("shape"):  # topics planned before shapes existed get one now, so the feed keeps varying
+        topic["shape"] = pick_shape(topic, recent_shapes(post.get("due") or "9999"))
     seen = published.repeat_of(topic)
     if seen:  # never write a post the page has already made
         post.update(status="rejected", error=f"Repeats a live post: {seen}")
@@ -560,7 +608,8 @@ def write_post(post: dict, notes: str = "") -> dict:
             rhythm_examples=corpus.rhythm_examples(3, exclude_territory=topic.get("territory"), seed=seed + attempt, fmt=fmt),
             topic=json.dumps({k: topic.get(k) for k in TOPIC_FIELDS if topic.get(k)}, ensure_ascii=False, indent=1),
             sources=json.dumps(evidence, ensure_ascii=False, indent=1) if evidence else "(none: use no statistics)",
-            voice_examples=voice_examples(seed + attempt),
+            voice_examples=voice_examples(seed + attempt, shape=topic.get("shape")),
+            shape=shape_brief(topic.get("shape") or "reveal"),
             revision_notes=notes,
         )
         draft = llm.call_json(config.MODEL_WRITER, user, stage="write", max_tokens=5000)
@@ -589,7 +638,7 @@ def write_post(post: dict, notes: str = "") -> dict:
             if passes(review):  # fresh eyes on the whole draft, every attempt: never in revision mode
                 reader = reader_check(post, draft)
                 post["history"].append({"attempt": attempt, "reader": reader})
-                unclear = reader_problems(reader)
+                unclear = reader_problems(reader, topic.get("shape"))
                 if unclear:
                     review = {"violations": unclear}
             if passes(review):

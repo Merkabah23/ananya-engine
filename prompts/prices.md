@@ -6,7 +6,7 @@ When a reaction is the point (a parent's shock, a friend's envy, a guilty lie), 
 - Rent, 2BHK: ₹35,000-80,000 a month (more in Mumbai and Bengaluru). A flat to buy: ₹1-3 crore. EMI on it: ₹80,000-2,00,000.
 - Sneakers you'd buy: ₹8,000-15,000. A shirt from a mall brand: ₹2,500-4,000. A wedding-guest outfit: ₹15,000-50,000.
 - Phone: ₹30,000-40,000 mid-range, ₹80,000-1,50,000 for an iPhone or flagship. Laptop: ₹60,000-1,50,000. AirPods: ₹20,000-25,000.
-- Dinner out for two: ₹2,500-5,000. A café coffee: ₹350-500. A delivery order: ₹500-900. Weekend drinks: ₹3,000-6,000.
+- Dinner out for two: ₹2,000-3,500 mid-range, ₹5,000+ upscale; a fuller Saturday out (drinks, a movie) ₹3,500-4,000. A café coffee: ₹350-500. A delivery order: ₹500-900. Weekend drinks: ₹3,000-6,000.
 - Multiplex ticket: ₹350-700; IMAX ₹800-1,500. Concert: ₹5,000-25,000. A Goa weekend for two: ₹40,000-80,000. A domestic flight: ₹6,000-12,000.
 - Car: hatchback ₹7-10 lakh, SUV ₹15-30 lakh. Bike: ₹1.5-3 lakh.
 - House help: ₹10,000-18,000 a month full-time; a cook ₹12,000-20,000; a nanny ₹18,000-30,000; a driver ₹18,000-30,000 (more in Mumbai).

@@ -16,7 +16,7 @@ A topic has these parts:
 5. proof (optional): a fact from the items only if it backs the opinion, with its URL and the item's date. Most topics need none.
 6. lived: true only if it reads best as something the writer has seen or lived; most topics are pure observation.
 
-Any mood: sharp, funny, a rant, mixed feelings, a dark pattern, the genuinely good side, a prediction.
+Most topics are beyond family (owner, 25 Nov): India-sized patterns in money, work, cities, brands, apps, sport, films and the internet, where one confident claim explains how millions of us behave; family at most one in five. Every mood, and lean away from quiet sadness (owner, 25 Nov: "the same kind of sadness... monotonous, templated"). Across the topics you return: at least a third funny (a roast of a habit everyone has, a field guide to the people you know, a deadpan letter to someone who will never read it), some angry (a rant at a system), some proud (defending something people mock), some surprising (a number that sounds wrong), some contrarian (everyone says X; X is wrong), and only a few tender. Not every topic needs a hidden meaning: "this is hilarious and you do it too" is a whole topic.
 
 Never build a topic on these tired tropes (they read as "I've seen this a hundred times"):
 {tired_tropes}

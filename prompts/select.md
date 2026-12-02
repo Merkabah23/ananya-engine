@@ -5,7 +5,7 @@ You are choosing this month's takes for an Instagram account run by the persona 
 ## The owner's taste (principles are ranked)
 {principles}
 
-Takes the owner approved, and why:
+Takes the owner approved, and why (these show the subjects the owner loves; most are quiet, tender reveals, and the owner has since said the feed became monotonous and sad, so never let them pull the set toward one mood):
 {approved}
 
 Takes the owner rejected, and why:
@@ -37,7 +37,7 @@ Hard gates (a candidate failing any of these is out, whatever its score):
 - not resting on one stranger's story or an accusation a source doesn't support.
 Facts are never required.
 
-Then pick the {n} best by weighted score, best first. Keep the set varied: roughly this mix of territories {mix}; a range of moods (sharp, funny, rant, mixed, dark_pattern, warm, prediction), with no single mood above a third; at most a quarter about offices, jobs, appraisals or layoffs (the page already has many); mostly everyday observations that need no facts (a moment every reader has lived), with at most one in four resting on news or figures; mostly pure observation, with lived takes (lived=true) at most a third; a mix of story types (teaching, objection, values, vision), mostly teaching and objection; and a few that suit a single-slide take. If fewer than {n} candidates pass the gates, pick fewer; never pad.
+Then pick the {n} best by weighted score, best first. Keep the set varied: roughly this mix of territories {mix}; family and parents at most one take in five (owner, 25 Nov: "explore topics beyond family"); prefer India-sized patterns in money, work, cities, brands, the internet, sport and pop culture; a wide range of moods: at least a third funny, at least one rant and one surprising or contrarian take, and warm or mixed (the quiet, tender kind) at most a quarter, with no single mood above a third; at most a quarter about offices, jobs, appraisals or layoffs (the page already has many); mostly everyday observations that need no facts (a moment every reader has lived), with at most one in four resting on news or figures; mostly pure observation, with lived takes (lived=true) at most a third; a mix of story types (teaching, objection, values, vision), mostly teaching and objection; and a few that suit a single-slide take. If fewer than {n} candidates pass the gates, pick fewer; never pad.
 
 Return only JSON:
 {"picks": [{"id": "...", "scores": {"relatable": n, "fresh_angle": n, "shareable": n, "saveable": n, "because": n}, "why": "one line in the owner's terms", "format_fit": "carousel" | "single" | "either"}]}
