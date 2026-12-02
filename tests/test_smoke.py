@@ -55,6 +55,7 @@ def test_month_end_to_end(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "OUT", tmp_path / "out")
     monkeypatch.setattr(llm, "call_json", fake_call_json)
     monkeypatch.setattr(config, "OUTPUT", "carousel")  # the reel step has its own test; ffmpeg per post is slow here
+    monkeypatch.setattr(config, "WRITE_AHEAD_DAYS", 100000)  # the month is far ahead; the write horizon has its own test
     territories = list(config.TERRITORY_MIX)
     cands = [{"id": f"2099-10-{i:03d}", "title": f"t{i}", "claim": f"claim {i}", "behaviour": "b", "mechanism": "m",
               "group": "g", "territory": territories[i % 5], "real_details": ["d"], "evidence": [], "needs_facts": False}
@@ -69,6 +70,21 @@ def test_month_end_to_end(tmp_path, monkeypatch):
     assert len(done) == n
     assert all(1 <= len(p["image_urls"]) <= 10 for p in done)
     assert (tmp_path / "out" / done[0]["id"] / "slide_01.jpg").exists()
+
+
+def test_produce_writes_only_inside_the_horizon(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    monkeypatch.setattr(config, "STATE", tmp_path / "state")
+    monkeypatch.setattr(config, "WRITE_AHEAD_DAYS", 10)
+    now = datetime.now(timezone.utc)
+    for i, days in enumerate([2, 9, 30]):
+        state.save_post({"id": f"2099-12-{i:02d}", "status": "planned", "format": "carousel",
+                         "due": (now + timedelta(days=days)).isoformat(), "topic": {"title": "t"}})
+    written = []
+    monkeypatch.setattr(cli.writer, "write_post", lambda p: written.append(p["id"]) or {**p, "status": "rejected"})
+    monkeypatch.setattr(cli, "_take_spare", lambda p: None)
+    cli.produce(limit=5)
+    assert sorted(written) == ["2099-12-00", "2099-12-01"]
 
 
 def test_scout_is_culture_first_and_uses_reddit_as_evidence(tmp_path, monkeypatch):

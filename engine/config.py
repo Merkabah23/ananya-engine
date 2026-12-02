@@ -25,6 +25,9 @@ MODEL_FAST = os.getenv("MODEL_FAST", "haiku")
 # scouts and plans; each daily run writes a few posts.
 MAX_CALLS_PER_MONTH = int(os.getenv("MAX_CALLS_PER_MONTH", "2000"))
 PRODUCE_PER_RUN = int(os.getenv("PRODUCE_PER_RUN", "3"))
+# Only write posts due within this many days. 2 Dec: with posts every other day, writing 3 a day ran
+# weeks ahead and spent the monthly call cap on posts nobody needed yet (November ran out on the 25th).
+WRITE_AHEAD_DAYS = int(os.getenv("WRITE_AHEAD_DAYS", "10"))
 PARALLEL = int(os.getenv("PARALLEL", "3"))  # model calls in flight at once
 
 # Posting plan (10 Nov 2026, from the research the owner asked for): five carousels a week, Monday to Friday.
@@ -66,7 +69,8 @@ TERRITORY_MIX = {  # owner, 10 Nov 2026: widen to world news, geopolitics, trend
 
 # Gates
 MIN_TOPIC_SCORE = 22          # out of 35 (seven criteria x 5), plus fresh >= 4
-MAX_REWRITES = 4  # five attempts: the native carousel bar is higher than the reel's
+MAX_REWRITES = 6  # seven attempts (2 Dec: was five; drafts failed on a different single note each round). Affordable now
+                  # that WRITE_AHEAD_DAYS stops the engine writing weeks ahead
 NGRAM_BLOCK = 6               # any shared 6-word run with Varun's corpus blocks a draft
 
 # Rendering

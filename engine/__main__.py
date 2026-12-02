@@ -84,6 +84,9 @@ def produce(month: str | None = None, limit: int | None = None) -> None:
     if config.PAUSED:  # review mode: write nothing new; drafts the owner approved in chat still render
         queue = [p for p in queue if p["status"] == "approved"]
         state.log("produce", f"ENGINE_PAUSED is set; only owner-approved drafts render ({len(queue)}).")
+    horizon = now + timedelta(days=config.WRITE_AHEAD_DAYS)
+    queue = [p for p in queue if p["status"] == "approved"
+             or datetime.fromisoformat(p["due"]).astimezone(timezone.utc) <= horizon]
     queue.sort(key=lambda p: p["due"])
     # Owner-approved drafts cost no model calls, so they render without using up the per-run writing limit.
     ready, queue = [p for p in queue if p["status"] == "approved"], [p for p in queue if p["status"] != "approved"]

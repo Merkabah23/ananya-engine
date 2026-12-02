@@ -36,7 +36,8 @@ MAX_FIGURES = 12         # everyday rupee receipts carry the argument now (owner
 MAX_GRADE = 6.5  # owner, 25 Nov: smooth ("not smooth") but easy ("reading can go more easy"): short plain sentences, linked
 MAX_AVG_SENT = 12  # short sentences that link with And / So / Then; any one sentence stops at 22
 MAX_LONG_WORDS = 13.0    # % of words with 3+ syllables
-MIN_RHYTHM = 3.5         # sentence-length spread; a metronome rhythm (every sentence ~8 words) reads as AI
+MIN_RHYTHM = 0.35        # sentence-length spread relative to the average (stdev / mean); a metronome rhythm reads as AI.
+                         # 2 Dec: was an absolute 3.5 words, which failed short-sentence posts (the phonebook post sat at 3.75)
 # "isn't X, it's Y" closes many of the reference creator's best posts; repeated mid-post it reads as a template.
 REVERSAL = re.compile(r"\b(isn't|is not|wasn't|was not|aren't|never)\b[^.?!]{0,60}[.?!]\s*(it's|it is|it was|they're|"
                       r"she's|he's|that's|this is)\b|\bwas never about\b", re.I)
@@ -117,7 +118,7 @@ def readability_problems(draft: dict, fmt: str) -> list[str]:
             problems.append(f"The post reads above the page's level (grade {grade:.1f}, max {MAX_GRADE:.0f}; {avg:.1f} words a "
                             f"sentence, max {MAX_AVG_SENT}; {long_pct:.0f}% long words, max {MAX_LONG_WORDS:.0f}%). Use the "
                             "words people say out loud and break the longest sentences; keep every point.")
-    if fmt == "carousel" and len(words) >= 8 and statistics.pstdev(words) < MIN_RHYTHM:
+    if fmt == "carousel" and len(words) >= 8 and statistics.pstdev(words) / statistics.mean(words) < MIN_RHYTHM:
         problems.append("Every sentence is about the same length, which reads as a template. Put one longer, concrete "
                         "sentence next to a short punch on two or three slides; other slides can be one short line.")
     return problems[:6]
