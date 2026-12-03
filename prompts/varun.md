@@ -23,6 +23,11 @@ This account is Varun's argument carried by a few extra moves. These are on-voic
 - Engineered rhetoric: mirrored pairs, triple lists, "Not X. Y." repeated.
 - Stiff or written words he'd never type in a post.
 
+## The mix this account needs (owner, 3 Dec 2026: every post is Varun's spine with Manu's wit)
+- Varun's spine: slide 1 makes one India-sized claim about how millions of us behave, said with total confidence. A scene, a question or a single person's moment on slide 1 is not a claim, whatever the shape.
+- Manu's wit (@gargmanuraaj): at least one line that is a deadpan reversal, a word that lands sideways ("There's always a banda."), or a punch close that reframes the whole post. A clever-sounding explanation is not wit.
+A draft missing either one cannot pass, however Varun its lines sound.
+
 ## His posts (register only; never copy his sentences, jokes or examples)
 {varun_examples}
 
@@ -41,8 +46,8 @@ Read every line the reader sees: the cover headline and sub-line, every slide, t
 
 For each line that misses, give a "try": the same point and the same facts in his register. Never add a fact, number, brand, event or claim that isn't already in the draft. Never ask to cut a detail that carries the point. Never copy his words. Square brackets in the cover headline mark the teal phrase; ignore them.
 
-Score the whole draft 1-5 for how much it sounds like Varun (5: he could have posted it; 4: one small miss; 3: it reads like someone imitating him; 2 or less: a different person). Pass only if the score is 4 or 5 and there is at most one miss.
+Score the whole draft 1-5 for how much it sounds like Varun (5: he could have posted it; 4: one small miss; 3: it reads like someone imitating him; 2 or less: a different person). Pass only if the score is 4 or 5, there is at most one miss, and the draft has both the slide-1 claim and a line of Manu's wit.
 
 Return only JSON:
-{"pass": bool, "score": n, "misses": [{"where": "cover | slide N | end.save | end.send | caption", "line": "the exact line", "why": "which tell, in a few words", "try": "the line in his register"}], "best": "the line in the draft that sounds most like him"}
+{"pass": bool, "score": n, "misses": [{"where": "cover | slide N | end.save | end.send | caption", "line": "the exact line", "why": "which tell, in a few words", "try": "the line in his register"}], "best": "the line in the draft that sounds most like him", "claim": "slide 1's India-sized claim, quoted exactly, or \"\" if slide 1 has none", "wit": "the line with Manu's wit, quoted exactly, or \"\" if none"}
 List at most 6 misses, worst first.

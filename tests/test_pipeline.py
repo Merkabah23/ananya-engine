@@ -695,3 +695,15 @@ def test_settled_notes_are_not_sent_back_as_fixes():
     from engine import writer
     notes = ["slide 5: settled. No change needed.", "slide 6-7: optional polish only.", "slide 3: cut the second line."]
     assert writer.actionable(notes) == ["slide 3: cut the second line."]
+
+
+def test_voice_check_needs_both_the_varun_claim_and_manu_wit():
+    from engine import writer
+    ok = {"pass": True, "score": 5, "misses": [], "claim": "Every Indian has paid for a ticket they called robbery.",
+          "wit": "And you just ran that ad for them."}
+    assert writer.varun_passes(ok)
+    assert not writer.varun_passes({**ok, "claim": ""})
+    assert not writer.varun_passes({**ok, "wit": "", "late": True})
+    assert writer.varun_passes({"pass": True, "score": 4, "misses": []})  # a stamp from before 3 Dec
+    notes = writer.varun_notes({**ok, "claim": "", "wit": ""})
+    assert notes[0].startswith("No claim on slide 1") and notes[-1].startswith("No line of Manu's wit")

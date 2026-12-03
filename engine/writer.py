@@ -489,9 +489,17 @@ def varun_passes(check: dict) -> bool:
     """4+ with at most one miss. From the fourth attempt (check["late"], owner, 3 Dec: "fix the quality checks") a 3+
     passes and its misses are notes, not a fail: 2 Dec, every round named new misses on drafts it had nearly passed,
     and no December post shipped in about 140 attempts."""
+    if not has_mix(check):
+        return False
     if check.get("late") and not check.get("error"):
         return _score(check, "score") >= 3
     return bool(check.get("pass")) and _score(check, "score") >= 4 and len(check.get("misses") or []) <= 1
+
+
+def has_mix(check: dict) -> bool:
+    """Owner, 3 Dec: every post is Varun's spine (an India-sized claim on slide 1) with Manu's wit (one line at least).
+    Checks from before 3 Dec carry neither field and are judged on the voice alone."""
+    return all((check.get(k) or "").strip() for k in ("claim", "wit") if k in check)
 
 
 def varun_stamp(check: dict, draft: dict) -> dict:
@@ -512,6 +520,12 @@ def varun_notes(check: dict) -> list[str]:
     notes = [f"Not Varun ({m.get('where', '?')}): '{m.get('line', '')}' reads as {m.get('why', 'off-voice')}. "
              f"Say it the way he would, e.g. '{m.get('try', '')}' (his register, your words, same facts)."
              for m in (check.get("misses") or [])[:6]]
+    if "claim" in check and not (check.get("claim") or "").strip():
+        notes.insert(0, "No claim on slide 1 (owner, 3 Dec: Varun's spine). Open slide 1 on one India-sized claim about how "
+                        "millions of us behave, said with total confidence, and start the shape's own moves on slide 2.")
+    if "wit" in check and not (check.get("wit") or "").strip():
+        notes.append("No line of Manu's wit (owner, 3 Dec). Give at least one line a deadpan reversal, a word that lands "
+                     "sideways, or make the close a punch that reframes the post.")
     return notes or [f"The Varun check scored the draft {_score(check, 'score')}/5: it reads like someone imitating him. "
                      "Make the lines plainer, blunter and more like commentary than scene."]
 
