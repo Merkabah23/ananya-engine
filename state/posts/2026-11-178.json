@@ -1,6 +1,6 @@
 {
  "id": "2026-11-178",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-09T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -54,8 +54,452 @@
     "because": 4
    },
    "format_fit": "carousel"
-  }
+  },
+  "shape": "rant"
  },
- "history": [],
- "updated_at": "2026-11-25T12:45:48.370358+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "Hard failure 2 / rule 3, slide 8: \"One label study found snacks average 13 claims a pack, and over half broke FSSAI rules.\" The source's 52.5% covers nutrient and health claims across all packaged foods, not snacks. Attaching it to snacks changes its meaning. \"Broke FSSAI rules\" is also stronger than \"flagged as noncompliant\" by an analytics firm."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 4,
+     "payoff": 3,
+     "voice": 3,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 3,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 8: Fix the stat so it matches the source. Example: \"One label check found snacks carry 13 health claims a pack on average. Across all packed food, over half the claims checked were flagged.\" Or keep only the 13 and drop the half. Keep \"When a bag needs that many promises, the promises are the product.\" That is the best line in the post.",
+     "slide 7: \"And it's not just a hunch\" sounds defensive. A rant doesn't justify itself; it piles on. Fold the FSSAI notice into the evidence as the receipt that makes it worse. Example: \"Even FSSAI noticed. It sent notices to eight food companies this year, including Troovy's 'Healthy' chips and The Healthy Factory's 'Zero Maida' bread.\" Then go straight into the 13 claims. Slides 7 and 8 are two fact slides in a row and are starting to read like a recap. Keep each to one sentence of fact and one line of heat.",
+     "slides 2-5: The rant needs a third shelf example and more pulse. Add the protein makhana from the office vending machine as a typical scene: you can't see the weight before you pay, and the protein number on the front is too small to read. It adds a new trick (the tiny pack, the unreadable claim), not a repeat of the sugar point. Give it one touch detail, like the pack that crinkles half-empty in your hand. Right now every detail is visual.",
+     "slide 9: The close coaches instead of dares. \"Next time, read the back first. If the front still feels true after that, buy it.\" is a 'do this' instruction, and a rant shouldn't end polite. Make it a flat line that refuses to be nice. Example: \"Turn it over before you pay. Most of these packs can't survive their own back.\" Also cut \"Swipe to read →\" from slide 1; it's filler.",
+     "slide 6 and slide 4: \"So you paid to feel good. You didn't pay to eat better.\" is a mirrored pair, which counts as engineered rhetoric. Make it one line: \"You paid extra to feel good about it.\" On slide 4, \"Sugar from a date palm\" leaves out the honey from slide 3, and honey doesn't grow on a palm. Write \"Dates and honey are still sugar. Your body doesn't read the front of the pack.\" That also cuts down the stacked two-beat punches across slides 4, 6, 8 and 9."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "Hard failure 2 / rule 3, slide 8: \"One label study found snacks average 13 claims a pack, and over half broke FSSAI rules.\" The source's 52.5% covers nutrient and health claims across all packaged foods, not snacks. Attaching it to snacks changes its meaning. \"Broke FSSAI rules\" is also stronger than \"flagged as noncompliant\" by an analytics firm.",
+    "slide 8: Fix the stat so it matches the source. Example: \"One label check found snacks carry 13 health claims a pack on average. Across all packed food, over half the claims checked were flagged.\" Or keep only the 13 and drop the half. Keep \"When a bag needs that many promises, the promises are the product.\" That is the best line in the post.",
+    "slide 7: \"And it's not just a hunch\" sounds defensive. A rant doesn't justify itself; it piles on. Fold the FSSAI notice into the evidence as the receipt that makes it worse. Example: \"Even FSSAI noticed. It sent notices to eight food companies this year, including Troovy's 'Healthy' chips and The Healthy Factory's 'Zero Maida' bread.\" Then go straight into the 13 claims. Slides 7 and 8 are two fact slides in a row and are starting to read like a recap. Keep each to one sentence of fact and one line of heat.",
+    "slides 2-5: The rant needs a third shelf example and more pulse. Add the protein makhana from the office vending machine as a typical scene: you can't see the weight before you pay, and the protein number on the front is too small to read. It adds a new trick (the tiny pack, the unreadable claim), not a repeat of the sugar point. Give it one touch detail, like the pack that crinkles half-empty in your hand. Right now every detail is visual.",
+    "slide 9: The close coaches instead of dares. \"Next time, read the back first. If the front still feels true after that, buy it.\" is a 'do this' instruction, and a rant shouldn't end polite. Make it a flat line that refuses to be nice. Example: \"Turn it over before you pay. Most of these packs can't survive their own back.\" Also cut \"Swipe to read →\" from slide 1; it's filler.",
+    "slide 6 and slide 4: \"So you paid to feel good. You didn't pay to eat better.\" is a mirrored pair, which counts as engineered rhetoric. Make it one line: \"You paid extra to feel good about it.\" On slide 4, \"Sugar from a date palm\" leaves out the honey from slide 3, and honey doesn't grow on a palm. Write \"Dates and honey are still sugar. Your body doesn't read the front of the pack.\" That also cuts down the stacked two-beat punches across slides 4, 6, 8 and 9."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 4
+    },
+    "notes": [
+     "Settled from last round: slide 8's stat now matches the source (snacks, 13 claims, half-stat dropped). Slide 7 no longer sounds defensive. The makhana scene is in. Slide 9 now dares. 'Swipe to read' is gone. The mirrored pair is now one line. The dates-and-honey fix landed.",
+     "slide 5: The touch detail asked for last round is still missing, and every detail in the post is visual. Add one line before 'The protein number is too small to read.', for example 'The pack crinkles half-empty in your hand.' Then join the protein line into the same paragraph so it doesn't stand as its own punch.",
+     "slide 5: 'Then the office vending machine sells you protein makhana' repeats the 'Then' that opens slide 3's 'Then you turn it over.' Open with 'And' or 'At work,' so each shelf scene picks up from the one before instead of reading like a list.",
+     "slide 7: The fact sentence has no heat after it, so slides 7 and 8 still lean toward recap. Add one short blunt line using only what the source says. Example: 'Even the regulator thinks the word healthy is doing too much work.' Keep it to one line so slide 8's punch stays the bigger one."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "Then the office vending machine sells you protein makhana. You can't see the weight until you've paid. The protein number is too small to read.",
+      "why": "flat scene narration, no punch; third 'Then' in a row",
+      "try": "And the protein makhana in the office vending machine? You find out the weight after you've paid. The protein number is printed in font size 'good luck'."
+     },
+     {
+      "where": "slide 6",
+      "line": "Because one health word on the front lifts the price far more than the recipe changes.",
+      "why": "stiff, written phrasing",
+      "try": "Because one health word on the front moves the price a lot more than anyone ever moved the recipe."
+     },
+     {
+      "where": "slide 8",
+      "line": "One label check found snacks carry 13 claims a pack on average.",
+      "why": "report voice, the fact is the hero",
+      "try": "13 claims on one snack pack. That's the average, per one label check."
+     }
+    ],
+    "best": "And the 'no maida' chips next to it are still fried chips, with the same salt, in a greener bag."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 5): 'Then the office vending machine sells you protein makhana. You can't see the weight until you've paid. The protein number is too small to read.' reads as flat scene narration, no punch; third 'Then' in a row. Say it the way he would, e.g. 'And the protein makhana in the office vending machine? You find out the weight after you've paid. The protein number is printed in font size 'good luck'.' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'Because one health word on the front lifts the price far more than the recipe changes.' reads as stiff, written phrasing. Say it the way he would, e.g. 'Because one health word on the front moves the price a lot more than anyone ever moved the recipe.' (his register, your words, same facts).",
+    "Not Varun (slide 8): 'One label check found snacks carry 13 claims a pack on average.' reads as report voice, the fact is the hero. Say it the way he would, e.g. '13 claims on one snack pack. That's the average, per one label check.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Settled: slide 5 now reads in his register ('You find out the weight after you've paid.'), slide 6 now talks instead of writes ('moves the price a lot more than anyone ever moved the recipe'), and slide 8 puts the number in the reader's hand ('13 claims on one snack pack. That's the average, per one label check.'). None of the three edits repeats another slide or adds a detail beyond the sources and real_details.",
+     "slide 3 (optional): every detail in the post is something you see. If you want one detail that isn't, add the crinkle of the bag as you turn it over, e.g. 'Then you flip it, the bag crinkles, and the second ingredient is dates.' Keep the rest of the slide as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Dates and honey are still sugar. Your body doesn't read the front of the pack."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Snacks sold as 'healthy' on the front of the pack are mostly still sugary, salty or fried, so you pay extra for a label claim and should check the back before buying.",
+    "reason": "Brands add health words to the front, which raise the price far more than they actually change the recipe.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "Vending machine makhana weight jump seems to come from nowhere; unclear what the complaint is, and it's about quantity, not health claims"
+     },
+     {
+      "slide": 7,
+      "why": "FSSAI notices and brand names appear suddenly; not told what the notices were for or the outcome"
+     },
+     {
+      "slide": 8,
+      "why": "'13 claims per label check' has no source or context; unclear what check or who did it"
+     }
+    ],
+    "ideas": [
+     "Health claims on the front hide the actual ingredients (granola, chips)",
+     "Health words raise price without changing recipe",
+     "FSSAI action and number of claims show the problem is widespread",
+     "Check the back of the pack before buying"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Brands add health words to the front, which raise the price far more than they actually change the recipe.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear (slide 5): a first-time reader got lost here: Vending machine makhana weight jump seems to come from nowhere; unclear what the complaint is, and it's about quantity, not health claims. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: FSSAI notices and brand names appear suddenly; not told what the notices were for or the outcome. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: '13 claims per label check' has no source or context; unclear what check or who did it. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 4 separate ideas (Health claims on the front hide the actual ingredients (granola, chips); Health words raise price without changing recipe; FSSAI action and number of claims show the problem is widespread; Check the back of the pack before buying). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 5,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "All five earlier notes are settled. Slide 5 now states the because once and plainly. The makhana, FSSAI and '13 claims' slides are gone. One idea is left: health words on the front, same food, higher price. No new hard failures.",
+     "Slide 4: the rant is missing its 'and another thing' beat that makes it worse. Cutting three slides took away the post's only receipt, so it now rests on two examples and reads short of insider. Extend the chips slide with the sourced fact: the food regulator FSSAI sent notices to brands whose chips were literally named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips', calling the claims misleading. Put it on the same slide, picking up from 'greener bag', so it lands as proof of the chips point and not a new topic. Name only what the source says: notices, and the reason. No outcome, no fines.",
+     "Slide 2: give the granola one detail the reader can feel in the aisle, so the price sting is physical before the turn. For example, the matte pouch with the zip-lock next to the plain packet. Keep it as texture framed in 'you', with no new figures.",
+     "Slide 6: the close works as a dare. Tighten it to the topic's own test so it bites harder: 'Read the back first. If the front still feels true, then buy it.' Keep it to one ending. Don't add a jab after the test."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "All five earlier notes are settled. Slide 5 now states the because once and plainly. The makhana, FSSAI and '13 claims' slides are gone. One idea is left: health words on the front, same food, higher price. No new hard failures.",
+    "Slide 4: the rant is missing its 'and another thing' beat that makes it worse. Cutting three slides took away the post's only receipt, so it now rests on two examples and reads short of insider. Extend the chips slide with the sourced fact: the food regulator FSSAI sent notices to brands whose chips were literally named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips', calling the claims misleading. Put it on the same slide, picking up from 'greener bag', so it lands as proof of the chips point and not a new topic. Name only what the source says: notices, and the reason. No outcome, no fines.",
+    "Slide 2: give the granola one detail the reader can feel in the aisle, so the price sting is physical before the turn. For example, the matte pouch with the zip-lock next to the plain packet. Keep it as texture framed in 'you', with no new figures.",
+    "Slide 6: the close works as a dare. Tighten it to the topic's own test so it bites harder: 'Read the back first. If the front still feels true, then buy it.' Keep it to one ending. Don't add a jab after the test."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 3,
+     "tight": 4,
+     "clear": 5,
+     "informative": 4
+    },
+    "notes": [
+     "Slides 4-5: the FSSAI note is half settled. The fact is in, sourced and limited to notices and the reason, but it sits on its own slide. So 'The food regulator FSSAI sent Troovy a notice...' opens cold, like a new topic, instead of landing as proof of the chips point. Merge it into slide 4 straight after 'in a greener bag', with a link that keeps the rant's pulse up, for example: 'It's so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named...'. Keep 'It called the claims misleading.' as the last beat. Slide 6 ('Because one health word...') then picks up from the regulator line without a gap. This is a merge of lines already written, not new content.",
+     "Slide 2: settled. 'the matte zip-lock pouch' next to 'the plain packet' makes the price sting physical, and you can feel it in the aisle. Leave it.",
+     "Slide 7: settled. 'Read the back first. If the front still feels true, then buy it.' is one ending, a dare, with no jab after it. Leave it."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Slides 4-5: the FSSAI note is half settled. The fact is in, sourced and limited to notices and the reason, but it sits on its own slide. So 'The food regulator FSSAI sent Troovy a notice...' opens cold, like a new topic, instead of landing as proof of the chips point. Merge it into slide 4 straight after 'in a greener bag', with a link that keeps the rant's pulse up, for example: 'It's so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named...'. Keep 'It called the claims misleading.' as the last beat. Slide 6 ('Because one health word...') then picks up from the regulator line without a gap. This is a merge of lines already written, not new content.",
+    "Slide 2: settled. 'the matte zip-lock pouch' next to 'the plain packet' makes the price sting physical, and you can feel it in the aisle. Leave it.",
+    "Slide 7: settled. 'Read the back first. If the front still feels true, then buy it.' is one ending, a dare, with no jab after it. Leave it."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": false,
+    "violations": [
+     "20 (not smooth; the last note was not settled and the edit broke the line): slide 5 still stands alone, and its new opener 'It's blatant that the food regulator FSSAI sent Troovy a notice.' says something different from what is meant. Read literally, it says the notice itself is obvious, not that the chips claim is so blatant a regulator stepped in. The FSSAI proof still lands cold after slide 4 ('in a greener bag') instead of finishing it."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 3,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slides 4-5: the merge was not done. Fold slide 5 into slide 4 so it reads as one slide: 'And the \"no maida\" chips next to it are still fried chips, with the same salt, in a greener bag.' then 'It's so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named \"Healthy Ragi Chips\" and \"Healthy Moong Dal Chips\".' then 'It called the claims misleading.' The words 'so' and 'over chips literally named' are what make the line work: the blatancy belongs to the brand, and the notice is the receipt. Delete slide 5 as its own slide.",
+     "slide 6 (now slide 5): after the merge, 'Because one health word on the front lets them charge you more for the same calories.' should follow straight from 'It called the claims misleading.' Leave its wording as it is. Only check that nothing sits between the two lines.",
+     "Leave slides 1, 2, 3 and the closing dare ('Read the back first. If the front still feels true, then buy it.') exactly as written. They are settled, and touching them reopens notes that already passed."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "20 (not smooth; the last note was not settled and the edit broke the line): slide 5 still stands alone, and its new opener 'It's blatant that the food regulator FSSAI sent Troovy a notice.' says something different from what is meant. Read literally, it says the notice itself is obvious, not that the chips claim is so blatant a regulator stepped in. The FSSAI proof still lands cold after slide 4 ('in a greener bag') instead of finishing it.",
+    "slides 4-5: the merge was not done. Fold slide 5 into slide 4 so it reads as one slide: 'And the \"no maida\" chips next to it are still fried chips, with the same salt, in a greener bag.' then 'It's so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named \"Healthy Ragi Chips\" and \"Healthy Moong Dal Chips\".' then 'It called the claims misleading.' The words 'so' and 'over chips literally named' are what make the line work: the blatancy belongs to the brand, and the notice is the receipt. Delete slide 5 as its own slide.",
+    "slide 6 (now slide 5): after the merge, 'Because one health word on the front lets them charge you more for the same calories.' should follow straight from 'It called the claims misleading.' Leave its wording as it is. Only check that nothing sits between the two lines.",
+    "Leave slides 1, 2, 3 and the closing dare ('Read the back first. If the front still feels true, then buy it.') exactly as written. They are settled, and touching them reopens notes that already passed."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slides 4-5: the meaning problem is fixed. 'It's so blatant that the food regulator FSSAI sent Troovy a notice.' puts the blatancy back on the brand, so this no longer fails. The merge is still not done, though. Fold slide 5 into slide 4 so it reads as one slide: 'And the \"no maida\" chips next to it are still fried chips, with the same salt, in a greener bag.' then 'It's so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named \"Healthy Ragi Chips\" and \"Healthy Moong Dal Chips\".' then 'It called the claims misleading.' Then delete slide 5 as its own slide.",
+     "slide 5: if the merge somehow can't happen, at least join 'It's so blatant that the food regulator FSSAI sent Troovy a notice. It was over chips named...' into one sentence: '...sent Troovy a notice over chips literally named...'. 'It was over chips' is a stacked fragment, and 'literally' is the word that carries the rant.",
+     "slide 5: change 'It called them misleading.' to 'It called the claims misleading.' The source flags the claims and names, not the chips themselves, and 'them' reads as if the regulator called the chips misleading.",
+     "slide 6: no change. 'Because one health word on the front lets them charge you more for the same calories.' should sit directly after the 'misleading' line once the merge is done, with nothing in between. Leave slides 1, 2, 3 and the close exactly as written."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "It's so blatant that the food regulator FSSAI sent Troovy a notice. It was over chips named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips'. It called them misleading.",
+      "why": "stiff, chopped into report-style sentences; the punch (the word is in the name) gets buried",
+      "try": "It's so blatant that the food regulator FSSAI sent Troovy a notice. Their chips were literally called 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips'. FSSAI called it misleading."
+     }
+    ],
+    "best": "Dates and honey are still sugar. Your body doesn't read the front of the pack."
+   }
+  },
+  {
+   "attempt": 6,
+   "reader": {
+    "point": "Snacks sold as healthy are often no better than ordinary ones, because the front of the pack uses health words while the back shows the same sugar, salt and frying, so read the ingredients before buying.",
+    "reason": "Brands use a health word on the front to charge more for the same calories, since your body doesn't care what the front says.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "Troovy appears from nowhere; I'm never told who they are or whether they made the granola or chips earlier"
+     },
+     {
+      "slide": 5,
+      "why": "Jump from the generic granola and chips scene to a specific FSSAI notice; unclear if it's the same products"
+     },
+     {
+      "slide": 6,
+      "why": "'Because' opens with a reason, so I had to re-read to link it back to the whole post"
+     }
+    ],
+    "ideas": [
+     "Health labels on the front of snack packs mislead; check the back of the pack"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'Snacks sold as healthy are often no better than ordinary ones, because the front of the pack uses health words while the back shows the same sugar, salt and frying, so read the ingredients before buying.'. The cover and slide 2 must make the take obvious in plain words.",
+    "Unclear: a first-time reader took the reason as 'Brands use a health word on the front to charge more for the same calories, since your body doesn't care what the front says.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-03T03:51:28.693708+00:00",
+ "sources": [
+  {
+   "url": "https://www.outlookbusiness.com/news/fssai-issues-notices-to-8-food-companies-for-misleading-healthy-claims-on-packaging-label",
+   "fact": "FSSAI issued notices to eight food companies, including Troovy's 'healthy' chips and The Healthy Factory's 'zero maida' bread, for misleading brand names and product claims.",
+   "stance": "neutral: it supports the idea that front-of-pack health words can mislead, but it says nothing about price premiums or ingredients being moved to the back of the pack.",
+   "excerpt": "FSSAI issued notices to eight food business operators, citing \"misleading brand names, trade names and product claims.\" Troovy's snacks, \"Healthy Mix Veggie Chips,\" \"Healthy Ragi Chips\" and \"Healthy Moong Dal Chips\", were flagged for \"healthy\" claims \"despite containing a range of other ingredients.\" The Healthy Factory's \"Zero Maida Whole Wheat Bread\" contains \"chakki fresh atta and wheat gluten\"; FSSAI said the claim \"appears to violate applicable regulations.\"",
+   "date": "2026-06-14"
+  },
+  {
+   "url": "https://www.nutritioninsight.com/news/india-packaged-food-label-noncompliance.html",
+   "fact": "A LabelBlind analysis found 52.5% of nutrient and health claims on Indian packaged foods were noncompliant, with products averaging 8.6 claims each. Snacks averaged 13.",
+   "stance": "neutral: it supports the point that a front-of-pack claim can sit alongside a high-sodium or high-refined-carbohydrate nutrition panel. It is an industry analytics firm's finding, not a peer-reviewed study, and it does not cover pricing.",
+   "excerpt": "\"LabelBlind Solutions has found several instances of claims noncompliant with Food Safety and Standards Authority of India\"; about half of nutrient and health claims (52.5%) were flagged as noncompliant. Products averaged 8.6 claims each (snacks 13). \"the label's overall health perception can be misleading\" when one nutrient claim is accurate but the product is still high in sodium or energy density; \"the nutrition panel may still show high sodium or refined carbohydrate levels\". (These are quotes from the page as returned by the fetch tool, which gave a summary with embedded quotes, not the full text.)",
+   "date": "2026-03-11"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Most 'healthy' snacks just moved [the bad stuff to the back]",
+   "sub": "And they charged you extra for the move."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Most 'healthy' snacks aren't healthier. The bad stuff just moved to the back of the pack."
+    ],
+    "why_swipe": "Which bad stuff, and what back?"
+   },
+   {
+    "paragraphs": [
+     "You pick the granola in the matte zip-lock pouch that says 'no refined sugar' in big green letters. It costs twice the plain packet next to it."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Then you turn it over. The second ingredient is dates, and the third is honey.",
+     "Dates and honey are still sugar. Your body doesn't read the front of the pack."
+    ],
+    "why_swipe": "Is it just the granola?"
+   },
+   {
+    "paragraphs": [
+     "And the 'no maida' chips next to it are still fried chips, with the same salt, in a greener bag."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "It's so blatant that the food regulator FSSAI sent Troovy a notice. It was over chips named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips'. It called them misleading."
+    ],
+    "why_swipe": "Why would a brand bother doing this?"
+   },
+   {
+    "paragraphs": [
+     "Because one health word on the front lets them charge you more for the same calories.",
+     "You paid extra to feel good about it."
+    ],
+    "why_swipe": "So what do you do in the aisle?"
+   },
+   {
+    "paragraphs": [
+     "Read the back first. If the front still feels true, then buy it."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open this before your next Zepto snack order.",
+   "send": "Send to the friend whose 'healthy' snack drawer costs more than dinner.",
+   "promise": "How Indian brands really sell to you."
+  },
+  "alt_text": "A six-slide text post ranting that many 'healthy' snack packs put health claims on the front and sugars, oil and salt in the small print on the back, while charging more. Examples: a 'no refined sugar' granola in a matte zip-lock pouch, sweetened with dates and honey and costing twice the plain packet, and 'no maida' chips that are still fried and salty. It is so blatant that the food regulator FSSAI sent Troovy a notice over chips literally named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips', calling the claims misleading. The reason: one health word on the front lets a brand charge more for the same calories. It ends with a test: read the back first, and if the front still feels true, then buy it.",
+  "claims": [
+   {
+    "text": "FSSAI sent Troovy a notice over chips named 'Healthy Ragi Chips' and 'Healthy Moong Dal Chips', calling the claims misleading.",
+    "source_url": "https://www.outlookbusiness.com/news/fssai-issues-notices-to-8-food-companies-for-misleading-healthy-claims-on-packaging-label"
+   }
+  ]
+ }
 }

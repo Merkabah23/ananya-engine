@@ -1,6 +1,6 @@
 {
  "id": "2026-12-22",
- "status": "planned",
+ "status": "uploaded",
  "due": "2026-12-11T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,807 @@
     "because": 4
    },
    "format_fit": "carousel"
+  },
+  "shape": "reveal"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 5: \"Builders see it too. Many big flats now come with a second master bedroom, meant for the parents.\" claims more than the source. The Swaddle piece is from 2018, so it can't back \"now\". It also never links the parents' room to the parents' money, but \"Builders see it too\" implies builders noticed the money deal. Fix: \"Builders plan for it too. Big flats often come with a second master bedroom, one for the parents.\" Drop \"now\".",
+     "slide 9: the close rests on \"Look at who chose the tiles\", but tiles never appear earlier, so the test arrives cold. Plant the tiles as a typical beat on slide 4 or slide 8, for example mummy picking the tiles at the showroom \"because they're easy to clean\", framed as what usually happens. Then the last line calls back to something the reader has already pictured.",
+     "slide 2: \"Then someone on the video call says, 'Mummy-papa will come sometimes, na?'\" is unclear. If the parents are on the call, who says \"mummy-papa\"? Say who it is (your spouse, or your mother asking about herself). Also tie this slide to the down payment, so a stranger knows by slide 2 that this is about parents' money and not just a visit. Drop the opening \"So\". Nothing comes before it to follow from.",
+     "slides 2, 3 and 6 each lean on \"So\" or \"It makes sense\" to link, and slide 3 steps back from the scene before getting to the because. Open slide 3 on the number: \"A ₹1.5 crore flat is ten years of a ₹15 lakh salary. Nobody buys that alone.\" Then go into the pooling. On slide 1, cut \"Swipe to read →\". It is filler on a hook that already pulls.",
+     "slide 8: possession day is the emotional peak, but it is only told (\"it feels like your house, just not only yours\"). Add one detail beyond sight that makes the mixed feeling physical, such as the echo in the empty rooms or the cold floor underfoot, and set it against the room that's already theirs. Keep it dry, not wistful."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "slide 5: \"Builders see it too. Many big flats now come with a second master bedroom, meant for the parents.\" claims more than the source. The Swaddle piece is from 2018, so it can't back \"now\". It also never links the parents' room to the parents' money, but \"Builders see it too\" implies builders noticed the money deal. Fix: \"Builders plan for it too. Big flats often come with a second master bedroom, one for the parents.\" Drop \"now\".",
+    "slide 9: the close rests on \"Look at who chose the tiles\", but tiles never appear earlier, so the test arrives cold. Plant the tiles as a typical beat on slide 4 or slide 8, for example mummy picking the tiles at the showroom \"because they're easy to clean\", framed as what usually happens. Then the last line calls back to something the reader has already pictured.",
+    "slide 2: \"Then someone on the video call says, 'Mummy-papa will come sometimes, na?'\" is unclear. If the parents are on the call, who says \"mummy-papa\"? Say who it is (your spouse, or your mother asking about herself). Also tie this slide to the down payment, so a stranger knows by slide 2 that this is about parents' money and not just a visit. Drop the opening \"So\". Nothing comes before it to follow from.",
+    "slides 2, 3 and 6 each lean on \"So\" or \"It makes sense\" to link, and slide 3 steps back from the scene before getting to the because. Open slide 3 on the number: \"A ₹1.5 crore flat is ten years of a ₹15 lakh salary. Nobody buys that alone.\" Then go into the pooling. On slide 1, cut \"Swipe to read →\". It is filler on a hook that already pulls.",
+    "slide 8: possession day is the emotional peak, but it is only told (\"it feels like your house, just not only yours\"). Add one detail beyond sight that makes the mixed feeling physical, such as the echo in the empty rooms or the cold floor underfoot, and set it against the room that's already theirs. Keep it dry, not wistful."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All five earlier notes are settled. Slide 5 uses the agreed wording with 'now' dropped. Slide 4 plants 'mummy picks the tiles', so the slide 9 test calls back to it. Slide 2 names the partner as the speaker and ties the scene to the down payment. Slide 3 opens on the number, and 'Swipe to read' is cut from slide 1. Slide 8 adds barefoot and the echo.",
+     "slide 8 (optional, small): 'Except theirs, which already feels moved into' is a little hard to picture, because on possession day every room is empty. Give the reason in a few words that point back to slide 4, so the contrast lands on first read. For example: 'Except theirs. Mummy's tiles are already down.' Keep it dry, and keep the close 'It's your house. Just not only yours.' as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "On possession day you walk through it barefoot. Empty rooms echo. Except theirs, which already feels moved into.",
+      "why": "scene narration, wistful; three lines of scene before the point",
+      "try": "On possession day every room is empty. Theirs already feels moved into."
+     },
+     {
+      "where": "slide 6",
+      "line": "Which means it isn't a gift. It's an arrangement.",
+      "why": "engineered 'Not X. Y.', echoing the cover sub's same move",
+      "try": "So call it what it is. An arrangement, with mummy-papa as the silent partner."
+     },
+     {
+      "where": "slide 4",
+      "line": "On paper, you two are the borrowers and make the calls. But the bedroom with morning sun goes to them. And mummy picks the tiles.",
+      "why": "stiff written phrasing, 'are the borrowers and make the calls'",
+      "try": "On paper, it's your loan and your call. Somehow the room with the morning sun still goes to them. And mummy picks the tiles."
+     },
+     {
+      "where": "cover",
+      "line": "Parents' down payment money comes with [their own room]",
+      "why": "clunky, 'down payment money' isn't how he'd type it",
+      "try": "Your parents' down payment comes with [their own room]"
+     }
+    ],
+    "best": "And you sign for the 3BHK."
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 8): 'On possession day you walk through it barefoot. Empty rooms echo. Except theirs, which already feels moved into.' reads as scene narration, wistful; three lines of scene before the point. Say it the way he would, e.g. 'On possession day every room is empty. Theirs already feels moved into.' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'Which means it isn't a gift. It's an arrangement.' reads as engineered 'Not X. Y.', echoing the cover sub's same move. Say it the way he would, e.g. 'So call it what it is. An arrangement, with mummy-papa as the silent partner.' (his register, your words, same facts).",
+    "Not Varun (slide 4): 'On paper, you two are the borrowers and make the calls. But the bedroom with morning sun goes to them. And mummy picks the tiles.' reads as stiff written phrasing, 'are the borrowers and make the calls'. Say it the way he would, e.g. 'On paper, it's your loan and your call. Somehow the room with the morning sun still goes to them. And mummy picks the tiles.' (his register, your words, same facts).",
+    "Not Varun (cover): 'Parents' down payment money comes with [their own room]' reads as clunky, 'down payment money' isn't how he'd type it. Say it the way he would, e.g. 'Your parents' down payment comes with [their own room]' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All four notes from the last round are settled. Slide 8 now reads 'On possession day every room is empty. Theirs already feels moved into.' Slide 6 drops the 'Not X. Y.' move for 'So call it what it is. An arrangement, with your parents as the silent partners.' Slide 4 reads 'On paper, it's your loan and your call.' The cover headline now reads 'Your parents' down payment comes with [their own room]'. None of these edits repeats another slide or adds an unsourced specific. Leave the rest as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "On paper, it's your loan and your call. Somehow the room with the morning sun still goes to them. And mummy picks the tiles."
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "When parents help pay for a flat, they end up with a quiet share of control over it, like the best room and the décor choices, so the house isn't really only yours.",
+    "reason": "Flats are too expensive to buy alone, so families pool money, and pooled money comes with a pooled say.",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "A partner's quote suddenly appears and the jump to 'you sign for the 3BHK' took a re-read to connect to parents' room"
+     },
+     {
+      "slide": 4,
+      "why": "'Room with the morning sun' and 'mummy picks the tiles' are asserted as if general, unclear whose experience this is"
+     },
+     {
+      "slide": 5,
+      "why": "Builder angle feels like a new point, a side fact coming from nowhere"
+     },
+     {
+      "slide": 7,
+      "why": "Sudden 'I' and 'friends' voice appears, a narrator I haven't met, and it pushes back on a criticism nobody made"
+     }
+    ],
+    "ideas": [
+     "Parents' money in the down payment brings unspoken control and space in the home",
+     "Builders design second master bedrooms for parents (market proof)",
+     "The arrangement isn't bad, it gets people homes earlier"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 2): a first-time reader got lost here: A partner's quote suddenly appears and the jump to 'you sign for the 3BHK' took a re-read to connect to parents' room. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 4): a first-time reader got lost here: 'Room with the morning sun' and 'mummy picks the tiles' are asserted as if general, unclear whose experience this is. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: Builder angle feels like a new point, a side fact coming from nowhere. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: Sudden 'I' and 'friends' voice appears, a narrator I haven't met, and it pushes back on a criticism nobody made. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 3 separate ideas (Parents' money in the down payment brings unspoken control and space in the home; Builders design second master bedrooms for parents (market proof); The arrangement isn't bad, it gets people homes earlier). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All five earlier notes are settled. Slide 2 now leads straight into slide 3 and the parents' room. The vague sun and tiles lines are now typical scenes. The builder side point and the 'I' voice are gone. The post holds one idea and its reason: pooled money brings a pooled say, and the floor plan shows it.",
+     "Slide 2: the quote \"Mummy-papa will come sometimes, na?\" has no speaker, so the reader has to guess who says it. Give it one: \"and someone on the call says it: 'Mummy-papa will come sometimes, na?'\" The upgrade then clearly comes from the family conversation, which is the point.",
+     "Slide 5: \"on your own site visits\" reads awkwardly and blurs the sting. Make it plain: \"But even on site visits you went to alone, the bedroom with the balcony gets kept for your parents.\" The reader then sees their own choices already bending.",
+     "Slide 8: \"Theirs already feels moved into\" is the only beat that is felt rather than just seen, but it stays abstract. Add one concrete non-visual detail as a typical scene, such as the empty rooms echoing while theirs already has a bedsheet folded on the mattress. Keep it to one line.",
+     "Slide 8 to 9: \"It's your house. Just not only yours.\" and the close make the same landing twice, a soft ending and then the sting. Keep slide 8 to the possession-day image only, so the two-line reversal on slide 9 ends the post on its own."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 4",
+      "line": "Families pool money. And pooled money comes with a pooled say.",
+      "why": "engineered rhetoric, triple 'pooled' wordplay",
+      "try": "So the whole family chips in. And whoever puts money in obviously gets a say."
+     },
+     {
+      "where": "slide 5",
+      "line": "On paper, it's your loan and your call. But on your own site visits, the bedroom with the balcony gets kept for your parents.",
+      "why": "stiff scene narration, 'gets kept' is written-English",
+      "try": "On paper it's your loan, your call. Then on the site visit, the bedroom with the balcony quietly becomes mummy-papa's room."
+     },
+     {
+      "where": "slide 7",
+      "line": "So call it what it is. An arrangement, with your parents as the silent partners.",
+      "why": "vague abstract noun, slightly lecture-y setup",
+      "try": "Basically your parents are silent partners in your flat."
+     },
+     {
+      "where": "cover",
+      "line": "Nobody calls it a deal. The floor plan does.",
+      "why": "too clever, the turn doesn't quite parse",
+      "try": "Nobody says it out loud. The floor plan says it for them."
+     },
+     {
+      "where": "slide 2",
+      "line": "You shortlist a 2BHK that fits your EMI. Then your parents' savings go into the down payment, and the plan grows: \"Mummy-papa will come sometimes, na?\"",
+      "why": "'the plan grows' is stiff, written word",
+      "try": "You shortlist a 2BHK that fits your EMI. Then your parents' savings go into the down payment, and suddenly it's \"Mummy-papa will come sometimes, na?\""
+     }
+    ],
+    "best": "The loan is in your name. Look at who chose the tiles."
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Not Varun (slide 4): 'Families pool money. And pooled money comes with a pooled say.' reads as engineered rhetoric, triple 'pooled' wordplay. Say it the way he would, e.g. 'So the whole family chips in. And whoever puts money in obviously gets a say.' (his register, your words, same facts).",
+    "Not Varun (slide 5): 'On paper, it's your loan and your call. But on your own site visits, the bedroom with the balcony gets kept for your parents.' reads as stiff scene narration, 'gets kept' is written-English. Say it the way he would, e.g. 'On paper it's your loan, your call. Then on the site visit, the bedroom with the balcony quietly becomes mummy-papa's room.' (his register, your words, same facts).",
+    "Not Varun (slide 7): 'So call it what it is. An arrangement, with your parents as the silent partners.' reads as vague abstract noun, slightly lecture-y setup. Say it the way he would, e.g. 'Basically your parents are silent partners in your flat.' (his register, your words, same facts).",
+    "Not Varun (cover): 'Nobody calls it a deal. The floor plan does.' reads as too clever, the turn doesn't quite parse. Say it the way he would, e.g. 'Nobody says it out loud. The floor plan says it for them.' (his register, your words, same facts).",
+    "Not Varun (slide 2): 'You shortlist a 2BHK that fits your EMI. Then your parents' savings go into the down payment, and the plan grows: \"Mummy-papa will come sometimes, na?\"' reads as 'the plan grows' is stiff, written word. Say it the way he would, e.g. 'You shortlist a 2BHK that fits your EMI. Then your parents' savings go into the down payment, and suddenly it's \"Mummy-papa will come sometimes, na?\"' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Slide 4: settled. 'So the family chips in. And whoever puts money in gets a say.' drops the triple 'pooled' and sounds like him. Keep it.",
+     "Slide 5: settled. 'Then on the site visit, the bedroom with the balcony turns into your parents' room.' now reads as spoken. If you touch it at all, 'mummy-papa's room' would carry a little more warmth than 'your parents' room', but this is optional.",
+     "Slide 7: settled. 'Basically your parents are silent partners in your flat.' is plain and direct. It keeps the source's phrase without lecturing.",
+     "Slide 2: settled. 'and suddenly it's \"Mummy-papa will come sometimes, na?\"' lands the line people really say. Cover note also settled: 'The floor plan says it for them.' parses on one read.",
+     "No further changes. Every line outside the earlier notes was already accepted, and the edits introduced no repeat, invented specific or wrong mechanism. Send it to the owner as is."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "So you sign for the 3BHK. The third room is for them."
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "When parents pay part of your home's down payment, they end up influencing the house's layout and decisions, so the house isn't fully yours even though the loan is in your name.",
+    "reason": "Because whoever puts money into the flat gets a say, and a ₹1.5 crore flat is too expensive for one person to buy alone, so the family chips in.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'The flat comes with their room already in it' is a bit abstract as an opener; only clear after slide 3"
+     },
+     {
+      "slide": 2,
+      "why": "The 'Mummy-papa will come sometimes, na?' quote appears from nowhere; unclear who is saying it (me, a spouse?)"
+     },
+     {
+      "slide": 4,
+      "why": "Jump to a salary maths claim (₹15 lakh salary, ten years) feels like a new argument; also 'Nobody buys that alone' is a sweeping claim"
+     },
+     {
+      "slide": 9,
+      "why": "'Look at who chose the tiles. That's who owns the house' contradicts the loan being in my name and slide 8's 'your house'; had to re-read"
+     }
+    ],
+    "ideas": [
+     "Parents' down payment money quietly earns them a room and a say in the flat",
+     "Affordability maths: a ₹1.5 crore flat needs family money, so family gets a say"
+    ],
+    "endings": 3,
+    "point_matches": false,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'When parents pay part of your home's down payment, they end up influencing the house's layout and decisions, so the house isn't fully yours even though the loan is in your name.'. The cover and slide 2 must make the take obvious in plain words."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Settled: the clarity note is fixed. Slide 1 ('Their room is part of the deal') and slide 2 ('Mummy-papa will come sometimes, na?' / 'No one calls it a condition') now state the take plainly. A first-time reader gets the down payment, the room and the unspoken deal by the end of slide 2.",
+     "Slide 2: change 'it's \"Mummy-papa will come sometimes, na?\"' to 'suddenly it's \"Mummy-papa will come sometimes, na?\"'. The alt text already uses that wording, and 'suddenly' shows the line arriving with the money, so the cause and effect lands on one read.",
+     "Slide 8: the post never goes beyond what the reader sees. Add one detail of sound or touch to 'Theirs already feels moved into', for example the echo in your empty rooms against their room that already has a fan and curtains up. Keep it to one short line so the two-beat close stays intact.",
+     "Keep the claims entry as is. 'On paper it's your loan, your call' matches the Outlook Money line that the couple stays the decision-maker, and 'whoever puts money in gets a say' stays an opinion. Don't harden it into a stated fact in any later edit."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "On possession day every room is empty. Theirs already feels moved into.",
+      "why": "stiff, written phrasing ('feels moved into') with a soft, slightly wistful turn",
+      "try": "On possession day every room is empty. Theirs is already taken."
+     }
+    ],
+    "best": "The loan is in your name. Look at who chose the tiles."
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "When parents put money into your home's down payment, they end up having a quiet say in the house, like getting a room and a voice in the choices, even though the loan is in your name.",
+    "reason": "Because a flat is too expensive to buy alone, the family chips in, and whoever puts money in gets a say.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "Jumps to signing for 3BHK without saying why it changed from 2BHK; had to connect it to the parents' room"
+     },
+     {
+      "slide": 5,
+      "why": "'On paper it's your loan, your call' came suddenly; unclear whose site visit it is and who decides the balcony room"
+     },
+     {
+      "slide": 6,
+      "why": "Tile samples on family video call came from nowhere; unclear who is on the call and why it matters"
+     },
+     {
+      "slide": 9,
+      "why": "'Look at who chose the tiles. That's who owns the house' felt like a stretch; tiles were only a tiny example"
+     }
+    ],
+    "ideas": [
+     "Parents' down payment comes with an unspoken condition of a room and a say in the house"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 5,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "A ₹1.5 crore flat equals ten years of a ₹15 lakh annual salary.",
+      "sentence": "A ₹1.5 crore flat is ten years of a ₹15 lakh salary.",
+      "type": "arithmetic",
+      "core": false,
+      "framed_as": "timeless",
+      "expr": "15*10",
+      "stated": "150 (lakh, i.e. ₹1.5 crore)"
+     },
+     {
+      "id": "c2",
+      "text": "When parents contribute to a child's home down payment, they typically gain influence over the purchase, and the extra room for them is decided before the home loan is approved, so they act as de facto silent partners even though the loan is in the child's name.",
+      "sentence": "When parents help with the down payment, the extra room was decided before the home loan was even approved.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {},
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the factual premises fails. The figures add up: 10 × ₹15 lakh = ₹1.5 crore, though that is gross salary, not take-home. A ₹1.5 crore flat does generally need family money, because RBI caps housing loans above ₹75 lakh at 75% of the property value, so the buyer has to bring about ₹37.5 lakh of their own. 'Silent partners' and 'look at who chose the tiles, that's who owns the house' are metaphors, not claims about title. Legally, ownership follows the registered sale deed. An untied cash gift from parents gives them no legal stake and is not benami, because the Benami Act exempts property held in a child's name and paid for by a parent from known sources. Whether parents 'get a say' is a claim about family dynamics, which is opinion and not something to falsify.",
+     "actual_mechanism": "Under RBI loan-to-value rules, banks lend at most 75% of the property value on loans above ₹75 lakh. On a ₹1.5 crore flat that leaves about ₹37.5 lakh to pay from your own funds, which is why parents' savings so often go into it. A cash gift from parents (lineal ascendants) counts as a gift from a 'relative', so it is not taxed under Section 56(2)(x) of the 1961 Act, and the same relief is carried into the Income-tax Act, 2025, which applies from April 2026. The parents get no ownership rights unless they are named on the sale deed as co-owners, and in that case lenders usually also want them as co-borrowers. Any influence they have over the room or the tiles is informal, not contractual. That matches the post's 'nobody writes the terms down'.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.deccanherald.com/india/buyers-get-90-loan-property-2154322",
+       "published_date": "2015-10",
+       "quote": "the LTV ratio shall be a maximum of 75 per cent"
+      },
+      {
+       "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=10063",
+       "published_date": "2015-10-08",
+       "quote": "Above ₹ 75 lakh ≤ 75 75"
+      },
+      {
+       "url": "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+       "published_date": "unknown",
+       "quote": "Gifts received from relatives are exempt from tax. by virtue of Section 56. Following persons would be considered as relative"
+      }
+     ]
+    },
+    "text_hash": "f3abbe1d22ecda97f5199a5ed32e7ebcfd42d57b",
+    "at": "2026-12-03T03:51:12.977090+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-03T03:51:44.496701+00:00",
+ "sources": [
+  {
+   "url": "https://www.outlookmoney.com/personal-finance/how-indian-parents-are-becoming-silent-partners-in-first-time-homeownership",
+   "fact": "Outlook Money says parents help with first-home down payments, but the couple stays the primary borrower and decision-maker. The article says nothing about a planned parents' room or pooled say over the floor plan.",
+   "stance": "contradicts: it describes parents as 'silent partners' whose savings help cross the affordability barrier, while the young couple makes the final decisions. It gives no evidence that pooled money brings pooled say over the layout.",
+   "excerpt": "The couple remains the primary borrower and decision-maker. | The parents are not buying the home, but family savings have helped them cross one of the biggest barriers to ownership. | behind many first homes is a family quietly sharing the financial burden. | A younger buyer may have the income to service a loan but may not yet have enough time to build substantial savings. | A parent contributing Rs 7 lakh can bridge much of that gap, allowing the couple to proceed without taking on a larger loan.",
+   "date": "2026-09-08"
+  },
+  {
+   "url": "https://www.outlookmoney.com/personal-finance/the-parent-factor-how-families-are-helping-young-indians-buy-homes-in-tier-2-and-tier-3-cities",
+   "fact": "Outlook Money reports that parents often join the home loan or contribute so that young buyers qualify, and that families should agree up front on who pays what.",
+   "stance": "neutral: it supports the idea that families pool money and that the arrangement needs to be spelled out. It says nothing about floor plans or a room for the parents.",
+   "excerpt": "A parent joining the home loan application can improve a young buyer’s chances of getting a loan | Families should agree upfront on who will make the repayments, how much each person will contribute",
+   "date": "2026-10-21"
+  },
+  {
+   "url": "https://www.theswaddle.com/the-architectural-planning-behind-indias-family-flats",
+   "fact": "Developers' architects say large Indian flats increasingly have a separate master suite for parents, which shows that layouts are planned around multi-generational households.",
+   "stance": "neutral: it backs the point that layouts include a parents' room. It does not link that to the parents' money or say that nobody discusses the arrangement.",
+   "excerpt": "two master bed suites per large apartment – one for the parents and one for the breadwinners. | an increased focus in ensuring high quality space for all members of a family. | are now looking for connected apartments on one floor.",
+   "date": "2018-05-31"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] Your parents' down payment comes with [a room for them]\nIt feels like a gift. It's a deal, and the floor plan shows it.\n \n\n[slide 1] Your parents' down payment isn't just a gift. Their room is part of the deal.\nSwipe to read →\n\n[slide 2] You shortlist a 2BHK that fits your EMI. Your parents' savings go into the down payment, and it's \"Mummy-papa will come sometimes, na?\"\nNo one calls it a condition.\n\n[slide 3] So you sign for the 3BHK. The third room is for them.\n\n[slide 4] A ₹1.5 crore flat is ten years of a ₹15 lakh salary. Nobody buys that alone.\nSo the family chips in. And whoever puts money in gets a say.\n\n[slide 5] On paper it's your loan, your call. Then on the site visit, the bedroom with the balcony turns into your parents' room.\n\n[slide 6] And the tile samples go on the family video call first.\n\n[slide 7] Basically your parents are silent partners in your flat.\nNobody writes the terms down. They show up in the floor plan.\n\n[slide 8] On possession day every room is empty. Theirs already feels moved into.\nIt's your house. Just not only yours.\n\n[slide 9] The loan is in your name. Look at who chose the tiles.\nThat's who owns the house.\n\n[end card] Open it again on the day you shortlist floor plans.\nSend to the friend house-hunting with their parents on the video call.\n\n[caption] When parents help with the down payment, the extra room was decided before the home loan was even approved.\n\nNobody calls it a condition. It just comes out as \"Mummy-papa will come sometimes, na?\" and suddenly you're looking at 3BHKs.\n\nSend this to the friend house-hunting with their parents on the video call, already picking tiles for a room that isn't theirs.\n\n[alt text] A nine-slide text post. Your parents' down payment isn't just a gift; their room is part of the deal. You shortlist a 2BHK that fits your EMI, then your parents' savings go into the down payment and suddenly it's 'Mummy-papa will come sometimes, na?' No one calls it a condition, but it still is one. So you sign for the 3BHK, and the third room is for them. A ₹1.5 crore flat is ten years of a ₹15 lakh salary, so the whole family chips in, and whoever puts money in gets a say. On paper it's your loan, your call, but on the site visit the bedroom with the balcony turns into your parents' room, and the tile samples go on the family video call first. Basically your parents are silent partners in your flat. Nobody writes the terms down; they show up in the floor plan. On possession day every room is empty, but theirs already feels moved into. It's your house, just not only yours. It ends: the loan is in your name; look at who chose the tiles, that's who owns the house.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "A ₹1.5 crore flat equals ten years of a ₹15 lakh annual salary.",
+     "sentence": "A ₹1.5 crore flat is ten years of a ₹15 lakh salary.",
+     "type": "arithmetic",
+     "core": false,
+     "framed_as": "timeless",
+     "expr": "15*10",
+     "stated": "150 (lakh, i.e. ₹1.5 crore)"
+    },
+    {
+     "id": "c2",
+     "text": "When parents contribute to a child's home down payment, they typically gain influence over the purchase, and the extra room for them is decided before the home loan is approved, so they act as de facto silent partners even though the loan is in the child's name.",
+     "sentence": "When parents help with the down payment, the extra room was decided before the home loan was even approved.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "_skeptic": {
+   "013e3d63d51eb37b0b48291c83208dfd5df52fd5": {
+    "holds": true,
+    "broken_premise": "None of the factual premises fails. The figures add up: 10 × ₹15 lakh = ₹1.5 crore, though that is gross salary, not take-home. A ₹1.5 crore flat does generally need family money, because RBI caps housing loans above ₹75 lakh at 75% of the property value, so the buyer has to bring about ₹37.5 lakh of their own. 'Silent partners' and 'look at who chose the tiles, that's who owns the house' are metaphors, not claims about title. Legally, ownership follows the registered sale deed. An untied cash gift from parents gives them no legal stake and is not benami, because the Benami Act exempts property held in a child's name and paid for by a parent from known sources. Whether parents 'get a say' is a claim about family dynamics, which is opinion and not something to falsify.",
+    "actual_mechanism": "Under RBI loan-to-value rules, banks lend at most 75% of the property value on loans above ₹75 lakh. On a ₹1.5 crore flat that leaves about ₹37.5 lakh to pay from your own funds, which is why parents' savings so often go into it. A cash gift from parents (lineal ascendants) counts as a gift from a 'relative', so it is not taxed under Section 56(2)(x) of the 1961 Act, and the same relief is carried into the Income-tax Act, 2025, which applies from April 2026. The parents get no ownership rights unless they are named on the sale deed as co-owners, and in that case lenders usually also want them as co-borrowers. Any influence they have over the room or the tiles is informal, not contractual. That matches the post's 'nobody writes the terms down'.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.deccanherald.com/india/buyers-get-90-loan-property-2154322",
+      "published_date": "2015-10",
+      "quote": "the LTV ratio shall be a maximum of 75 per cent"
+     },
+     {
+      "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=10063",
+      "published_date": "2015-10-08",
+      "quote": "Above ₹ 75 lakh ≤ 75 75"
+     },
+     {
+      "url": "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+      "published_date": "unknown",
+      "quote": "Gifts received from relatives are exempt from tax. by virtue of Section 56. Following persons would be considered as relative"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "5b2feb9e6c507018462e51418bc98a16213ee4af": {
+    "holds": true,
+    "broken_premise": "None of the factual premises fails. The figures add up: 10 × ₹15 lakh = ₹1.5 crore, though that is gross salary, not take-home. A ₹1.5 crore flat does generally need family money, because RBI caps housing loans above ₹75 lakh at 75% of the property value, so the buyer has to bring about ₹37.5 lakh of their own. 'Silent partners' and 'look at who chose the tiles, that's who owns the house' are metaphors, not claims about title. Legally, ownership follows the registered sale deed. An untied cash gift from parents gives them no legal stake and is not benami, because the Benami Act exempts property held in a child's name and paid for by a parent from known sources. Whether parents 'get a say' is a claim about family dynamics, which is opinion and not something to falsify.",
+    "actual_mechanism": "Under RBI loan-to-value rules, banks lend at most 75% of the property value on loans above ₹75 lakh. On a ₹1.5 crore flat that leaves about ₹37.5 lakh to pay from your own funds, which is why parents' savings so often go into it. A cash gift from parents (lineal ascendants) counts as a gift from a 'relative', so it is not taxed under Section 56(2)(x) of the 1961 Act, and the same relief is carried into the Income-tax Act, 2025, which applies from April 2026. The parents get no ownership rights unless they are named on the sale deed as co-owners, and in that case lenders usually also want them as co-borrowers. Any influence they have over the room or the tiles is informal, not contractual. That matches the post's 'nobody writes the terms down'.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.deccanherald.com/india/buyers-get-90-loan-property-2154322",
+      "published_date": "2015-10",
+      "quote": "the LTV ratio shall be a maximum of 75 per cent"
+     },
+     {
+      "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=10063",
+      "published_date": "2015-10-08",
+      "quote": "Above ₹ 75 lakh ≤ 75 75"
+     },
+     {
+      "url": "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+      "published_date": "unknown",
+      "quote": "Gifts received from relatives are exempt from tax. by virtue of Section 56. Following persons would be considered as relative"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "f3abbe1d22ecda97f5199a5ed32e7ebcfd42d57b": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "A ₹1.5 crore flat equals ten years of a ₹15 lakh annual salary.",
+      "sentence": "A ₹1.5 crore flat is ten years of a ₹15 lakh salary.",
+      "type": "arithmetic",
+      "core": false,
+      "framed_as": "timeless",
+      "expr": "15*10",
+      "stated": "150 (lakh, i.e. ₹1.5 crore)"
+     },
+     {
+      "id": "c2",
+      "text": "When parents contribute to a child's home down payment, they typically gain influence over the purchase, and the extra room for them is decided before the home loan is approved, so they act as de facto silent partners even though the loan is in the child's name.",
+      "sentence": "When parents help with the down payment, the extra room was decided before the home loan was even approved.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {},
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the factual premises fails. The figures add up: 10 × ₹15 lakh = ₹1.5 crore, though that is gross salary, not take-home. A ₹1.5 crore flat does generally need family money, because RBI caps housing loans above ₹75 lakh at 75% of the property value, so the buyer has to bring about ₹37.5 lakh of their own. 'Silent partners' and 'look at who chose the tiles, that's who owns the house' are metaphors, not claims about title. Legally, ownership follows the registered sale deed. An untied cash gift from parents gives them no legal stake and is not benami, because the Benami Act exempts property held in a child's name and paid for by a parent from known sources. Whether parents 'get a say' is a claim about family dynamics, which is opinion and not something to falsify.",
+     "actual_mechanism": "Under RBI loan-to-value rules, banks lend at most 75% of the property value on loans above ₹75 lakh. On a ₹1.5 crore flat that leaves about ₹37.5 lakh to pay from your own funds, which is why parents' savings so often go into it. A cash gift from parents (lineal ascendants) counts as a gift from a 'relative', so it is not taxed under Section 56(2)(x) of the 1961 Act, and the same relief is carried into the Income-tax Act, 2025, which applies from April 2026. The parents get no ownership rights unless they are named on the sale deed as co-owners, and in that case lenders usually also want them as co-borrowers. Any influence they have over the room or the tiles is informal, not contractual. That matches the post's 'nobody writes the terms down'.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.deccanherald.com/india/buyers-get-90-loan-property-2154322",
+       "published_date": "2015-10",
+       "quote": "the LTV ratio shall be a maximum of 75 per cent"
+      },
+      {
+       "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=10063",
+       "published_date": "2015-10-08",
+       "quote": "Above ₹ 75 lakh ≤ 75 75"
+      },
+      {
+       "url": "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+       "published_date": "unknown",
+       "quote": "Gifts received from relatives are exempt from tax. by virtue of Section 56. Following persons would be considered as relative"
+      }
+     ]
+    },
+    "text_hash": "f3abbe1d22ecda97f5199a5ed32e7ebcfd42d57b",
+    "at": "2026-12-03T03:51:12.977090+00:00"
+   }
   }
  },
- "history": [],
- "updated_at": "2026-11-25T03:15:12.365326+00:00"
+ "draft": {
+  "cover": {
+   "headline": "Your parents' down payment comes with [a room for them]",
+   "sub": "It feels like a gift. It's a deal, and the floor plan shows it."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Your parents' down payment isn't just a gift. Their room is part of the deal.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Which room, and who decided?"
+   },
+   {
+    "paragraphs": [
+     "You shortlist a 2BHK that fits your EMI. Your parents' savings go into the down payment, and it's \"Mummy-papa will come sometimes, na?\"",
+     "No one calls it a condition."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "So you sign for the 3BHK. The third room is for them."
+    ],
+    "why_swipe": "Why does their money change the whole flat?"
+   },
+   {
+    "paragraphs": [
+     "A ₹1.5 crore flat is ten years of a ₹15 lakh salary. Nobody buys that alone.",
+     "So the family chips in. And whoever puts money in gets a say."
+    ],
+    "why_swipe": "What does that say look like?"
+   },
+   {
+    "paragraphs": [
+     "On paper it's your loan, your call. Then on the site visit, the bedroom with the balcony turns into your parents' room."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "And the tile samples go on the family video call first."
+    ],
+    "why_swipe": "So what is this money, really?"
+   },
+   {
+    "paragraphs": [
+     "Basically your parents are silent partners in your flat.",
+     "Nobody writes the terms down. They show up in the floor plan."
+    ],
+    "why_swipe": "So how does it feel to live in?"
+   },
+   {
+    "paragraphs": [
+     "On possession day every room is empty. Theirs already feels moved into.",
+     "It's your house. Just not only yours."
+    ],
+    "why_swipe": "How do you tell whose house it really is?"
+   },
+   {
+    "paragraphs": [
+     "The loan is in your name. Look at who chose the tiles.",
+     "That's who owns the house."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open it again on the day you shortlist floor plans.",
+   "send": "Send to the friend house-hunting with their parents on the video call.",
+   "promise": "How Indian families really work."
+  },
+  "alt_text": "A nine-slide text post. Your parents' down payment isn't just a gift; their room is part of the deal. You shortlist a 2BHK that fits your EMI, then your parents' savings go into the down payment and suddenly it's 'Mummy-papa will come sometimes, na?' No one calls it a condition, but it still is one. So you sign for the 3BHK, and the third room is for them. A ₹1.5 crore flat is ten years of a ₹15 lakh salary, so the whole family chips in, and whoever puts money in gets a say. On paper it's your loan, your call, but on the site visit the bedroom with the balcony turns into your parents' room, and the tile samples go on the family video call first. Basically your parents are silent partners in your flat. Nobody writes the terms down; they show up in the floor plan. On possession day every room is empty, but theirs already feels moved into. It's your house, just not only yours. It ends: the loan is in your name; look at who chose the tiles, that's who owns the house.",
+  "claims": [
+   {
+    "text": "A ₹1.5 crore flat is ten years of a ₹15 lakh salary.",
+    "source_url": "topic",
+    "derived_from": "₹1.5 crore ÷ ₹15 lakh a year = 10 years (everyday price levels from the price sheet)"
+   },
+   {
+    "text": "Parents' savings help young buyers with the down payment, while the couple remains the primary borrower and decision-maker.",
+    "source_url": "https://www.outlookmoney.com/personal-finance/how-indian-parents-are-becoming-silent-partners-in-first-time-homeownership"
+   }
+  ],
+  "caption": "When parents help with the down payment, the extra room was decided before the home loan was even approved.\n\nNobody calls it a condition. It just comes out as \"Mummy-papa will come sometimes, na?\" and suddenly you're looking at 3BHKs.\n\nSend this to the friend house-hunting with their parents on the video call, already picking tiles for a room that isn't theirs.",
+  "hashtags": [
+   "#HomeLoan",
+   "#IndianFamily"
+  ],
+  "caption_style": "send",
+  "search_phrase": "down payment",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "A ₹1.5 crore flat equals ten years of a ₹15 lakh annual salary.",
+    "sentence": "A ₹1.5 crore flat is ten years of a ₹15 lakh salary.",
+    "type": "arithmetic",
+    "core": false,
+    "framed_as": "timeless",
+    "expr": "15*10",
+    "stated": "150 (lakh, i.e. ₹1.5 crore)"
+   },
+   {
+    "id": "c2",
+    "text": "When parents contribute to a child's home down payment, they typically gain influence over the purchase, and the extra room for them is decided before the home loan is approved, so they act as de facto silent partners even though the loan is in the child's name.",
+    "sentence": "When parents help with the down payment, the extra room was decided before the home loan was even approved.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {},
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "None of the factual premises fails. The figures add up: 10 × ₹15 lakh = ₹1.5 crore, though that is gross salary, not take-home. A ₹1.5 crore flat does generally need family money, because RBI caps housing loans above ₹75 lakh at 75% of the property value, so the buyer has to bring about ₹37.5 lakh of their own. 'Silent partners' and 'look at who chose the tiles, that's who owns the house' are metaphors, not claims about title. Legally, ownership follows the registered sale deed. An untied cash gift from parents gives them no legal stake and is not benami, because the Benami Act exempts property held in a child's name and paid for by a parent from known sources. Whether parents 'get a say' is a claim about family dynamics, which is opinion and not something to falsify.",
+   "actual_mechanism": "Under RBI loan-to-value rules, banks lend at most 75% of the property value on loans above ₹75 lakh. On a ₹1.5 crore flat that leaves about ₹37.5 lakh to pay from your own funds, which is why parents' savings so often go into it. A cash gift from parents (lineal ascendants) counts as a gift from a 'relative', so it is not taxed under Section 56(2)(x) of the 1961 Act, and the same relief is carried into the Income-tax Act, 2025, which applies from April 2026. The parents get no ownership rights unless they are named on the sale deed as co-owners, and in that case lenders usually also want them as co-borrowers. Any influence they have over the room or the tiles is informal, not contractual. That matches the post's 'nobody writes the terms down'.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://www.deccanherald.com/india/buyers-get-90-loan-property-2154322",
+     "published_date": "2015-10",
+     "quote": "the LTV ratio shall be a maximum of 75 per cent"
+    },
+    {
+     "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=10063",
+     "published_date": "2015-10-08",
+     "quote": "Above ₹ 75 lakh ≤ 75 75"
+    },
+    {
+     "url": "https://www.incometaxindia.gov.in/w/gifts-received-from-relatives-are-exempt-from-tax.-who-will-be-considered-as-relative-for-the-purpose-of-claiming-such-exemption-",
+     "published_date": "unknown",
+     "quote": "Gifts received from relatives are exempt from tax. by virtue of Section 56. Following persons would be considered as relative"
+    }
+   ]
+  },
+  "text_hash": "f3abbe1d22ecda97f5199a5ed32e7ebcfd42d57b",
+  "at": "2026-12-03T03:51:12.977090+00:00"
+ },
+ "varun": {
+  "pass": true,
+  "score": 4,
+  "misses": [
+   {
+    "where": "slide 8",
+    "line": "On possession day every room is empty. Theirs already feels moved into.",
+    "why": "stiff, written phrasing ('feels moved into') with a soft, slightly wistful turn",
+    "try": "On possession day every room is empty. Theirs is already taken."
+   }
+  ],
+  "best": "The loan is in your name. Look at who chose the tiles.",
+  "passed": true,
+  "text_hash": "f3abbe1d22ecda97f5199a5ed32e7ebcfd42d57b"
+ },
+ "alt_texts": [
+  "Your parents' down payment isn't just a gift. Their room is part of the deal.",
+  "You shortlist a 2BHK that fits your EMI. Your parents' savings go into the down payment, and it's \"Mummy-papa will come sometimes, na?\" No one calls it a condition.",
+  "So you sign for the 3BHK. The third room is for them.",
+  "A ₹1.5 crore flat is ten years of a ₹15 lakh salary. Nobody buys that alone. So the family chips in. And whoever puts money in gets a say.",
+  "On paper it's your loan, your call. Then on the site visit, the bedroom with the balcony turns into your parents' room.",
+  "And the tile samples go on the family video call first.",
+  "Basically your parents are silent partners in your flat. Nobody writes the terms down. They show up in the floor plan.",
+  "On possession day every room is empty. Theirs already feels moved into. It's your house. Just not only yours.",
+  "The loan is in your name. Look at who chose the tiles. That's who owns the house."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_08.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-22/slide_09.jpg"
+ ]
 }
