@@ -626,3 +626,58 @@ def test_numbers_shape_needs_a_figure_in_the_proof():
     from engine import writer
     assert writer.pick_shape({"mood": "sharp", "needs_facts": True, "proof": [{"fact": "Netflix picks art"}]}, ["contrarian"]) != "numbers"
     assert writer.pick_shape({"mood": "sharp", "proof": [{"fact": "15% duty since May"}]}, ["contrarian"]) == "numbers"
+
+
+def test_reddit_web_search_keeps_only_real_thread_urls(monkeypatch):
+    from engine import llm, scout
+    monkeypatch.setattr(llm, "pmap", lambda fn, items, workers=None: [fn(x) for x in items])
+    monkeypatch.setattr(llm, "call_json", lambda *a, **k: {"threads": [
+        {"sub": "r/mumbai", "title": "t", "url": "https://www.reddit.com/r/mumbai/comments/abc123/rent/"},
+        {"sub": "r/mumbai", "title": "dup", "url": "https://www.reddit.com/r/mumbai/comments/abc123/rent/"},
+        {"sub": "r/india", "title": "listing, not a thread", "url": "https://www.reddit.com/r/india/top"},
+        {"sub": "x", "title": "elsewhere", "url": "https://example.com/comments/1"}]})
+    out = scout._fetch_websearch()
+    assert [t["id"] for t in out] == ["abc123"] and out[0]["territory_hint"] == "life_relationships"
+
+
+def test_two_failed_subreddits_in_a_row_means_blocked(monkeypatch):
+    from engine import scout
+    asked = []
+    class Fake:
+        def top_threads(self, name, n):
+            asked.append(name)
+            raise RuntimeError("404 Client Error")
+    monkeypatch.setattr(scout, "Reddit", Fake)
+    assert scout._fetch_rss() == [] and len(asked) == 2
+
+
+def test_reddit_uses_the_official_api_when_keys_are_set(monkeypatch):
+    from engine import reddit
+    monkeypatch.setenv("REDDIT_CLIENT_ID", "id")
+    monkeypatch.setenv("REDDIT_CLIENT_SECRET", "secret")
+    monkeypatch.setattr(reddit.time, "sleep", lambda s: None)
+
+    class R:
+        def __init__(self, body, status=200):
+            self.body, self.status_code, self.ok = body, status, status == 200
+        def json(self):
+            return self.body
+        def raise_for_status(self):
+            pass
+    monkeypatch.setattr(reddit.requests, "post", lambda *a, **k: R({"access_token": "tok"}))
+    listing = {"data": {"children": [{"data": {"id": "a1", "title": "Rent in Andheri", "selftext": "long", "score": 900,
+                                               "permalink": "/r/mumbai/comments/a1/rent/"}}]}}
+    comments = [{}, {"data": {"children": [{"kind": "t1", "data": {"body": "same here"}},
+                                           {"kind": "t1", "data": {"body": "[deleted]"}}]}}]
+    monkeypatch.setattr(reddit.requests, "get", lambda url, **k: R(comments if "/comments/" in url else listing))
+    rd = reddit.Reddit()
+    assert isinstance(rd, reddit.OAuthReddit)
+    t = rd.top_threads("mumbai", 5)
+    assert t[0]["id"] == "a1" and t[0]["upvotes"] == 900 and t[0]["url"].endswith("/comments/a1/rent/")
+    assert rd.top_comments(t[0]["url"], 3) == ["same here"]
+
+
+def test_reddit_falls_back_to_rss_without_keys(monkeypatch):
+    from engine import reddit
+    monkeypatch.delenv("REDDIT_CLIENT_ID", raising=False)
+    assert isinstance(reddit.Reddit(), reddit.RSSReddit)

@@ -6,6 +6,7 @@ fall back to Claude's own web search over reddit.com.
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime, timedelta, timezone
 
 from . import config, corpus, llm, state
@@ -23,8 +24,13 @@ def _informative(t: dict) -> bool:
 
 def _fetch_rss() -> list[dict]:
     cfg = json.loads((config.DATA / "subreddits.json").read_text())
-    rd = Reddit()
+    try:
+        rd = Reddit()
+    except Blocked as e:
+        state.log("scout", str(e))
+        return []
     threads: list[dict] = []
+    misses = 0
     for s in cfg["subreddits"]:
         try:
             got = [t for t in rd.top_threads(s["name"], cfg["per_subreddit"]) if _informative(t)]
@@ -33,6 +39,10 @@ def _fetch_rss() -> list[dict]:
             break
         except Exception as e:  # a renamed or private subreddit should not stop the month
             state.log("scout", f"skipped r/{s['name']}: {e}")
+            misses += 1
+            if misses >= 2 and not threads:  # 3 Dec: Reddit now answers 404/403 to every logged-out feed request; one
+                state.log("scout", "first two subreddits failed; treating Reddit as blocked, switching to web search")
+                break                         # failing sub is a renamed sub, two in a row with nothing read is a block
             continue
         for t in got:
             t["territory_hint"] = s["territory_hint"]
@@ -53,19 +63,43 @@ def _fetch_rss() -> list[dict]:
 
 
 def _fetch_websearch() -> list[dict]:
-    """Fallback: Claude finds last month's high-engagement Indian Reddit discussions itself."""
+    """Fallback when Reddit refuses logged-out feeds (it has since Dec 2026): web search finds last month's most-discussed
+    Indian Reddit threads, a few subreddits per search, in parallel. Reddit pages are never fetched: the search results'
+    titles and snippets are the evidence. 3 Dec: one search asking for 40 threads across all subreddits returned 0."""
     cfg = json.loads((config.DATA / "subreddits.json").read_text())
-    subs = ", ".join("r/" + s["name"] for s in cfg["subreddits"])
-    ask = (f"Search reddit.com for the most-discussed threads from the last 30 days in these Indian subreddits: {subs}. "
-           "Focus on everyday life: money, family, relationships, work, cities, social media, films. Skip memes, news and politics. "
-           "Find 40 threads. For each, read what you can and summarise the thread and the main themes in its top comments.\n\n"
-           'Return only JSON: {"threads": [{"sub": "...", "title": "...", "url": "...", "rank": 1, '
-           '"body": "2-4 sentence summary of the post", "top_comments": ["theme or paraphrased comment", "..."]}]}')
-    out = llm.call_json(config.MODEL_JUDGE, ask, stage="scout-search", tools=[llm.web_search_tool()], timeout=1800)
-    threads = [t for t in out.get("threads", []) if "reddit.com" in t.get("url", "")]
-    for t in threads:
-        t.setdefault("territory_hint", "any")
-        t.setdefault("id", t["url"].rstrip("/").split("/")[-2] if "/comments/" in t["url"] else t["url"])
+    names = [s["name"] for s in cfg["subreddits"]]
+    hints = {s["name"].lower(): s["territory_hint"] for s in cfg["subreddits"]}
+    groups = [names[i:i + 3] for i in range(0, len(names), 3)]
+
+    def search(group: list[str]) -> list[dict]:
+        subs = ", ".join("r/" + n for n in group)
+        ask = (f"Use web search to find the most-discussed Reddit threads from the last 30 days in {subs} (search queries like "
+               f"'site:reddit.com/r/{group[0]} <topic>', one subreddit at a time). Focus on everyday life: money, family, "
+               "relationships, work, cities, social media, films, brands. Skip memes, news reposts and politics. Use only what the "
+               "search results show (titles, snippets, dates); do not open reddit.com pages. Never invent a thread or a URL: list "
+               "only threads that appeared in your search results, with their exact URL. Find up to 10.\n\n"
+               'Return only JSON: {"threads": [{"sub": "...", "title": "...", "url": "https://www.reddit.com/r/.../comments/...", '
+               '"rank": 1, "body": "1-3 sentence summary from the result", "top_comments": ["a theme the snippet shows, if any"]}]}')
+        return llm.call_json(config.MODEL_JUDGE, ask, stage="scout-search", tools=[llm.web_search_tool()],
+                             timeout=900).get("threads", [])
+
+    found = []
+    for got in llm.pmap(search, groups):
+        if isinstance(got, Exception):
+            state.log("scout", f"a Reddit web search failed: {str(got)[:150]}")
+            continue
+        found += got
+    threads, seen = [], set()
+    for t in found:
+        url = str(t.get("url", ""))
+        if "reddit.com/r/" not in url or "/comments/" not in url or url in seen:
+            continue
+        seen.add(url)
+        t["id"] = url.rstrip("/").split("/comments/")[1].split("/")[0]
+        t["territory_hint"] = hints.get(str(t.get("sub", "")).lower().removeprefix("r/"), "any")
+        t.setdefault("top_comments", [])
+        t.setdefault("body", "")
+        threads.append(t)
     state.log("scout", f"web search found {len(threads)} threads")
     return threads
 
@@ -129,8 +163,12 @@ def fetch_reddit(month: str | None = None) -> list[dict]:
     if cached is not None:
         return cached
     threads = _fetch_rss()
+    # 3 Dec: the web-search fallback is off. The search index carries no reddit.com pages any more (four searches
+    # returned only Airbnb, news and Statista), so it cost calls and always found 0 threads. Reddit evidence needs
+    # REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET; without them topics come from the news scan alone.
     if len(threads) < MIN_THREADS:
-        threads += _fetch_websearch()
+        state.log("scout", f"only {len(threads)} Reddit threads; topics come from the news scan"
+                  + ("" if os.getenv("REDDIT_CLIENT_ID") else " (set REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET for Reddit)"))
     state.write(threads, month, "reddit.json")
     return threads
 

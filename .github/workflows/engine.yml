@@ -35,6 +35,8 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
       MEDIA_REPO: ${{ vars.MEDIA_REPO }}
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}          # optional: official Reddit API (free script app); without it topics come from news
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
       MEDIA_REPO_TOKEN: ${{ secrets.MEDIA_REPO_TOKEN }}
       ENGINE_PAUSED: ${{ vars.ENGINE_PAUSED || 'false' }}  # unpaused 2026-11-10: owner asked for the engine to run on its own in the new voice
       PRODUCE_PER_RUN: ${{ vars.PRODUCE_PER_RUN || '3' }}
