@@ -681,3 +681,17 @@ def test_reddit_falls_back_to_rss_without_keys(monkeypatch):
     from engine import reddit
     monkeypatch.delenv("REDDIT_CLIENT_ID", raising=False)
     assert isinstance(reddit.Reddit(), reddit.RSSReddit)
+
+
+def test_editor_pass_with_one_three_is_a_pass():
+    from engine import writer
+    s = {k: 4 for k in ("hook", "relatable", "fresh_angle", "pull", "payoff", "voice", "eq", "iq", "tight", "clear")}
+    s["story"] = 3
+    assert writer.passes({"pass": True, "violations": [], "scores": s})
+    assert not writer.passes({"pass": False, "violations": [], "scores": s})
+
+
+def test_settled_notes_are_not_sent_back_as_fixes():
+    from engine import writer
+    notes = ["slide 5: settled. No change needed.", "slide 6-7: optional polish only.", "slide 3: cut the second line."]
+    assert writer.actionable(notes) == ["slide 3: cut the second line."]

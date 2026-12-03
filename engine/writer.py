@@ -579,8 +579,19 @@ def passes(review: dict) -> bool:
     # 2 Dec: "informative" counts toward the floor of 3 but not the average. A roast or a rant isn't meant to inform,
     # and a 3 there pulled all-4 drafts the editor called settled to 3.91 (5 of 111 December reviews).
     floor = vals + ([_score(scores, "informative")] if "informative" in scores else [])
-    return (not review.get("violations") and min(floor) >= 3 and sum(vals) / len(vals) >= 4
+    # 3 Dec: a draft the editor itself passed, with a single 3 (average 3.9), was sent back with only "settled, no
+    # change needed" notes, so the rewrite had nothing to act on. When the editor says pass, one point of slack.
+    bar = 3.9 if review.get("pass") else 4
+    return (not review.get("violations") and min(floor) >= 3 and sum(vals) / len(vals) >= bar - 1e-9
             and max(_score(scores, "eq"), _score(scores, "iq")) >= 4)
+
+
+SETTLED = re.compile(r"\b(settled|no change needed|leave it|optional polish|already (accepted|works|lands))\b", re.I)
+
+
+def actionable(notes: list) -> list:
+    """The editor's notes minus the ones that say a line is fine: those are not something to fix."""
+    return [n for n in notes if isinstance(n, str) and not SETTLED.search(n)]
 
 
 def write_post(post: dict, notes: str = "") -> dict:
@@ -681,7 +692,7 @@ def write_post(post: dict, notes: str = "") -> dict:
                                            "reason on what the sources say. If no source supports a reason, the take is "
                                            "dropped." for c in verification["core_cut"][:2]]
             else:
-                problems = review.get("violations", []) + review.get("notes", [])[:5]
+                problems = review.get("violations", []) + actionable(review.get("notes", []))[:5]
                 if not problems:
                     problems = [f"The editor scored it below 4 on: {', '.join(k for k, v in (review.get('scores') or {}).items() if _score(review['scores'], k) < 4)}."]
         previous = problems
