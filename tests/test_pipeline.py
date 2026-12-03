@@ -611,3 +611,18 @@ def test_late_reader_stumbles_do_not_block_but_a_misread_does():
     assert writer.reader_problems(lost)
     assert writer.reader_problems(lost, late=True) == []
     assert writer.reader_problems({**lost, "point_matches": False}, late=True)
+
+
+def test_late_varun_check_passes_a_three_with_notes():
+    from engine import writer
+    check = {"pass": False, "score": 3, "misses": [{"where": "slide 2"}, {"where": "slide 4"}]}
+    assert not writer.varun_passes(check)
+    assert writer.varun_passes({**check, "late": True})
+    assert not writer.varun_passes({**check, "score": 2, "late": True})
+    assert not writer.varun_passes({"pass": False, "score": 0, "error": "x", "late": True})
+
+
+def test_numbers_shape_needs_a_figure_in_the_proof():
+    from engine import writer
+    assert writer.pick_shape({"mood": "sharp", "needs_facts": True, "proof": [{"fact": "Netflix picks art"}]}, ["contrarian"]) != "numbers"
+    assert writer.pick_shape({"mood": "sharp", "proof": [{"fact": "15% duty since May"}]}, ["contrarian"]) == "numbers"

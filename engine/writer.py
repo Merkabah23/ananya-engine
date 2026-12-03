@@ -398,7 +398,9 @@ def pick_shape(topic: dict, recent: list[str]) -> str:
     for s in dict.fromkeys(fits):
         if recent[-1:] == [s] or (s == "reveal" and "reveal" in recent[-2:]):
             continue
-        if s == "numbers" and not (topic.get("needs_facts") or topic.get("proof")):
+        # 3 Dec: "needs_facts" alone let a topic with no figure in its proof become a numbers post, which can't pass
+        if s == "numbers" and not any(re.search(r"\d", str(f.get("fact", "") if isinstance(f, dict) else f))
+                                      for f in (topic.get("proof") or [])):
             continue
         return s
     return "roast"
@@ -475,6 +477,7 @@ def varun_check(post: dict, draft: dict, seed: int, previous: list[str] | None =
         return llm.call_json(config.MODEL_CRITIC, llm.fill(
             llm.prompt("varun"), varun_examples=corpus.rhythm_examples(3, seed=seed + 202, fmt=fmt),
             voice_examples=voice_examples(seed + 202, shape=(post.get("topic") or {}).get("shape")), post=json.dumps(draft, ensure_ascii=False, indent=1),
+            shape=shape_brief((post.get("topic") or {}).get("shape")),
             revision=revision_block(previous or [], "varun")), stage="varun")
     except SystemExit:
         raise
@@ -483,6 +486,11 @@ def varun_check(post: dict, draft: dict, seed: int, previous: list[str] | None =
 
 
 def varun_passes(check: dict) -> bool:
+    """4+ with at most one miss. From the fourth attempt (check["late"], owner, 3 Dec: "fix the quality checks") a 3+
+    passes and its misses are notes, not a fail: 2 Dec, every round named new misses on drafts it had nearly passed,
+    and no December post shipped in about 140 attempts."""
+    if check.get("late") and not check.get("error"):
+        return _score(check, "score") >= 3
     return bool(check.get("pass")) and _score(check, "score") >= 4 and len(check.get("misses") or []) <= 1
 
 
@@ -516,9 +524,12 @@ def reader_check(post: dict, draft: dict) -> dict:
     topic = post.get("topic") or {}
     try:
         read = llm.call_json(config.MODEL_JUDGE, llm.fill(llm.prompt("reader"), slides=slides), stage="reader")
-        match = llm.call_json(config.MODEL_FAST, (
-            "Compare what a reader took from a post with what the post meant to say. Same meaning counts as a match, even in "
-            "other words; a narrower, vaguer or different point does not.\n\n"
+        # 3 Dec: the small model with "narrower does not match" failed readers who restated the take correctly
+        # (the Dubai gold post), so the comparison runs on the judge model and only a different take fails.
+        match = llm.call_json(config.MODEL_JUDGE, (
+            "Compare what a reader took from a post with what the post meant to say. It matches if the reader got the same "
+            "take, in any words, even if they put it more specifically or with the post's own example. It fails only if the "
+            "reader's point is a different take, the opposite, or so vague it could fit any post.\n\n"
             f"Meant point: {topic.get('claim', '')}\nReader's point: {read.get('point', '')}\n\n"
             f"Meant reason: {topic.get('because', '')}\nReader's reason: {read.get('reason', '')}\n\n"
             'Return only JSON: {"point_matches": bool, "reason_matches": bool}'), stage="reader")
@@ -636,7 +647,7 @@ def write_post(post: dict, notes: str = "") -> dict:
                     if passes(again) or len(again.get("violations") or []) < len(review.get("violations") or []):
                         draft, review = trimmed, again
             if passes(review):
-                voice = varun_check(post, draft, seed + attempt, voice_prev)
+                voice = {**varun_check(post, draft, seed + attempt, voice_prev), "late": attempt >= 3}
                 post["history"].append({"attempt": attempt, "varun": voice})
                 if not varun_passes(voice):
                     review = {"violations": varun_notes(voice)}

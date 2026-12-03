@@ -87,6 +87,17 @@ def test_produce_writes_only_inside_the_horizon(tmp_path, monkeypatch):
     assert sorted(written) == ["2099-12-00", "2099-12-01"]
 
 
+def test_rejected_slot_pulls_the_next_planned_post_forward(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "STATE", tmp_path / "state")
+    base = {"format": "carousel", "topic": {"title": "t", "territory": "money_status"}}
+    state.save_post({**base, "id": "2099-12-01", "status": "rejected", "due": "2099-12-05T20:30:00+05:30"})
+    state.save_post({**base, "id": "2099-12-02", "status": "planned", "due": "2099-12-13T20:30:00+05:30"})
+    state.save_post({**base, "id": "2099-12-03", "status": "planned", "due": "2099-12-11T20:30:00+05:30"})
+    moved = cli._take_spare(state.load_post("2099-12-01") if hasattr(state, "load_post") else
+                            {**base, "id": "2099-12-01", "status": "rejected", "due": "2099-12-05T20:30:00+05:30"})
+    assert moved["id"] == "2099-12-03" and moved["due"].startswith("2099-12-05")
+
+
 def test_scout_is_culture_first_and_uses_reddit_as_evidence(tmp_path, monkeypatch):
     from engine import scout
     monkeypatch.setattr(config, "STATE", tmp_path / "state")

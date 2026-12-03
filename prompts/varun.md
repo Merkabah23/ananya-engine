@@ -16,7 +16,9 @@ This account is Varun's argument carried by a few extra moves. These are on-voic
 - Sentimental or wistful: soft endings, nostalgia, "and maybe that's okay".
 - Hedged or polite where he'd be blunt: "kind of", "perhaps", "some might say", softening a verdict.
 - Over-explained: the joke or the turn spelled out after it already landed.
-- Scene narration where he'd give commentary: describing what happens instead of saying what it means.
+- Scene narration where he'd give commentary: describing what happens instead of saying what it means. Not in a roast or a
+  field guide: there the evening told as it unfolds IS the shape (owner, 25 Nov, the phonebook post), so a scene line is a
+  miss only when it runs on with no joke, turn or punch in it.
 - Generic where he'd be specific: "an app", "a brand", "a premium place" when the name is the point.
 - Engineered rhetoric: mirrored pairs, triple lists, "Not X. Y." repeated.
 - Stiff or written words he'd never type in a post.
@@ -26,6 +28,9 @@ This account is Varun's argument carried by a few extra moves. These are on-voic
 
 ## Posts the owner approved on this account
 {voice_examples}
+
+## This post's shape (judge the voice inside this shape, never against a different one)
+{shape}
 
 ## The draft
 {post}

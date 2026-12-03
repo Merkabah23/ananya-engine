@@ -40,6 +40,18 @@ def _take_spare(slot_post: dict) -> dict | None:
             state.save_post(p)
             state.log("produce", f"{p['id']} replaces rejected {slot_post['id']}")
             return p
+    # 3 Dec: with no spare left, a rejected slot stayed empty (5, 7 and 9 Dec all went blank). Pull the next planned
+    # post forward instead; the gap it leaves is further out, where top_up has days to plan it.
+    later = sorted((p for p in state.posts("planned") if p["format"] != "spare" and p.get("due")
+                    and datetime.fromisoformat(p["due"]) > due + timedelta(days=1)
+                    and not (family_near and topic_filter._is_family(p["topic"]))),
+                   key=lambda p: p["due"])
+    if later:
+        p = later[0]
+        state.log("produce", f"{p['id']} moves from {p['due'][:10]} to fill rejected {slot_post['id']} ({slot_post['due'][:10]})")
+        p["due"] = slot_post["due"]
+        state.save_post(p)
+        return p
     return None
 
 
@@ -51,8 +63,11 @@ def top_up(days: int = 14, min_open: int = 3, every: int = 2) -> None:
     open_days = [d for d in (today + timedelta(n) for n in range(1, days + 1))
                  if topic_filter.is_slot_day(d) and d.isoformat() not in live]  # only days the plan posts on
     urgent = any(d <= today + timedelta(7) for d in open_days)
+    # 3 Dec: an empty slot within 3 days can't wait out the 2-day throttle (5 Dec sat empty because planning ran on 1 Dec)
+    critical = any(d <= today + timedelta(3) for d in open_days)
     last = (state.read(_month(0), "topup.json") or {}).get("at", "")
-    if not (urgent or len(open_days) >= min_open) or last > (datetime.now(timezone.utc) - timedelta(days=every)).isoformat():
+    wait = timedelta(hours=20) if critical else timedelta(days=every)  # still once a day at most, even when critical
+    if not (urgent or len(open_days) >= min_open) or last > (datetime.now(timezone.utc) - wait).isoformat():
         return
     scout.run(_month(0), fresh_news=True)
     for month in sorted({d.strftime("%Y-%m") for d in open_days}):
