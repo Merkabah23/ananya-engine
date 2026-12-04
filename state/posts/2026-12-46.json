@@ -1,8 +1,8 @@
 {
  "id": "2026-12-46",
- "status": "planned",
- "due": null,
- "format": "spare",
+ "status": "scheduled",
+ "due": "2026-12-07T20:30:00+05:30",
+ "format": "carousel",
  "topic": {
   "title": "Handcrafted",
   "claim": "'Handcrafted' usually means they couldn't afford the machine, and then someone realised the word sells for more.",
@@ -41,8 +41,1162 @@
     "because": 4
    },
    "format_fit": "single"
+  },
+  "shape": "field_guide"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "20. Not smooth: more than two hard two-beat punches, on four slides in a row, so the middle reads like a list of one-liners. Slide 5: \"It's still soap. It just has better handwriting.\" Slide 6: \"By hand, a few come out wonky. Those are now called character.\" Slide 7: \"The roaster is a machine. / The hand pressed the button.\" Slide 8: \"That one has earned the word. It just has no sticker.\" Every product slide now ends on the same snap, so the shelf walk loses its running-story feel."
+    ],
+    "scores": {
+     "hook": 3,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Slides 5-8: keep only two hard punches. The best two are \"It just has better handwriting\" and \"The hand pressed the button.\" Rewrite the candle and saree closes as running sentences that hand off to the next item. For example, end the candle slide with \"...and the wonky ones are now sold as character, right next to the coffee that says the same thing.\" That way the shelf reads as one walk, not four separate jokes.",
+     "Slide 1: cut \"Swipe to read →\", which is filler. Also replace \"It costs more than the jar.\" It is unclear what \"it\" is, and a stranger stumbles on it. Say it straight in one line the reader gets in two seconds, e.g. \"And the most expensive thing in each jar is the word on the label.\"",
+     "Slides 2-3: merge the jam into one slide. Put the ₹1,400 jar, the curly writing and the jute string on the same slide as the small-batch line. Slide 2 currently leads nowhere (its why_swipe is just \"what happens next?\"). Also drop the hedge \"Somehow\" and say the mechanism plainly, as Varun would: \"Small batch means they couldn't make more. Now you pay extra because they couldn't.\"",
+     "Slide 8: the saree is a fair concession, but \"It just has no sticker\" tips toward a quiet, tender turn the field_guide shouldn't take. Keep it deadpan and in the shelf's comic energy. For example, it's the one thing on the shelf that really took weeks, and it's the only one not shouting about it, with dust on the fold. Don't let it become a second argument about real craft.",
+     "Every detail in the post is visual (curly writing, jute string, dried flower). Add one smell or touch where it fits, ideally the candle on slide 6. For example, the candle that smells of 'monsoon earth' and mostly smells like the shop. Separately, fix the alt_text, which says \"seven-slide\" when the post has nine slides."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "20. Not smooth: more than two hard two-beat punches, on four slides in a row, so the middle reads like a list of one-liners. Slide 5: \"It's still soap. It just has better handwriting.\" Slide 6: \"By hand, a few come out wonky. Those are now called character.\" Slide 7: \"The roaster is a machine. / The hand pressed the button.\" Slide 8: \"That one has earned the word. It just has no sticker.\" Every product slide now ends on the same snap, so the shelf walk loses its running-story feel.",
+    "Slides 5-8: keep only two hard punches. The best two are \"It just has better handwriting\" and \"The hand pressed the button.\" Rewrite the candle and saree closes as running sentences that hand off to the next item. For example, end the candle slide with \"...and the wonky ones are now sold as character, right next to the coffee that says the same thing.\" That way the shelf reads as one walk, not four separate jokes.",
+    "Slide 1: cut \"Swipe to read →\", which is filler. Also replace \"It costs more than the jar.\" It is unclear what \"it\" is, and a stranger stumbles on it. Say it straight in one line the reader gets in two seconds, e.g. \"And the most expensive thing in each jar is the word on the label.\"",
+    "Slides 2-3: merge the jam into one slide. Put the ₹1,400 jar, the curly writing and the jute string on the same slide as the small-batch line. Slide 2 currently leads nowhere (its why_swipe is just \"what happens next?\"). Also drop the hedge \"Somehow\" and say the mechanism plainly, as Varun would: \"Small batch means they couldn't make more. Now you pay extra because they couldn't.\"",
+    "Slide 8: the saree is a fair concession, but \"It just has no sticker\" tips toward a quiet, tender turn the field_guide shouldn't take. Keep it deadpan and in the shelf's comic energy. For example, it's the one thing on the shelf that really took weeks, and it's the only one not shouting about it, with dust on the fold. Don't let it become a second argument about real craft.",
+    "Every detail in the post is visual (curly writing, jute string, dried flower). Add one smell or touch where it fits, ideally the candle on slide 6. For example, the candle that smells of 'monsoon earth' and mostly smells like the shop. Separately, fix the alt_text, which says \"seven-slide\" when the post has nine slides."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slides 2-3: the merge from last round was not done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone, and its why_swipe is still 'what happens next?'. Put it on one slide with 'Small batch means they couldn't make more. Now you pay extra because they couldn't.' The jam then lands as one beat: the image, then the joke. This also takes the post to eight slides, which tightens the walk.",
+     "alt_text: it says 'An eight-slide text post' but the post has nine slides. Make the count match the final post. If you merge slides 2 and 3 it will be eight, so check it after the merge.",
+     "slide 6: the smell is in and the saree slide is fixed. The candle close ('A few come out wonky, and those are sold as character.') still ends on its own instead of handing off. Optionally fold the hand-off into the same sentence, e.g. '...and the wonky ones are sold as character, right next to the coffee that plays the same trick.' Then slide 7's 'Then the coffee' picks up from it. Change only this line."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "slides 2-3: the merge from last round was not done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone, and its why_swipe is still 'what happens next?'. Put it on one slide with 'Small batch means they couldn't make more. Now you pay extra because they couldn't.' The jam then lands as one beat: the image, then the joke. This also takes the post to eight slides, which tightens the walk.",
+    "alt_text: it says 'An eight-slide text post' but the post has nine slides. Make the count match the final post. If you merge slides 2 and 3 it will be eight, so check it after the merge.",
+    "slide 6: the smell is in and the saree slide is fixed. The candle close ('A few come out wonky, and those are sold as character.') still ends on its own instead of handing off. Optionally fold the hand-off into the same sentence, e.g. '...and the wonky ones are sold as character, right next to the coffee that plays the same trick.' Then slide 7's 'Then the coffee' picks up from it. Change only this line."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": false,
+    "violations": [
+     "20. Not smooth: the slide 2-3 merge from last round still isn't done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone as an image with no beat, and its why_swipe is still the generic 'what happens next?'. Slide 3 ('Small batch means they couldn't make more. Now you pay extra because they couldn't.') then lands as a separate fragment, so the jam reads as two stacked one-liners instead of one beat."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slides 2-3: this note is still open from last round. Merge them into one slide: 'Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid. Small batch means they couldn't make more. Now you pay extra because they couldn't.' The jam becomes one beat: the image, then the joke. Delete the 'what happens next?' why_swipe and write one that points to the soap. The post then has eight slides. Change nothing else on these lines.",
+     "alt_text: it still says 'An eight-slide text post' while the post has nine slides. Once slides 2 and 3 are merged the post will have eight slides and the count will match. Check it after the merge.",
+     "slide 6: this note is still open. The candle close ('A few come out wonky, and those are sold as character.') still ends on its own and doesn't hand off. Fold the hand-off into the same sentence, e.g. '...and the wonky ones are sold as character, right next to the coffee that plays the same trick.' Slide 7's 'Then the coffee' then picks up from it. Change only this line."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "20. Not smooth: the slide 2-3 merge from last round still isn't done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone as an image with no beat, and its why_swipe is still the generic 'what happens next?'. Slide 3 ('Small batch means they couldn't make more. Now you pay extra because they couldn't.') then lands as a separate fragment, so the jam reads as two stacked one-liners instead of one beat.",
+    "slides 2-3: this note is still open from last round. Merge them into one slide: 'Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid. Small batch means they couldn't make more. Now you pay extra because they couldn't.' The jam becomes one beat: the image, then the joke. Delete the 'what happens next?' why_swipe and write one that points to the soap. The post then has eight slides. Change nothing else on these lines.",
+    "alt_text: it still says 'An eight-slide text post' while the post has nine slides. Once slides 2 and 3 are merged the post will have eight slides and the count will match. Check it after the merge.",
+    "slide 6: this note is still open. The candle close ('A few come out wonky, and those are sold as character.') still ends on its own and doesn't hand off. Fold the hand-off into the same sentence, e.g. '...and the wonky ones are sold as character, right next to the coffee that plays the same trick.' Slide 7's 'Then the coffee' then picks up from it. Change only this line."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": false,
+    "violations": [
+     "20. Not smooth: the slide 2-3 merge is still not done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone as an image with no beat. Its why_swipe is still the generic 'what happens next?'. Slide 3 ('Small batch means they couldn't make more. Now you pay extra because they couldn't.') still lands as a separate fragment, so the jam reads as two stacked one-liners instead of one beat. This is the third round this note has been open."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slides 2-3: still open, so do exactly this. Replace slides 2 and 3 with one slide whose single paragraph reads: 'Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid. Small batch means they couldn't make more. Now you pay extra because they couldn't.' Delete the 'what happens next?' why_swipe. Use the old slide 3 why_swipe in its place: 'The jam is only the first one. What's the soap next to it doing?' The post then has eight slides. Change nothing else on these lines.",
+     "alt_text: it says 'An eight-slide text post' while the draft still has nine slides. Once slides 2 and 3 are merged, the count will match. Confirm it reads eight after the merge and leave the rest of the alt_text as it is.",
+     "slide 6: settled. 'The wonky ones are sold as character, beside the coffee.' now hands off to slide 7, so don't touch it again.",
+     "slide 7: no rewrite needed. If the merge changes the flow, keep 'Then the coffee' as the opener so slide 6's 'beside the coffee' still leads straight into it."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "20. Not smooth: the slide 2-3 merge is still not done. Slide 2 ('Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid.') still stands alone as an image with no beat. Its why_swipe is still the generic 'what happens next?'. Slide 3 ('Small batch means they couldn't make more. Now you pay extra because they couldn't.') still lands as a separate fragment, so the jam reads as two stacked one-liners instead of one beat. This is the third round this note has been open.",
+    "slides 2-3: still open, so do exactly this. Replace slides 2 and 3 with one slide whose single paragraph reads: 'Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid. Small batch means they couldn't make more. Now you pay extra because they couldn't.' Delete the 'what happens next?' why_swipe. Use the old slide 3 why_swipe in its place: 'The jam is only the first one. What's the soap next to it doing?' The post then has eight slides. Change nothing else on these lines.",
+    "alt_text: it says 'An eight-slide text post' while the draft still has nine slides. Once slides 2 and 3 are merged, the count will match. Confirm it reads eight after the merge and leave the rest of the alt_text as it is.",
+    "slide 7: no rewrite needed. If the merge changes the flow, keep 'Then the coffee' as the opener so slide 6's 'beside the coffee' still leads straight into it."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 2: the merge is done and the jam is now one beat, so the slide 2-3 note is settled. The line differs slightly from the requested wording. It dropped 'Right', 'in curly writing' and 'Now'. If you want the exact line, use: 'Right at eye level sits the jam. ₹1,400, \"small batch, handcrafted\" in curly writing, a jute string around the lid. Small batch means they couldn't make more. Now you pay extra because they couldn't.' Restoring 'in curly writing' also sets up slide 4's 'better handwriting' joke. Optional; it does not block the post.",
+     "alt_text: the count now matches the eight slides. Settled; leave it as it is.",
+     "slide 6: 'Then the coffee' still opens the slide and picks up slide 5's 'beside the coffee'. The flow holds after the merge, so no change is needed."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks. It's the only one not shouting, so there's dust on the fold.",
+      "why": "goes wistful and tender in a field guide; 'folded and quiet' is written, not typed",
+      "try": "At the back, the one thing actually made by hand. A handloom saree that took someone weeks. No label shouting \"handcrafted\". So it's the one with dust on the fold."
+     },
+     {
+      "where": "slide 5",
+      "line": "The wonky ones are sold as character, beside the coffee.",
+      "why": "stiff, written connector; the joke gets lost in the stage direction",
+      "try": "The wonky ones? Sold as character."
+     },
+     {
+      "where": "slide 2",
+      "line": "Small batch means they couldn't make more. You pay extra because they couldn't.",
+      "why": "over-explained: the turn is spelled out again after it landed",
+      "try": "Small batch means they couldn't make more. That's what the ₹1,400 is for."
+     }
+    ],
+    "best": "It's still soap. It just has better handwriting.",
+    "claim": "Every premium shelf in India has the same five \"handcrafted\" products. The word on the label costs extra.",
+    "wit": "The roaster is a machine. The hand pressed the button.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Products in premium Indian shops use words like 'handcrafted' and 'small batch' to charge more, even though they are ordinary products, while real handmade work goes unnoticed.",
+    "reason": "The labels are marketing words that make you pay extra, while the real handmade thing doesn't advertise itself.",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "'Small batch means they couldn't make more' is a twisty claim, had to re-read"
+     },
+     {
+      "slide": 4,
+      "why": "'Your friend' appears from nowhere, and 'better handwriting' is a vague joke"
+     },
+     {
+      "slide": 5,
+      "why": "Wonky candles sold as character beside the coffee felt like a jump, and the coffee mention came early"
+     },
+     {
+      "slide": 7,
+      "why": "Switch to the handloom saree as the 'real thing' seemed to come from nowhere, and the dust line is unclear"
+     }
+    ],
+    "ideas": [
+     "Words like 'handcrafted' and 'small batch' on premium products are just marketing that raises the price"
+    ],
+    "endings": 3,
+    "point_matches": false,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'Products in premium Indian shops use words like 'handcrafted' and 'small batch' to charge more, even though they are ordinary products, while real handmade work goes unnoticed.'. The cover and slide 2 must make the take obvious in plain words."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Earlier clarity note: mostly settled. Slide 1 now says what 'handcrafted' really means. It still leaves out the other half of the take, which is that the limit is now sold at a premium. A first-time reader only gets that on slide 3. Fix slide 1's second line by adding the price in plain words, e.g. \"Handcrafted\" mostly means \"we couldn't make more,\" and now you pay extra for it. Keep it to one or two lines.",
+     "Slide 3: the edit broke this slide. It now repeats slide 1 almost word for word: \"Small batch means they couldn't make more\". Cut that opening sentence. Start from what's new: 'Then someone noticed \"small batch\" sells. So the price went up, and the recipe stayed the same.' That way slide 3 adds the turn without saying the point twice.",
+     "Slide 2: it is pure texture, and that is fine once slide 1 carries the full take. Leave it as is, so the jam stays the first type on the shelf and the running story isn't broken."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks. It's the only one not shouting, so there's dust on the fold.",
+      "why": "wistful, tender turn; a field guide never goes soft",
+      "try": "At the back, the one thing actually made by hand. A handloom saree that took someone weeks. No jute string, no cute font, no customers."
+     },
+     {
+      "where": "slide 3",
+      "line": "Small batch means they couldn't make more. Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+      "why": "over-explained, repeats slide 1 and drifts into a reason slide",
+      "try": "Then someone noticed the line sells. Same recipe. Price went up anyway."
+     },
+     {
+      "where": "slide 6",
+      "line": "The wonky ones are sold as character, beside the coffee.",
+      "why": "stiff, written link-line with the punch buried",
+      "try": "The wonky ones? Sold as character."
+     },
+     {
+      "where": "slide 2",
+      "line": "At eye level sits the jam. ₹1,400, \"small batch, handcrafted,\" a jute string around the lid.",
+      "why": "stiff inverted phrasing, scene with no turn in it",
+      "try": "Start with the jam at eye level. ₹1,400, \"small batch, handcrafted,\" and a jute string on the lid like that's an ingredient."
+     },
+     {
+      "where": "slide 1",
+      "line": "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"",
+      "why": "hedged, 'mostly' softens the verdict",
+      "try": "Every premium shelf in India runs on one word. \"Handcrafted.\" It means \"we couldn't make more.\""
+     }
+    ],
+    "best": "The roaster is a machine. The hand pressed the button.",
+    "claim": "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"",
+    "wit": "The roaster is a machine. The hand pressed the button.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "Premium Indian products use words like 'handcrafted' and 'small batch' as marketing to charge more, not because they're actually special, so don't pay extra for the label.",
+    "reason": "Someone noticed those words sell, so brands raised prices while the product stayed the same.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "sudden 'your friend' appears from nowhere, and 'better handwriting' took a re-read"
+     },
+     {
+      "slide": 6,
+      "why": "two ideas in one slide: candle smell and wonky ones sold as character beside coffee, a bit of a jump"
+     },
+     {
+      "slide": 8,
+      "why": "jump from fake handmade to the real saree; unclear why dust on the fold matters until I guessed it means real craft goes unnoticed"
+     },
+     {
+      "slide": 9,
+      "why": "the ₹900 jam choice is a bit confusing; unclear if it's the point or a joke about people still falling for it"
+     }
+    ],
+    "ideas": [
+     "'Handcrafted' and 'small batch' are marketing words that inflate prices on ordinary products",
+     "Real craft (handloom saree) goes unnoticed because it doesn't shout"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 5,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "On premium shelves in India, the word 'handcrafted' mostly means the brand could not make more of the product.",
+      "sentence": "\"Handcrafted\" mostly means \"we couldn't make more.\"",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Brands noticed that 'small batch' and 'handcrafted' labels sell, and responded by raising prices while leaving the product unchanged.",
+      "sentence": "Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Handcrafted products cost more because the brand could not afford a machine, and then found that the word sells.",
+      "sentence": "Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "Machine production makes a product cheaper and more even than handmade production.",
+      "sentence": "A machine makes it cheaper and more even.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Brands that cannot scale label the variation between their products as 'soul' or 'character' and charge extra for it.",
+      "sentence": "When you can't scale, you call the gap soul and charge for it.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Coffee sold as 'artisanal, roasted by hand' is in practice roasted in a machine, with a person only operating it.",
+      "sentence": "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "A handloom saree takes a weaver weeks to make.",
+      "sentence": "A handloom saree that took someone weeks.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Handloom sarees are genuinely handmade, unlike the products labelled 'handcrafted' on premium shelves.",
+      "sentence": "At the back, folded and quiet, is the real thing.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "powerloom is flatter and perfectly uniform",
+        "tier": 3
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "correct": "'Hand roasted' usually means a person controls a roasting machine, typically a drum roaster. There is no formal definition of the term.",
+      "sources": [
+       {
+        "url": "https://perfectdailygrind.com/2021/01/what-does-it-mean-when-coffee-is-hand-roasted/",
+        "publisher": "Perfect Daily Grind",
+        "published_date": "2021-01-21",
+        "quote": "hand roasted\" is linked to manual human control. This might be through a certain machine or platform",
+        "tier": 2
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "correct": "Time varies with the design. Simple sarees take days. Intricate ones take weeks to months.",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "A handloom Banarasi takes days, often weeks, sometimes months.",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "correct": "Handloom sarees are woven by hand on a loom. The 'handcrafted' contrast is a general characterisation, because labelling on premium shelves is loosely regulated.",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "woven line by line by a person throwing the shuttle by hand.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the four premises clearly fails. Each one is a generalization about why brands do what they do, or a reading of what a label means. None states something provably false about a law, a fee or how the product is made. One caveat: premises 2 and 3 suggest the premium is mostly a markup for the word. In fact, making things by hand in small batches really does cost more per unit, because there is more labour and no savings from scale. So part of the higher price is cost, not just branding. The caption half-admits this ('couldn't afford the machine'), so it reads as a framing choice, not a false fact. Also, 'the roaster is a machine' is accurate: 'roasted by hand' coffee is roasted in a drum roaster that a person controls by hand.",
+     "actual_mechanism": "In India, words like 'handcrafted,' 'small batch' and 'artisanal' on food, soap and candles have no legal definition. In my searches I found no labelling rule that names them. FSSAI's 2018 Advertising and Claims Regulations only restrict a list of words such as natural, fresh, original, traditional, authentic, genuine and real, so brands can use 'handcrafted' as marketing language. Handloom textiles are different: the Ministry of Textiles runs a Handloom Mark certification, launched in 2006, to confirm that a product really is handloom. That fits the post's contrast between the unregulated buzzwords and the real handloom saree.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://fssai.gov.in/upload/media/FSSAI_News_Labels_FNB_03_12_2018.pdf",
+       "published_date": "2018-12-03",
+       "quote": "Food businesses can't use words such as natural, fresh, original, traditional, authentic, genuine and real on food labels except under specific conditions."
+      },
+      {
+       "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf",
+       "published_date": "2021-11-16",
+       "quote": "Food Safety and Standards (Advertising and Claims) Regulations, 2018: conditional use of terms such as 'natural', 'fresh', 'original', 'traditional', 'authentic', 'genuine', 'real' (no entry for 'handcrafted' or 'artisanal')"
+      },
+      {
+       "url": "https://eparlib.sansad.in/bitstream/123456789/529148/1/29590.pdf",
+       "published_date": "unknown",
+       "quote": "The Handloom Mark Scheme was launched by the Government on 28th June 2006 to guarantee the buyers that the product being [purchased is genuinely handwoven]"
+      }
+     ]
+    },
+    "text_hash": "c7f9b34ae8b2030c7ecc021ce099061e76e632f7",
+    "at": "2026-12-04T05:23:40.486211+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-04T05:24:00.654924+00:00",
+ "sources": [
+  {
+   "url": "https://www.harpersbazaar.in/fashion/story/everyone-wants-handmade-nobody-wants-to-pay-handmade-prices-1438967-2026-08-17",
+   "fact": "An Indian fashion opinion piece says handmade pricing reflects the time and limits of skilled human work, but it also admits that luxury brands use craftsmanship to defend large markups and that handmade is not automatically ethical.",
+   "stance": "neutral: The piece does not say handmade means a brand couldn't afford a machine. It treats handmade as skilled labour that is priced fairly, and it concedes that some brands use 'craftsmanship' to justify inflated markups. That partly supports the post's pricing point and partly contradicts its 'couldn't afford the machine' framing. It is an opinion piece, not data.",
+   "excerpt": "\"anything priced closer to the actual cost of skilled human work can feel unreasonable.\" | \"Maybe the problem is not always that handmade is too expensive.\" | \"It takes time. It has limits. It carries the person who made it.\" | \"Luxury brands have been using craftsmanship to defend enormous markups forever.\" | \"Something being handmade does not automatically make it ethical.\" | \"How much of the final price reaches the person who made it?\"",
+   "date": "2026-08-17"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] On Indian shelves, [handcrafted] mostly means 'we couldn't make more'\nThen someone noticed the word sells for extra.\n \n\n[slide 1] Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"\n\n[slide 2] At eye level sits the jam. ₹1,400, \"small batch, handcrafted,\" a jute string around the lid.\n\n[slide 3] Small batch means they couldn't make more. Then someone noticed that line sells. So the price went up, and the recipe stayed the same.\n\n[slide 4] Next to it, the soap. One bar, wrapped in brown paper with a dried flower stuck on top.\n\n[slide 5] Your friend swears it \"just feels different.\" It's still soap. It just has better handwriting.\n\n[slide 6] Then the candle, \"hand-poured in small batches.\" It promises \"monsoon earth\" and mostly smells like the shop.\nThe wonky ones are sold as character, beside the coffee.\n\n[slide 7] Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.\nThe hand pressed the button.\n\n[slide 8] At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks.\nIt's the only one not shouting, so there's dust on the fold.\n\n[slide 9] Then there's you, holding the ₹1,400 jam, reading \"made with love\" and doing maths.\nYou put it back. Then you pick the ₹900 one saying \"small batch\" in smaller font.\n\n[end card] Read it again the next time a jar's label sounds better than the jar.\nSend to the friend who swears the handcrafted soap 'just feels different'.\n\n[caption] Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.\n\nA machine makes it cheaper and more even. When you can't scale, you call the gap soul and charge for it.\n\nHandmade is a price tag, not a promise.\n\nSend this to the friend who swears the handcrafted soap 'just feels different'. It's still soap.\n\n[alt text] An eight-slide text post arguing that 'handcrafted' on Indian premium shelves mostly means a brand couldn't make more, and that the word now sells for extra. It walks through the shelf: the ₹1,400 small-batch jam with a jute string on the lid whose price went up while the recipe stayed the same, the soap in brown paper with a dried flower, the hand-poured candle that mostly smells like the shop, the 'roasted by hand' coffee made in a machine, the genuinely handmade handloom saree gathering dust at the back, and finally the reader, who puts back the expensive jam and buys a slightly cheaper one that also says small batch.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "On premium shelves in India, the word 'handcrafted' mostly means the brand could not make more of the product.",
+     "sentence": "\"Handcrafted\" mostly means \"we couldn't make more.\"",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c2",
+     "text": "Brands noticed that 'small batch' and 'handcrafted' labels sell, and responded by raising prices while leaving the product unchanged.",
+     "sentence": "Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c3",
+     "text": "Handcrafted products cost more because the brand could not afford a machine, and then found that the word sells.",
+     "sentence": "Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c4",
+     "text": "Machine production makes a product cheaper and more even than handmade production.",
+     "sentence": "A machine makes it cheaper and more even.",
+     "type": "feature",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c5",
+     "text": "Brands that cannot scale label the variation between their products as 'soul' or 'character' and charge extra for it.",
+     "sentence": "When you can't scale, you call the gap soul and charge for it.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c6",
+     "text": "Coffee sold as 'artisanal, roasted by hand' is in practice roasted in a machine, with a person only operating it.",
+     "sentence": "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.",
+     "type": "feature",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c7",
+     "text": "A handloom saree takes a weaver weeks to make.",
+     "sentence": "A handloom saree that took someone weeks.",
+     "type": "figure",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c8",
+     "text": "Handloom sarees are genuinely handmade, unlike the products labelled 'handcrafted' on premium shelves.",
+     "sentence": "At the back, folded and quiet, is the real thing.",
+     "type": "feature",
+     "core": false,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "Machine production makes a product cheaper and more even than handmade production.": {
+   "id": "c4",
+   "verdict": "supported",
+   "correct": "",
+   "sources": [
+    {
+     "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+     "publisher": "Khinkhwab",
+     "published_date": "2026-01-01",
+     "quote": "powerloom is flatter and perfectly uniform",
+     "tier": 3
+    }
+   ]
+  },
+  "Coffee sold as 'artisanal, roasted by hand' is in practice roasted in a machine, with a person only operating it.": {
+   "id": "c6",
+   "verdict": "supported",
+   "correct": "'Hand roasted' usually means a person controls a roasting machine, typically a drum roaster. There is no formal definition of the term.",
+   "sources": [
+    {
+     "url": "https://perfectdailygrind.com/2021/01/what-does-it-mean-when-coffee-is-hand-roasted/",
+     "publisher": "Perfect Daily Grind",
+     "published_date": "2021-01-21",
+     "quote": "hand roasted\" is linked to manual human control. This might be through a certain machine or platform",
+     "tier": 2
+    }
+   ]
+  },
+  "A handloom saree takes a weaver weeks to make.": {
+   "id": "c7",
+   "verdict": "supported",
+   "correct": "Time varies with the design. Simple sarees take days. Intricate ones take weeks to months.",
+   "sources": [
+    {
+     "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+     "publisher": "Khinkhwab",
+     "published_date": "2026-01-01",
+     "quote": "A handloom Banarasi takes days, often weeks, sometimes months.",
+     "tier": 3
+    }
+   ]
+  },
+  "Handloom sarees are genuinely handmade, unlike the products labelled 'handcrafted' on premium shelves.": {
+   "id": "c8",
+   "verdict": "supported",
+   "correct": "Handloom sarees are woven by hand on a loom. The 'handcrafted' contrast is a general characterisation, because labelling on premium shelves is loosely regulated.",
+   "sources": [
+    {
+     "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+     "publisher": "Khinkhwab",
+     "published_date": "2026-01-01",
+     "quote": "woven line by line by a person throwing the shuttle by hand.",
+     "tier": 3
+    }
+   ]
+  },
+  "_skeptic": {
+   "06179d95fad4acc6724a8cc047fd53a41b617020": {
+    "holds": true,
+    "broken_premise": "None of the four premises clearly fails. Each one is a generalization about why brands do what they do, or a reading of what a label means. None states something provably false about a law, a fee or how the product is made. One caveat: premises 2 and 3 suggest the premium is mostly a markup for the word. In fact, making things by hand in small batches really does cost more per unit, because there is more labour and no savings from scale. So part of the higher price is cost, not just branding. The caption half-admits this ('couldn't afford the machine'), so it reads as a framing choice, not a false fact. Also, 'the roaster is a machine' is accurate: 'roasted by hand' coffee is roasted in a drum roaster that a person controls by hand.",
+    "actual_mechanism": "In India, words like 'handcrafted,' 'small batch' and 'artisanal' on food, soap and candles have no legal definition. In my searches I found no labelling rule that names them. FSSAI's 2018 Advertising and Claims Regulations only restrict a list of words such as natural, fresh, original, traditional, authentic, genuine and real, so brands can use 'handcrafted' as marketing language. Handloom textiles are different: the Ministry of Textiles runs a Handloom Mark certification, launched in 2006, to confirm that a product really is handloom. That fits the post's contrast between the unregulated buzzwords and the real handloom saree.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://fssai.gov.in/upload/media/FSSAI_News_Labels_FNB_03_12_2018.pdf",
+      "published_date": "2018-12-03",
+      "quote": "Food businesses can't use words such as natural, fresh, original, traditional, authentic, genuine and real on food labels except under specific conditions."
+     },
+     {
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf",
+      "published_date": "2021-11-16",
+      "quote": "Food Safety and Standards (Advertising and Claims) Regulations, 2018: conditional use of terms such as 'natural', 'fresh', 'original', 'traditional', 'authentic', 'genuine', 'real' (no entry for 'handcrafted' or 'artisanal')"
+     },
+     {
+      "url": "https://eparlib.sansad.in/bitstream/123456789/529148/1/29590.pdf",
+      "published_date": "unknown",
+      "quote": "The Handloom Mark Scheme was launched by the Government on 28th June 2006 to guarantee the buyers that the product being [purchased is genuinely handwoven]"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "cada68654126d9bb296441189e9f629518712694": {
+    "holds": true,
+    "broken_premise": "None of the four premises clearly fails. Each one is a generalization about why brands do what they do, or a reading of what a label means. None states something provably false about a law, a fee or how the product is made. One caveat: premises 2 and 3 suggest the premium is mostly a markup for the word. In fact, making things by hand in small batches really does cost more per unit, because there is more labour and no savings from scale. So part of the higher price is cost, not just branding. The caption half-admits this ('couldn't afford the machine'), so it reads as a framing choice, not a false fact. Also, 'the roaster is a machine' is accurate: 'roasted by hand' coffee is roasted in a drum roaster that a person controls by hand.",
+    "actual_mechanism": "In India, words like 'handcrafted,' 'small batch' and 'artisanal' on food, soap and candles have no legal definition. In my searches I found no labelling rule that names them. FSSAI's 2018 Advertising and Claims Regulations only restrict a list of words such as natural, fresh, original, traditional, authentic, genuine and real, so brands can use 'handcrafted' as marketing language. Handloom textiles are different: the Ministry of Textiles runs a Handloom Mark certification, launched in 2006, to confirm that a product really is handloom. That fits the post's contrast between the unregulated buzzwords and the real handloom saree.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://fssai.gov.in/upload/media/FSSAI_News_Labels_FNB_03_12_2018.pdf",
+      "published_date": "2018-12-03",
+      "quote": "Food businesses can't use words such as natural, fresh, original, traditional, authentic, genuine and real on food labels except under specific conditions."
+     },
+     {
+      "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf",
+      "published_date": "2021-11-16",
+      "quote": "Food Safety and Standards (Advertising and Claims) Regulations, 2018: conditional use of terms such as 'natural', 'fresh', 'original', 'traditional', 'authentic', 'genuine', 'real' (no entry for 'handcrafted' or 'artisanal')"
+     },
+     {
+      "url": "https://eparlib.sansad.in/bitstream/123456789/529148/1/29590.pdf",
+      "published_date": "unknown",
+      "quote": "The Handloom Mark Scheme was launched by the Government on 28th June 2006 to guarantee the buyers that the product being [purchased is genuinely handwoven]"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "c7f9b34ae8b2030c7ecc021ce099061e76e632f7": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "On premium shelves in India, the word 'handcrafted' mostly means the brand could not make more of the product.",
+      "sentence": "\"Handcrafted\" mostly means \"we couldn't make more.\"",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Brands noticed that 'small batch' and 'handcrafted' labels sell, and responded by raising prices while leaving the product unchanged.",
+      "sentence": "Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Handcrafted products cost more because the brand could not afford a machine, and then found that the word sells.",
+      "sentence": "Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "Machine production makes a product cheaper and more even than handmade production.",
+      "sentence": "A machine makes it cheaper and more even.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Brands that cannot scale label the variation between their products as 'soul' or 'character' and charge extra for it.",
+      "sentence": "When you can't scale, you call the gap soul and charge for it.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Coffee sold as 'artisanal, roasted by hand' is in practice roasted in a machine, with a person only operating it.",
+      "sentence": "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "A handloom saree takes a weaver weeks to make.",
+      "sentence": "A handloom saree that took someone weeks.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Handloom sarees are genuinely handmade, unlike the products labelled 'handcrafted' on premium shelves.",
+      "sentence": "At the back, folded and quiet, is the real thing.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "powerloom is flatter and perfectly uniform",
+        "tier": 3
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "correct": "'Hand roasted' usually means a person controls a roasting machine, typically a drum roaster. There is no formal definition of the term.",
+      "sources": [
+       {
+        "url": "https://perfectdailygrind.com/2021/01/what-does-it-mean-when-coffee-is-hand-roasted/",
+        "publisher": "Perfect Daily Grind",
+        "published_date": "2021-01-21",
+        "quote": "hand roasted\" is linked to manual human control. This might be through a certain machine or platform",
+        "tier": 2
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "correct": "Time varies with the design. Simple sarees take days. Intricate ones take weeks to months.",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "A handloom Banarasi takes days, often weeks, sometimes months.",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "correct": "Handloom sarees are woven by hand on a loom. The 'handcrafted' contrast is a general characterisation, because labelling on premium shelves is loosely regulated.",
+      "sources": [
+       {
+        "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+        "publisher": "Khinkhwab",
+        "published_date": "2026-01-01",
+        "quote": "woven line by line by a person throwing the shuttle by hand.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the four premises clearly fails. Each one is a generalization about why brands do what they do, or a reading of what a label means. None states something provably false about a law, a fee or how the product is made. One caveat: premises 2 and 3 suggest the premium is mostly a markup for the word. In fact, making things by hand in small batches really does cost more per unit, because there is more labour and no savings from scale. So part of the higher price is cost, not just branding. The caption half-admits this ('couldn't afford the machine'), so it reads as a framing choice, not a false fact. Also, 'the roaster is a machine' is accurate: 'roasted by hand' coffee is roasted in a drum roaster that a person controls by hand.",
+     "actual_mechanism": "In India, words like 'handcrafted,' 'small batch' and 'artisanal' on food, soap and candles have no legal definition. In my searches I found no labelling rule that names them. FSSAI's 2018 Advertising and Claims Regulations only restrict a list of words such as natural, fresh, original, traditional, authentic, genuine and real, so brands can use 'handcrafted' as marketing language. Handloom textiles are different: the Ministry of Textiles runs a Handloom Mark certification, launched in 2006, to confirm that a product really is handloom. That fits the post's contrast between the unregulated buzzwords and the real handloom saree.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://fssai.gov.in/upload/media/FSSAI_News_Labels_FNB_03_12_2018.pdf",
+       "published_date": "2018-12-03",
+       "quote": "Food businesses can't use words such as natural, fresh, original, traditional, authentic, genuine and real on food labels except under specific conditions."
+      },
+      {
+       "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf",
+       "published_date": "2021-11-16",
+       "quote": "Food Safety and Standards (Advertising and Claims) Regulations, 2018: conditional use of terms such as 'natural', 'fresh', 'original', 'traditional', 'authentic', 'genuine', 'real' (no entry for 'handcrafted' or 'artisanal')"
+      },
+      {
+       "url": "https://eparlib.sansad.in/bitstream/123456789/529148/1/29590.pdf",
+       "published_date": "unknown",
+       "quote": "The Handloom Mark Scheme was launched by the Government on 28th June 2006 to guarantee the buyers that the product being [purchased is genuinely handwoven]"
+      }
+     ]
+    },
+    "text_hash": "c7f9b34ae8b2030c7ecc021ce099061e76e632f7",
+    "at": "2026-12-04T05:23:40.486211+00:00"
+   }
   }
  },
- "history": [],
- "updated_at": "2026-12-03T10:07:19.057067+00:00"
+ "draft": {
+  "cover": {
+   "headline": "On Indian shelves, [handcrafted] mostly means 'we couldn't make more'",
+   "sub": "Then someone noticed the word sells for extra."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\""
+    ],
+    "why_swipe": "Which shelf? The reader starts picturing their own café shelf."
+   },
+   {
+    "paragraphs": [
+     "At eye level sits the jam. ₹1,400, \"small batch, handcrafted,\" a jute string around the lid."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Small batch means they couldn't make more. Then someone noticed that line sells. So the price went up, and the recipe stayed the same."
+    ],
+    "why_swipe": "The jam is only the first one. What's the soap next to it doing?"
+   },
+   {
+    "paragraphs": [
+     "Next to it, the soap. One bar, wrapped in brown paper with a dried flower stuck on top."
+    ],
+    "why_swipe": "Everyone knows someone who buys this soap."
+   },
+   {
+    "paragraphs": [
+     "Your friend swears it \"just feels different.\" It's still soap. It just has better handwriting."
+    ],
+    "why_swipe": "The reader is tagging that friend. The candle is next."
+   },
+   {
+    "paragraphs": [
+     "Then the candle, \"hand-poured in small batches.\" It promises \"monsoon earth\" and mostly smells like the shop.",
+     "The wonky ones are sold as character, beside the coffee."
+    ],
+    "why_swipe": "What trick is the coffee playing?"
+   },
+   {
+    "paragraphs": [
+     "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.",
+     "The hand pressed the button."
+    ],
+    "why_swipe": "Is any of it actually handmade?"
+   },
+   {
+    "paragraphs": [
+     "At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks.",
+     "It's the only one not shouting, so there's dust on the fold."
+    ],
+    "why_swipe": "Who's the last one on the shelf? It's the reader."
+   },
+   {
+    "paragraphs": [
+     "Then there's you, holding the ₹1,400 jam, reading \"made with love\" and doing maths.",
+     "You put it back. Then you pick the ₹900 one saying \"small batch\" in smaller font."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again the next time a jar's label sounds better than the jar.",
+   "send": "Send to the friend who swears the handcrafted soap 'just feels different'.",
+   "promise": "How brands sell to us, decoded."
+  },
+  "alt_text": "An eight-slide text post arguing that 'handcrafted' on Indian premium shelves mostly means a brand couldn't make more, and that the word now sells for extra. It walks through the shelf: the ₹1,400 small-batch jam with a jute string on the lid whose price went up while the recipe stayed the same, the soap in brown paper with a dried flower, the hand-poured candle that mostly smells like the shop, the 'roasted by hand' coffee made in a machine, the genuinely handmade handloom saree gathering dust at the back, and finally the reader, who puts back the expensive jam and buys a slightly cheaper one that also says small batch.",
+  "claims": [
+   {
+    "text": "A jar of jam priced at ₹1,400 labelled 'small batch, handcrafted' (typical shelf texture)",
+    "source_url": "topic"
+   }
+  ],
+  "caption": "Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.\n\nA machine makes it cheaper and more even. When you can't scale, you call the gap soul and charge for it.\n\nHandmade is a price tag, not a promise.\n\nSend this to the friend who swears the handcrafted soap 'just feels different'. It's still soap.",
+  "hashtags": [
+   "#Handcrafted",
+   "#IndianBrands"
+  ],
+  "caption_style": "send",
+  "search_phrase": "Handcrafted products",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "On premium shelves in India, the word 'handcrafted' mostly means the brand could not make more of the product.",
+    "sentence": "\"Handcrafted\" mostly means \"we couldn't make more.\"",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c2",
+    "text": "Brands noticed that 'small batch' and 'handcrafted' labels sell, and responded by raising prices while leaving the product unchanged.",
+    "sentence": "Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c3",
+    "text": "Handcrafted products cost more because the brand could not afford a machine, and then found that the word sells.",
+    "sentence": "Handcrafted products cost more because the brand couldn't afford the machine, then noticed the word sells.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c4",
+    "text": "Machine production makes a product cheaper and more even than handmade production.",
+    "sentence": "A machine makes it cheaper and more even.",
+    "type": "feature",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c5",
+    "text": "Brands that cannot scale label the variation between their products as 'soul' or 'character' and charge extra for it.",
+    "sentence": "When you can't scale, you call the gap soul and charge for it.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c6",
+    "text": "Coffee sold as 'artisanal, roasted by hand' is in practice roasted in a machine, with a person only operating it.",
+    "sentence": "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine.",
+    "type": "feature",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c7",
+    "text": "A handloom saree takes a weaver weeks to make.",
+    "sentence": "A handloom saree that took someone weeks.",
+    "type": "figure",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c8",
+    "text": "Handloom sarees are genuinely handmade, unlike the products labelled 'handcrafted' on premium shelves.",
+    "sentence": "At the back, folded and quiet, is the real thing.",
+    "type": "feature",
+    "core": false,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "correct": "",
+    "sources": [
+     {
+      "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+      "publisher": "Khinkhwab",
+      "published_date": "2026-01-01",
+      "quote": "powerloom is flatter and perfectly uniform",
+      "tier": 3
+     }
+    ]
+   },
+   "c6": {
+    "id": "c6",
+    "verdict": "supported",
+    "correct": "'Hand roasted' usually means a person controls a roasting machine, typically a drum roaster. There is no formal definition of the term.",
+    "sources": [
+     {
+      "url": "https://perfectdailygrind.com/2021/01/what-does-it-mean-when-coffee-is-hand-roasted/",
+      "publisher": "Perfect Daily Grind",
+      "published_date": "2021-01-21",
+      "quote": "hand roasted\" is linked to manual human control. This might be through a certain machine or platform",
+      "tier": 2
+     }
+    ]
+   },
+   "c7": {
+    "id": "c7",
+    "verdict": "supported",
+    "correct": "Time varies with the design. Simple sarees take days. Intricate ones take weeks to months.",
+    "sources": [
+     {
+      "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+      "publisher": "Khinkhwab",
+      "published_date": "2026-01-01",
+      "quote": "A handloom Banarasi takes days, often weeks, sometimes months.",
+      "tier": 3
+     }
+    ]
+   },
+   "c8": {
+    "id": "c8",
+    "verdict": "supported",
+    "correct": "Handloom sarees are woven by hand on a loom. The 'handcrafted' contrast is a general characterisation, because labelling on premium shelves is loosely regulated.",
+    "sources": [
+     {
+      "url": "https://khinkhwab.com/blogs/news/why-handloom-costs-more-than-powerloom",
+      "publisher": "Khinkhwab",
+      "published_date": "2026-01-01",
+      "quote": "woven line by line by a person throwing the shuttle by hand.",
+      "tier": 3
+     }
+    ]
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "None of the four premises clearly fails. Each one is a generalization about why brands do what they do, or a reading of what a label means. None states something provably false about a law, a fee or how the product is made. One caveat: premises 2 and 3 suggest the premium is mostly a markup for the word. In fact, making things by hand in small batches really does cost more per unit, because there is more labour and no savings from scale. So part of the higher price is cost, not just branding. The caption half-admits this ('couldn't afford the machine'), so it reads as a framing choice, not a false fact. Also, 'the roaster is a machine' is accurate: 'roasted by hand' coffee is roasted in a drum roaster that a person controls by hand.",
+   "actual_mechanism": "In India, words like 'handcrafted,' 'small batch' and 'artisanal' on food, soap and candles have no legal definition. In my searches I found no labelling rule that names them. FSSAI's 2018 Advertising and Claims Regulations only restrict a list of words such as natural, fresh, original, traditional, authentic, genuine and real, so brands can use 'handcrafted' as marketing language. Handloom textiles are different: the Ministry of Textiles runs a Handloom Mark certification, launched in 2006, to confirm that a product really is handloom. That fits the post's contrast between the unregulated buzzwords and the real handloom saree.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://fssai.gov.in/upload/media/FSSAI_News_Labels_FNB_03_12_2018.pdf",
+     "published_date": "2018-12-03",
+     "quote": "Food businesses can't use words such as natural, fresh, original, traditional, authentic, genuine and real on food labels except under specific conditions."
+    },
+    {
+     "url": "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf",
+     "published_date": "2021-11-16",
+     "quote": "Food Safety and Standards (Advertising and Claims) Regulations, 2018: conditional use of terms such as 'natural', 'fresh', 'original', 'traditional', 'authentic', 'genuine', 'real' (no entry for 'handcrafted' or 'artisanal')"
+    },
+    {
+     "url": "https://eparlib.sansad.in/bitstream/123456789/529148/1/29590.pdf",
+     "published_date": "unknown",
+     "quote": "The Handloom Mark Scheme was launched by the Government on 28th June 2006 to guarantee the buyers that the product being [purchased is genuinely handwoven]"
+    }
+   ]
+  },
+  "text_hash": "c7f9b34ae8b2030c7ecc021ce099061e76e632f7",
+  "at": "2026-12-04T05:23:40.486211+00:00"
+ },
+ "varun": {
+  "pass": false,
+  "score": 3,
+  "misses": [
+   {
+    "where": "slide 8",
+    "line": "At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks. It's the only one not shouting, so there's dust on the fold.",
+    "why": "wistful, tender turn; a field guide never goes soft",
+    "try": "At the back, the one thing actually made by hand. A handloom saree that took someone weeks. No jute string, no cute font, no customers."
+   },
+   {
+    "where": "slide 3",
+    "line": "Small batch means they couldn't make more. Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+    "why": "over-explained, repeats slide 1 and drifts into a reason slide",
+    "try": "Then someone noticed the line sells. Same recipe. Price went up anyway."
+   },
+   {
+    "where": "slide 6",
+    "line": "The wonky ones are sold as character, beside the coffee.",
+    "why": "stiff, written link-line with the punch buried",
+    "try": "The wonky ones? Sold as character."
+   },
+   {
+    "where": "slide 2",
+    "line": "At eye level sits the jam. ₹1,400, \"small batch, handcrafted,\" a jute string around the lid.",
+    "why": "stiff inverted phrasing, scene with no turn in it",
+    "try": "Start with the jam at eye level. ₹1,400, \"small batch, handcrafted,\" and a jute string on the lid like that's an ingredient."
+   },
+   {
+    "where": "slide 1",
+    "line": "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"",
+    "why": "hedged, 'mostly' softens the verdict",
+    "try": "Every premium shelf in India runs on one word. \"Handcrafted.\" It means \"we couldn't make more.\""
+   }
+  ],
+  "best": "The roaster is a machine. The hand pressed the button.",
+  "claim": "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"",
+  "wit": "The roaster is a machine. The hand pressed the button.",
+  "late": true,
+  "passed": true,
+  "text_hash": "c7f9b34ae8b2030c7ecc021ce099061e76e632f7"
+ },
+ "alt_texts": [
+  "Every premium shelf in India sells the same word. \"Handcrafted\" mostly means \"we couldn't make more.\"",
+  "At eye level sits the jam. ₹1,400, \"small batch, handcrafted,\" a jute string around the lid.",
+  "Small batch means they couldn't make more. Then someone noticed that line sells. So the price went up, and the recipe stayed the same.",
+  "Next to it, the soap. One bar, wrapped in brown paper with a dried flower stuck on top.",
+  "Your friend swears it \"just feels different.\" It's still soap. It just has better handwriting.",
+  "Then the candle, \"hand-poured in small batches.\" It promises \"monsoon earth\" and mostly smells like the shop. The wonky ones are sold as character, beside the coffee.",
+  "Then the coffee, \"artisanal, roasted by hand.\" The roaster is a machine. The hand pressed the button.",
+  "At the back, folded and quiet, is the real thing. A handloom saree that took someone weeks. It's the only one not shouting, so there's dust on the fold.",
+  "Then there's you, holding the ₹1,400 jam, reading \"made with love\" and doing maths. You put it back. Then you pick the ₹900 one saying \"small batch\" in smaller font."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_08.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-46/slide_09.jpg"
+ ],
+ "buffer_attempted_at": "2026-12-04T05:23:59.726648+00:00",
+ "buffer_post_id": "6b124e7055e39afb9a4a6bf2"
 }

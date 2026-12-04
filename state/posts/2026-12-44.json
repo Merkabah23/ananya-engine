@@ -1,6 +1,6 @@
 {
  "id": "2026-12-44",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-07T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,632 @@
     "because": 4
    },
    "format_fit": "carousel"
-  }
+  },
+  "shape": "contrarian"
  },
- "history": [],
- "updated_at": "2026-12-03T15:23:46.170518+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 3,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 1: \"Nearly 33% of professionals who got a new title saw no raise, or under 5%.\" opens on a statistic. The shape needs slide 1 to be one confident, India-sized claim about how millions of us behave, with the turn already inside it. Try: \"Every appraisal season, lakhs of Indians get promoted and go home with the same salary.\" Move the figure to slide 3, after the unchanged salary slip, where it shows the reader they are not alone. Write it as \"about one in three\", not \"Nearly 33%\": it is the source's own wording and reads at a glance.",
+     "slide 9: \"Hold the LinkedIn post. Reply and ask for the new number in writing.\" coaches the reader. The persona's \"you\" catches people in the act and never instructs, and two orders before the quote line give the post two endings. Turn it into a dare or a test the reader can run, so \"A title with no number is a raise you were talked out of.\" lands alone as the last line. For example: \"Reply to the congratulations email with one question about the new number, and see how quiet the thread goes.\"",
+     "slide 2: every detail here is something you see. Add one sound, such as the team chat pinging all afternoon with clapping emojis, so the flattered beat feels physical before slide 3 takes it away. Slides 2 and 3 are thin on their own; this gives slide 2 enough weight to earn its own card.",
+     "slide 5: \"A raise comes out of a fixed budget that someone has to fight for\" leaves \"someone\" vague. Name who it is: your manager, in the appraisal discussion. That makes it the insider detail the reader recognises and sharpens the contrast with \"'Senior' comes out of a Word file.\"",
+     "slide 8: keep the concession sharp. Contrarian never softens, and \"The email feels like being seen.\" drifts toward tender. Cut it to one cheeky beat, such as \"Feeling good for a day isn't vanity. It's the payment.\", so the energy climbs into the close instead of dipping."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 1",
+      "line": "Nearly 33% of professionals who got a new title saw no raise, or under 5%.",
+      "why": "a stat as the hero, not an India-sized claim about how we behave",
+      "try": "Indian offices have found the cheapest way to keep you happy: give you a new title. Nearly 33% who got one saw no raise, or under 5%."
+     },
+     {
+      "where": "slide 2",
+      "line": "\"Senior\" appears before your designation, HR sends a warm email, and the team chat fills up with congratulations.",
+      "why": "scene narration as a triple list, with no turn in it",
+      "try": "\"Senior\" gets added to your designation. HR sends the warm email. The team chat goes full confetti."
+     },
+     {
+      "where": "slide 8",
+      "line": "It's not vanity to feel good for a day. The email feels like being seen.",
+      "why": "goes soft and therapy-ish; a contrarian doesn't apologise",
+      "try": "Sure, enjoy the email for a day. Everyone does."
+     },
+     {
+      "where": "slide 6",
+      "line": "So when money is tight, the title is the easy lever.",
+      "why": "stiff corporate word he'd never type",
+      "try": "So when money is tight, they hand you the free thing."
+     }
+    ],
+    "best": "\"Senior\" comes out of a Word file.",
+    "claim": "",
+    "wit": "\"Senior\" comes out of a Word file.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "No claim on slide 1 (owner, 3 Dec: Varun's spine). Open slide 1 on one India-sized claim about how millions of us behave, said with total confidence, and start the shape's own moves on slide 2.",
+    "Not Varun (slide 1): 'Nearly 33% of professionals who got a new title saw no raise, or under 5%.' reads as a stat as the hero, not an India-sized claim about how we behave. Say it the way he would, e.g. 'Indian offices have found the cheapest way to keep you happy: give you a new title. Nearly 33% who got one saw no raise, or under 5%.' (his register, your words, same facts).",
+    "Not Varun (slide 2): '\"Senior\" appears before your designation, HR sends a warm email, and the team chat fills up with congratulations.' reads as scene narration as a triple list, with no turn in it. Say it the way he would, e.g. '\"Senior\" gets added to your designation. HR sends the warm email. The team chat goes full confetti.' (his register, your words, same facts).",
+    "Not Varun (slide 8): 'It's not vanity to feel good for a day. The email feels like being seen.' reads as goes soft and therapy-ish; a contrarian doesn't apologise. Say it the way he would, e.g. 'Sure, enjoy the email for a day. Everyone does.' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'So when money is tight, the title is the easy lever.' reads as stiff corporate word he'd never type. Say it the way he would, e.g. 'So when money is tight, they hand you the free thing.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All five notes from the last round are settled. Slide 1 now opens on a claim before the stat. Slide 2 has the punchy three-beat scene. Slide 6 says 'they hand you the free thing'. Slide 8 no longer apologises: 'Sure, enjoy the email for a day. Everyone does.'",
+     "slide 1 (optional polish, not a failure): 'Offices found a free reward: titles.' could carry the India-sized scale the owner asks for. Example: 'Indian offices have found a reward that costs them nothing: a new title.' Keep the same 33% line after it.",
+     "Facts check out against the sources. The 33% has a correct derived_from (one in three). The 57% matches Indeed's 'senior-sounding or enhanced job titles' finding. 'When money is tight' matches the article's 'salary budgets are constrained'. No new hard failures in the edited lines."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 1",
+      "line": "Offices found a free reward: titles. Nearly 33% who got one saw no raise, or under 5%.",
+      "why": "clipped and generic; 'Offices' loses the India-sized sweep, 'free reward' reads stiff",
+      "try": "Indian offices have found the cheapest raise there is: a new title. Nearly 33% who got one saw no raise, or under 5%."
+     }
+    ],
+    "best": "\"Senior\" comes out of a Word file.",
+    "claim": "Offices found a free reward: titles.",
+    "wit": "That feeling is what the title is paying you in.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "reader": {
+    "point": "Companies give you a bigger job title instead of a raise because titles are free, so you end up with a senior title on a junior salary unless you insist on the new pay in writing.",
+    "reason": "A title costs the company nothing while a raise comes out of a limited budget, so when money is tight they give the free thing.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'Nearly 33% ... saw no raise, or under 5%' is a clumsy stat, had to re-read to see what it meant"
+     },
+     {
+      "slide": 4,
+      "why": "'That's the wrong read' - unclear who is telling me this or what exactly is wrong until next slide"
+     },
+     {
+      "slide": 7,
+      "why": "'Hike worked out on your old number' needed a re-read; jump to new offers feels a bit abrupt"
+     },
+     {
+      "slide": 8,
+      "why": "'That feeling is what the title is paying you in' is a clever line but I had to guess its meaning"
+     }
+    ],
+    "ideas": [
+     "Titles are given in place of raises because they cost the company nothing, leaving you with a senior title on a junior pay"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'A title costs the company nothing while a raise comes out of a limited budget, so when money is tight they give the free thing.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear (slide 1): a first-time reader got lost here: 'Nearly 33% ... saw no raise, or under 5%' is a clumsy stat, had to re-read to see what it meant. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 4): a first-time reader got lost here: 'That's the wrong read' - unclear who is telling me this or what exactly is wrong until next slide. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: 'Hike worked out on your old number' needed a re-read; jump to new offers feels a bit abrupt. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 'That feeling is what the title is paying you in' is a clever line but I had to guess its meaning. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All five notes from the last draft are settled. Slide 5 now says the reason once, plainly, from the reader's side: the raise comes from a budget, the title is free. Slide 1 drops the clumsy stat and makes a clean claim. Slide 4 says who is talking ('Everyone says smile and take it'). Slide 7 spells out the percentage logic. Slide 8's line now reads on the first try.",
+     "slide 6: 'And they say so themselves' claims a little more than the source does. Employers say they use senior titles to attract or keep people. They don't say they hand them out in tight years instead of money. Change the lead-in so it backs only what the 57% shows, e.g. 'Employers don't even hide the trick. 57% say they use senior-sounding titles to attract or keep people.'",
+     "slide 2: every detail in the post is visual (designation, email, confetti, salary slip). One non-visual beat would make the scene land harder, such as the ping of the team chat filling up. This is optional and shouldn't change the slide's job."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "And they say so themselves. 57% of employers say they use senior-sounding titles to attract or keep people.",
+      "why": "stat made the hero, stiff survey wording, 'say' twice",
+      "try": "Don't take my word for it. 57% of employers admit they hand out senior-sounding titles to hire people or stop them leaving."
+     }
+    ],
+    "best": "A title with no number is a raise you were talked out of.",
+    "claim": "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+    "wit": "Your title comes out of a Word file.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Indian employers give you a fancier job title instead of a raise, so you end up with a senior title but the same junior salary.",
+    "reason": "A raise needs a budget your manager has to fight for, while a title costs nothing, so in a tight year companies hand out the free one.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "57% stat appears with no source and 'they say so themselves' jumps to employers' viewpoint suddenly"
+     },
+     {
+      "slide": 7,
+      "why": "hike being a percentage of current salary took a re-read to connect to the title issue"
+     }
+    ],
+    "ideas": [
+     "Companies give senior titles instead of raises, so you carry a senior title on a junior salary and should ask for the new number in writing"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'A raise needs a budget your manager has to fight for, while a title costs nothing, so in a tight year companies hand out the free one.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear (slide 6): a first-time reader got lost here: 57% stat appears with no source and 'they say so themselves' jumps to employers' viewpoint suddenly. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: hike being a percentage of current salary took a re-read to connect to the title issue. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All three earlier notes are settled. Slide 5 now gives the reason once, plainly, from the reader's side: 'your raise comes out of a fixed budget. Your new title costs one line in a Word file.' Slide 6 names Indeed and follows from slide 5's 'on purpose?' question. Slide 7 now links the hike maths to the title on one read.",
+     "slide 7 (optional polish): 'worked out on your old salary, not your new title' is slightly off, because no hike is ever worked out on a title. Something like 'Next appraisal, your hike is a percentage of the same old salary.' says the mechanism straight and keeps 'senior title on a junior salary' as the punch.",
+     "slide 6 (optional): 'companies don't even hide it' is a touch stronger than a survey answer. 'Companies admit it' matches the source's meaning just as sharply. Keep the 57% line as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "And companies don't even hide it. In Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people.",
+      "why": "fact is the hero; stiff survey-report wording",
+      "try": "And companies don't even hide it. 57% of employers told Indeed the fancy title is how they hire people and hold on to them."
+     }
+    ],
+    "best": "Because your raise comes out of a fixed budget. Your new title costs one line in a Word file.",
+    "claim": "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+    "wit": "Just know that good feeling is all you got paid.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Companies often give you a fancier job title instead of a real raise, so don't be happy about the title until you get the new salary number in writing.",
+    "reason": "Raises come from a fixed budget while a title costs nothing, and the next hike is calculated on your old salary, so the title doesn't bring more money.",
+    "lost": [
+     {
+      "slide": 4,
+      "why": "Two ideas in one slide: the 'hike next cycle' advice, then the title being 'what you got instead'; slight re-read"
+     },
+     {
+      "slide": 5,
+      "why": "'One line in a Word file' and 'you get the free one' needed a re-read to follow the budget logic"
+     },
+     {
+      "slide": 6,
+      "why": "Indeed survey appears suddenly; the stat is about attracting or keeping people, not about skipping raises, so the link is a little loose"
+     }
+    ],
+    "ideas": [
+     "Companies give senior titles instead of raises because titles are free and raise budgets are fixed",
+     "Next hike is based on old salary, so you end up with a senior title on a junior pay",
+     "Ask for the new number in writing"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Raises come from a fixed budget while a title costs nothing, and the next hike is calculated on your old salary, so the title doesn't bring more money.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear: a first-time reader counted 3 separate ideas (Companies give senior titles instead of raises because titles are free and raise budgets are fixed; Next hike is based on old salary, so you end up with a senior title on a junior pay; Ask for the new number in writing). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both earlier notes are settled. Slide 5 now gives the because once, from the reader's side: \"Your raise comes out of a fixed budget. Your new title costs one line in a Word file.\" The old-salary hike argument and the 'ask in writing' ending are gone, so the post carries one idea and one reason.",
+     "slide 6: keep the stat at the source's strength. The survey says 57% use enhanced titles \"to some or a great extent\". A plain fix is \"57% of employers said they use senior-sounding titles, at least sometimes, to attract or keep people.\" This is optional. The current line is close enough to pass, but the fix removes any room for a fact-check dispute.",
+     "slide 2: every detail here is something you see (the designation, the email, the confetti). If the writer wants one detail beyond sight, it fits here, for example the phone buzzing nonstop with 'congrats bro' as the team chat lights up. Optional, and only on this slide."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "Just know that good feeling is all you got paid.",
+      "why": "coach voice (\"just know\") softening the verdict in a contrarian",
+      "try": "That good feeling? That was the hike."
+     }
+    ],
+    "best": "Because your raise comes out of a fixed budget. Your new title costs one line in a Word file.",
+    "claim": "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+    "wit": "So in a tight year, you get the free one.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Companies give you a fancier job title instead of a raise, so a new title without a higher salary is not a real promotion.",
+    "reason": "Raises come from a fixed budget while a title costs the company almost nothing, so in a tight year they hand out the free one.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "Indeed survey stat appears suddenly; unclear who was surveyed or where, and whether it covers India"
+     }
+    ],
+    "ideas": [
+     "Title changes without a salary hike are a free substitute for a raise"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Raises come from a fixed budget while a title costs the company almost nothing, so in a tight year they hand out the free one.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Settled: slide 5 now states the reason once, plainly and from the reader's side. 'Your raise has to fit inside a fixed hike budget. Your new title costs the company nothing.' The source backs it: titles are a flexible lever 'when salary budgets are constrained'. No new hard failures, and the edit does not repeat another slide.",
+     "Optional, slide 5: a reader may not know who sets the hike budget. If the writer touches this line again, 'the hike budget is fixed before your appraisal even starts' would make it more concrete without adding a claim. Otherwise leave it."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "And companies don't even hide it. In Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people.",
+      "why": "the fact is the hero and the wording is stiff ('attract or keep'), where he'd use it as quick texture",
+      "try": "And they're not even shy about it. 57% of employers told Indeed a senior-sounding title is how they get people in and keep them from leaving."
+     }
+    ],
+    "best": "But the title isn't a step towards the money. It's what you got instead of it.",
+    "claim": "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+    "wit": "Just know that good feeling is all you got paid.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "Indian companies give you a fancier job title instead of a real salary raise, so a promotion without a pay hike is really just a freebie for the company.",
+    "reason": "Raises have to fit within a fixed hike budget, and a new title costs the company nothing, so when money is tight they give the title instead.",
+    "lost": [],
+    "ideas": [
+     "Companies give 'Senior' titles in place of actual raises because titles are free and hike budgets are fixed"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Raises have to fit within a fixed hike budget, and a new title costs the company nothing, so when money is tight they give the title instead.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "The earlier note on the because is settled. Slide 5 now says it plainly and from the reader's side: \"your hike has to come out of a fixed pot of money. Your new title doesn't cost a rupee.\" Slide 6 lands the consequence. A first-time reader can now say why. Keep both slides as written.",
+     "No new hard failures in the edited lines. The mechanism matches the source's point that titles are a flexible lever when salary budgets are tight, and no 'I' or invented specific was added. Every other line was accepted last round, so nothing else needs to change."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 7",
+      "line": "And companies don't even hide it. In Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people.",
+      "why": "fact as the hero, survey-report wording ('attract or keep')",
+      "try": "And companies don't even hide it. 57% of employers told Indeed they hand out senior-sounding titles to hire people and stop them leaving."
+     }
+    ],
+    "best": "A title with no number is a raise you were talked out of.",
+    "claim": "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+    "wit": "Just know that good feeling is all you got paid.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 6,
+   "reader": {
+    "point": "Companies give you a fancier job title instead of a raise, so a promotion in title alone is not really a promotion in pay.",
+    "reason": "Raises come out of a fixed budget while a new title costs the company nothing, so in tight years they hand out titles instead.",
+    "lost": [
+     {
+      "slide": 4,
+      "why": "'Everyone says' appears from nowhere, and the shift from the advice to the claim that the title is a substitute takes a re-read"
+     },
+     {
+      "slide": 7,
+      "why": "Indeed survey stat arrives suddenly, and it's unclear if 'attract or keep' relates to the existing-employee promotion point"
+     }
+    ],
+    "ideas": [
+     "Companies give titles instead of raises because titles are free and raises come from a fixed budget"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Raises come out of a fixed budget while a new title costs the company nothing, so in tight years they hand out titles instead.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-04T05:16:25.815212+00:00",
+ "sources": [
+  {
+   "url": "https://www.businesstoday.in/jobs/story/promoted-but-not-paid-nearly-1-in-3-professionals-get-little-or-no-raise-with-a-title-change-549776-2026-08-18",
+   "fact": "Indeed's Hiring Tracker found nearly one in three professionals who got a title change in the past two years saw no raise or under 5%, and 57% of employers say they use enhanced titles to attract or retain talent.",
+   "stance": "Mostly supports the behaviour and the budget logic: titles are a flexible lever when salary budgets are tight. It contradicts the claim that employees are placated, because 52% would pick pay over a designation and the article notes an 'expectation gap'. It gives no data on slower hike demands or exits.",
+   "excerpt": "Nearly one in three professionals who received a title change over the past two years ... say it came with either no salary increase or an increment of less than 5 per cent. ... titles can serve as a relatively flexible talent lever, particularly when salary budgets are constrained. ... 57% say their organisation uses senior-sounding or enhanced job titles to some or a great extent ... an expectation gap ... 52% of professionals would choose a higher salary over a better designation. (Excerpts are quoted and paraphrased fragments from the fetch summary, not the full page text.)",
+   "date": "2026-08-18"
+  },
+  {
+   "url": "https://www.peoplematters.in/amp/news/compensation-benefits/1-in-3-indian-professionals-got-a-promotion-with-little-or-no-pay-rise-indeed-51568",
+   "fact": "People Matters' coverage of the Indeed survey says about one in three Indian professionals with a title change got no raise or under 5%, and nearly six in 10 say their designation does not match their pay.",
+   "stance": "Partly contradicts the reason. Employees rate designation as important to satisfaction (57%), but most are dissatisfied with the pay-title balance and say pay is the main factor in career decisions. The article does not say whether they left or demanded hikes.",
+   "excerpt": "nearly one in three professionals who received a title change in the last two years reported no salary increase or a pay rise of less than 5%. ... signalling dissatisfaction with the balance between career advancement and financial recognition. ... 57% say their designation has a significant effect on overall job satisfaction. ... 52% would choose a higher salary over a better designation ... compensation remains the primary factor influencing career decisions. (Excerpts are quoted fragments from the fetch summary, not the full page text.)",
+   "date": "2026-08-20"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "A promotion with no raise is just a [new visiting card]",
+   "sub": "The congratulations are real. The salary slip didn't change."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Indian offices have found a way to promote you for free. They change your title, not your salary.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "If it isn't a promotion, what is it?"
+   },
+   {
+    "paragraphs": [
+     "\"Senior\" gets added to your designation. HR sends the warm email. The team chat goes full confetti."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Then next month's salary slip looks exactly like the last one."
+    ],
+    "why_swipe": "So why does everyone still call it a win?"
+   },
+   {
+    "paragraphs": [
+     "Everyone says smile and take it, the hike will come next cycle, pakka.",
+     "But the title isn't a step towards the money. It's what you got instead of it."
+    ],
+    "why_swipe": "Why would they give a title instead of money?"
+   },
+   {
+    "paragraphs": [
+     "Because your hike has to come out of a fixed pot of money. Your new title doesn't cost a rupee."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "So in a tight year, the title is what reaches you."
+    ],
+    "why_swipe": "Is this just a hunch, or do companies do it on purpose?"
+   },
+   {
+    "paragraphs": [
+     "And companies don't even hide it. In Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people."
+    ],
+    "why_swipe": "So is it wrong to feel good about it?"
+   },
+   {
+    "paragraphs": [
+     "Sure, enjoy the email for a day. Everyone does.",
+     "Just know that good feeling is all you got paid."
+    ],
+    "why_swipe": "So what is the new title really worth?"
+   },
+   {
+    "paragraphs": [
+     "A title with no number is a raise you were talked out of."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open it again the morning your appraisal letter lands.",
+   "send": "Send to the friend celebrating a 'promotion' on the same salary as last year.",
+   "promise": "How Indian offices really work."
+  },
+  "alt_text": "An eight-slide text post arguing that a new job title with no salary raise is not a real promotion. Indian offices have found a way to promote people for free: they change the title, not the salary. The designation gets 'Senior', HR sends a warm email, the team celebrates, and the next salary slip looks the same. Everyone says the hike will come next cycle, but the post argues the title is what you got instead of the money. The reason: your hike has to come out of a fixed pot of money, while your new title doesn't cost a rupee, so in a tight year the title is what reaches you. Companies don't hide it: in Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people. Enjoy the email for a day, the post says, but that good feeling is all you got paid. It closes: a title with no number is a raise you were talked out of.",
+  "claims": [
+   {
+    "text": "In Indeed's hiring survey, 57% of employers said they use senior-sounding titles to attract or keep people.",
+    "source_url": "https://www.businesstoday.in/jobs/story/promoted-but-not-paid-nearly-1-in-3-professionals-get-little-or-no-raise-with-a-title-change-549776-2026-08-18"
+   },
+   {
+    "text": "Because your hike has to come out of a fixed pot of money. Your new title doesn't cost a rupee. So in a tight year, the title is what reaches you.",
+    "source_url": "https://www.businesstoday.in/jobs/story/promoted-but-not-paid-nearly-1-in-3-professionals-get-little-or-no-raise-with-a-title-change-549776-2026-08-18"
+   }
+  ]
+ }
 }
