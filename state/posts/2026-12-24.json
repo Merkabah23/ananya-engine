@@ -1,6 +1,6 @@
 {
  "id": "2026-12-24",
- "status": "planned",
+ "status": "rejected",
  "due": "2026-12-15T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,1339 @@
     "because": 4
    },
    "format_fit": "single"
+  },
+  "shape": "contrarian"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "19. Off-shape (slide 5): \"Because the message was never about the work.\" This is the reveal's quiet 'it isn't X, it's really Y' turn, delivered as a hidden-motive line. A contrarian post should argue its because with proof the reader can check, not unveil a secret."
+    ],
+    "scores": {
+     "hook": 3,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 3,
+     "eq": 4,
+     "iq": 4,
+     "story": 3,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 1: \"88% of Indian workers get work messages after hours.\" The post opens on a statistic, so it reads like a data explainer. \"Swipe to read →\" is filler. Slide 1 should be one confident, India-sized claim about how we behave, with the fight already in it. Example: \"Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.\" Move the 88% to slide 8 to sit beside the 79%, or cut it, so the post carries at most one or two facts and neither one leads.",
+     "slides 5-6: Replace \"Because the message was never about the work. Once it's sent, your manager is covered.\" with the argument made from things the reader can see. The message sits in the chat with a time on it. At the morning standup the manager says it was \"flagged last night\". Merge 5 and 6 into one slide that shows the timestamp doing the work, then say flat out why it gets sent: it moves the blame, not the task. Keep it confident with no hedge, but frame it as what the reader can check, not a secret motive.",
+     "slides 2 and 7: The app changes between slides. Slide 2 says \"Slack lights up\" and slide 7 ends on \"The only thing burning is the blue tick\", but blue ticks belong to WhatsApp. Use WhatsApp throughout. More Indian offices run on it than on Slack, and it makes the blue-tick line land. Also change \"the deck\" and \"the client\" in slide 4 to something every office worker has, like \"the file\" or \"the sheet\", so it isn't only agency or consulting readers.",
+     "slides 3-6: These read as stacked one-liners. \"Everyone says a 10pm ping means something is burning. So check what happens next.\" is scaffolding and does nothing on its own. Fold the 'everyone says' line into the end of slide 2, while the plate is going cold. Make slide 4 start from that, so each slide picks up the one before instead of resetting.",
+     "slides 7 and 9: \"And they're not a villain.\" softens the argument halfway through a contrarian post. Keep the system as the villain but say it hard: \"Their boss pinged them first. Worry rolls downhill, and every app keeps the receipt.\" On slide 9, cut the stock lead-in \"Here's a test.\" and open straight on \"Open the last three 'urgent' messages you answered at night...\" so the dare \"Watch what burns.\" is the one clean ending."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "19. Off-shape (slide 5): \"Because the message was never about the work.\" This is the reveal's quiet 'it isn't X, it's really Y' turn, delivered as a hidden-motive line. A contrarian post should argue its because with proof the reader can check, not unveil a secret.",
+    "slide 1: \"88% of Indian workers get work messages after hours.\" The post opens on a statistic, so it reads like a data explainer. \"Swipe to read →\" is filler. Slide 1 should be one confident, India-sized claim about how we behave, with the fight already in it. Example: \"Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.\" Move the 88% to slide 8 to sit beside the 79%, or cut it, so the post carries at most one or two facts and neither one leads.",
+    "slides 5-6: Replace \"Because the message was never about the work. Once it's sent, your manager is covered.\" with the argument made from things the reader can see. The message sits in the chat with a time on it. At the morning standup the manager says it was \"flagged last night\". Merge 5 and 6 into one slide that shows the timestamp doing the work, then say flat out why it gets sent: it moves the blame, not the task. Keep it confident with no hedge, but frame it as what the reader can check, not a secret motive.",
+    "slides 2 and 7: The app changes between slides. Slide 2 says \"Slack lights up\" and slide 7 ends on \"The only thing burning is the blue tick\", but blue ticks belong to WhatsApp. Use WhatsApp throughout. More Indian offices run on it than on Slack, and it makes the blue-tick line land. Also change \"the deck\" and \"the client\" in slide 4 to something every office worker has, like \"the file\" or \"the sheet\", so it isn't only agency or consulting readers.",
+    "slides 3-6: These read as stacked one-liners. \"Everyone says a 10pm ping means something is burning. So check what happens next.\" is scaffolding and does nothing on its own. Fold the 'everyone says' line into the end of slide 2, while the plate is going cold. Make slide 4 start from that, so each slide picks up the one before instead of resetting.",
+    "slides 7 and 9: \"And they're not a villain.\" softens the argument halfway through a contrarian post. Keep the system as the villain but say it hard: \"Their boss pinged them first. Worry rolls downhill, and every app keeps the receipt.\" On slide 9, cut the stock lead-in \"Here's a test.\" and open straight on \"Open the last three 'urgent' messages you answered at night...\" so the dare \"Watch what burns.\" is the one clean ending."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 1: \"Swipe to read →\" is still there. The last note called it filler, and only the claim was changed. Cut it so slide 1 is just the claim. The claim already makes people swipe.",
+     "slides 3-4: Both slides now open with \"So\" (\"So the plate goes cold...\", \"So you reply in four minutes.\"), and that came in with the edit. Slide 3 already does the reacting, so open slide 4 on the reply itself: \"You reply in four minutes. Then the whole office goes to sleep...\"",
+     "slides 5-6: The note asked for one merged slide. Slide 6 still stands alone, and \"Check it yourself.\" uses up the word the close needs for its test. End slide 5 on \"It moves the blame, not the task.\" and drop \"Check it yourself.\" so the only check in the post is the dare on slide 9.",
+     "slide 8: The source says workers are \"regularly contacted\" outside work hours, and that 79% fear career harm if they ignore such messages. Keep it that close: \"88% of us get work messages after hours, regularly. 79% of us fear our careers will take the hit if we ignore them.\" Then let \"We reply anyway\" stand as the reader's own habit, not as the survey's finding.",
+     "slide 7 vs slide 9: \"The only thing burning is the blue tick\" and \"Watch what burns\" use the same image two slides apart, so the close echoes a line instead of landing fresh. Keep \"burns\" for the dare on slide 9. On slide 7, make the punch about the tick itself, for example \"The only thing that turned blue overnight was the tick.\""
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 2",
+      "line": "You're halfway through dinner when WhatsApp lights up: \"Can you look at this when you get a chance? Bit urgent.\"",
+      "why": "scene narration with no joke or turn; a contrarian needs commentary here",
+      "try": "Halfway through dinner, WhatsApp: \"Can you look at this when you get a chance? Bit urgent.\" When you get a chance. But urgent. Sure."
+     },
+     {
+      "where": "slide 3",
+      "line": "So the plate goes cold and the laptop comes out, because everyone says a 10pm ping means something is burning.",
+      "why": "the 'everyone says X' is buried after more scene; the contrarian setup goes soft",
+      "try": "Everyone says a 10pm ping means something is burning. So the plate goes cold and the laptop comes out."
+     },
+     {
+      "where": "slide 8",
+      "line": "88% of us get work messages after hours. We reply anyway, because 79% of us fear it will hurt our careers if we don't.",
+      "why": "stats as the hero, stiff written phrasing",
+      "try": "88% of us get pinged after hours. 79% reply anyway, because not replying might hurt the career."
+     },
+     {
+      "where": "slide 5",
+      "line": "Meanwhile the message sits in the chat with a time on it. At the morning standup, your manager says it was \"flagged last night\".",
+      "why": "stiff, written opener ('Meanwhile... with a time on it')",
+      "try": "But that message has a timestamp. And at standup, your manager says it was \"flagged last night\"."
+     }
+    ],
+    "best": "So you reply in four minutes. Then the whole office goes to sleep, and the sheet still gets fixed at 10am, after chai.",
+    "claim": "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.",
+    "wit": "The only thing burning is the blue tick.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 2): 'You're halfway through dinner when WhatsApp lights up: \"Can you look at this when you get a chance? Bit urgent.\"' reads as scene narration with no joke or turn; a contrarian needs commentary here. Say it the way he would, e.g. 'Halfway through dinner, WhatsApp: \"Can you look at this when you get a chance? Bit urgent.\" When you get a chance. But urgent. Sure.' (his register, your words, same facts).",
+    "Not Varun (slide 3): 'So the plate goes cold and the laptop comes out, because everyone says a 10pm ping means something is burning.' reads as the 'everyone says X' is buried after more scene; the contrarian setup goes soft. Say it the way he would, e.g. 'Everyone says a 10pm ping means something is burning. So the plate goes cold and the laptop comes out.' (his register, your words, same facts).",
+    "Not Varun (slide 8): '88% of us get work messages after hours. We reply anyway, because 79% of us fear it will hurt our careers if we don't.' reads as stats as the hero, stiff written phrasing. Say it the way he would, e.g. '88% of us get pinged after hours. 79% reply anyway, because not replying might hurt the career.' (his register, your words, same facts).",
+    "Not Varun (slide 5): 'Meanwhile the message sits in the chat with a time on it. At the morning standup, your manager says it was \"flagged last night\".' reads as stiff, written opener ('Meanwhile... with a time on it'). Say it the way he would, e.g. 'But that message has a timestamp. And at standup, your manager says it was \"flagged last night\".' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All four earlier notes are fixed. Slide 2 now has the turn ('When you get a chance, but urgent. Okay.'). Slide 3 leads with 'Everyone says…'. Slide 5 opens on the timestamp. Slide 8 reads as speech and stays true to the source.",
+     "slide 4 (optional polish): slide 3 ends 'So the plate goes cold…' and slide 4 opens 'So you reply in four minutes.' That puts two 'So' openers back to back. Drop the second one, e.g. 'You reply in four minutes. Then the whole office goes to sleep…', so the link reads smoothly aloud."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "The only thing burning is the blue tick.",
+    "claim": "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.",
+    "wit": "The only thing burning is the blue tick.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Late-night 'urgent' work messages usually aren't really urgent, since nothing gets done till morning, so replying instantly just burns your evening and you should test that by replying later.",
+    "reason": "The sender is passing along pressure from their own boss and wants a timestamp to shift blame, while people reply out of fear for their careers.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "jump from replying fast to manager saying 'flagged last night'; unclear whose blame this is"
+     },
+     {
+      "slide": 6,
+      "why": "'Check it yourself' comes from nowhere; 'moves the blame, not the task' needed a re-read"
+     },
+     {
+      "slide": 7,
+      "why": "'Their boss pinged them first' suddenly brings in a new person and the sender's point of view; 'blue tick' line is cryptic"
+     },
+     {
+      "slide": 8,
+      "why": "88% and 79% stats appear with no source and feel like a separate point"
+     },
+     {
+      "slide": 9,
+      "why": "'Watch what burns' is vague; unclear what replying at 9:55am is meant to prove"
+     }
+    ],
+    "ideas": [
+     "After-hours 'urgent' messages get acted on only in the morning, so instant replies are wasted",
+     "The message is a timestamp that shifts blame, and worry rolls down from the boss",
+     "Stats that most people reply out of career fear",
+     "Test: check your past urgent messages and try replying at 9:55am"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 5): a first-time reader got lost here: jump from replying fast to manager saying 'flagged last night'; unclear whose blame this is. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: 'Check it yourself' comes from nowhere; 'moves the blame, not the task' needed a re-read. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 7): a first-time reader got lost here: 'Their boss pinged them first' suddenly brings in a new person and the sender's point of view; 'blue tick' line is cryptic. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 8): a first-time reader got lost here: 88% and 79% stats appear with no source and feel like a separate point. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear: a first-time reader counted 4 separate ideas (After-hours 'urgent' messages get acted on only in the morning, so instant replies are wasted; The message is a timestamp that shifts blame, and worry rolls down from the boss; Stats that most people reply out of career fear; Test: check your past urgent messages and try replying at 9:55am). Keep one idea and its reason; cut the side arguments."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Earlier notes are settled. Slide 5 now answers slide 4's question, slide 6 follows from slide 5, the cut slides (the boss pinging first, the stats) are gone, and the post carries one idea, its reason and one test.",
+     "slide 4: 'the sheet still gets fixed' is the first mention of a sheet; slide 2 only says 'look at this'. Put the sheet into the slide 2 scene as part of the moment (a sheet link pasted under the message) so slide 4 and slide 5 ('never about the sheet') point back to something the reader has already seen.",
+     "slides 3 and 4: both open on 'So' ('So the plate goes cold', 'So you reply in four minutes'), and slide 6 opens on 'So' too. Change the slide 4 opener so the link reads as the next beat (for example 'You reply in four minutes.'), and keep 'So' only on slide 6.",
+     "slide 6: three short punches are stacked ('The work doesn't move till morning.' / 'The blame moves in one tap.' / 'Your dinner moves to the microwave.'). Join the first two into one longer sentence so only the microwave line lands as the punch. That keeps the wit and stops it reading like a list."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "So the worry leaves their phone and lands on yours. The work doesn't move till morning. The blame moves in one tap. Your dinner moves to the microwave.",
+      "why": "engineered rhetoric: 'move' stacked four times into a mirrored pattern, plus a third 'So' opener in a row",
+      "try": "The worry jumps from their phone to yours in one tap. The work still sits there till morning. Your dinner goes in the microwave."
+     }
+    ],
+    "best": "Because the message was never about the sheet. Once your manager hits send, they're covered.",
+    "claim": "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.",
+    "wit": "When you get a chance, but urgent. Okay.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Managers send 'bit urgent' late-night messages mainly to cover themselves with a timestamp, not because the work is actually urgent, so replying instantly at night is pointless.",
+    "reason": "Once the manager sends the message they can later claim they flagged it, so the blame shifts to the employee while the work itself waits until morning.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "Jumps to the manager's motive and 'covered' idea abruptly; had to re-read to see how it follows the chai/10am slide"
+     },
+     {
+      "slide": 6,
+      "why": "'Worry leaves their phone and lands on yours' is a bit abstract; had to re-read"
+     }
+    ],
+    "ideas": [
+     "Late-night 'bit urgent' messages are really about the manager covering themselves, not the work, so don't rush to answer them"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 3,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Employees typically reply to such late-night 'urgent' messages within about four minutes.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Most late-night (after 10pm) work messages marked 'urgent' or 'bit urgent' are not actually urgent.",
+      "sentence": "Most 10pm [urgent] work messages aren't urgent. They're cover.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.",
+      "sentence": "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Managers send late-night 'urgent' messages mainly so they are covered, i.e. they can later say they flagged the issue the night before, not because the work needs doing that night.",
+      "sentence": "Because the message was never about the sheet. Once your manager hits send, they're covered.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.",
+      "sentence": "Tomorrow they can say \"I flagged it last night\", and the timestamp backs them up.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Sending the late-night message shifts responsibility/blame for the task from the manager to the recipient, while the actual work does not progress until morning.",
+      "sentence": "The work doesn't move till morning. The blame moves in one tap.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Employees typically reply to such late-night 'urgent' messages within about four minutes.",
+      "sentence": "So you reply in four minutes.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "If the recipient replied at 9:55am instead of at night, the supposedly urgent work would not 'burn', i.e. nothing bad would happen.",
+      "sentence": "try replying at 9:55am. Watch what burns.",
+      "type": "mechanism",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I found no data on how fast 'bit urgent' messages sent after 10pm get answered, or on when work on them starts. The closest research is the 2021 email urgency bias study. It found recipients overestimate how urgent after-hours emails are, but it gives no 10am start time.",
+      "sources": [
+       {
+        "url": "https://www.inc.com/jessica-stillman/email-slack-remote-work-scheduling.html",
+        "publisher": "Inc.",
+        "published_date": "2021-01-01",
+        "quote": "Recipients Overestimate the Urgency of After-Hours Emails and It's Really Stressing Them Out, New Study Finds",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "unverifiable",
+      "correct": "WhatsApp does show a time on each sent message. I found no WhatsApp page or announcement saying the timestamp counts as evidence of when the manager flagged the issue. Whether it is accepted as evidence is a legal question, not a product feature.",
+      "sources": []
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "unverifiable",
+      "correct": "I found no source for a typical reply time of about four minutes to late-night urgent messages. An older estimate says 76% of employees reply within the hour. The Indeed survey in the leads covers how often workers are contacted after hours, not how quickly they reply.",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters",
+        "published_date": "2024-09-30",
+        "quote": "An Indeed survey of Indian workers found 88% are regularly contacted outside work hours, and 79% fear career harm if they ignore such messages.",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+     "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+       "published_date": "2025-12",
+       "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+      },
+      {
+       "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+       "published_date": "2025-12-06",
+       "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+      },
+      {
+       "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+       "published_date": "2025-12-07",
+       "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+      }
+     ]
+    },
+    "text_hash": "fa9d12b917c0301cd91e81b18acc6f63df1cb495",
+    "at": "2026-12-06T13:23:58.792301+00:00"
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Could not verify: 'Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.'. Cut it, or state it only if a source says it.",
+    "Could not verify: 'The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.'. Cut it, or state it only if a source says it.",
+    "Could not verify: 'Employees typically reply to such late-night 'urgent' messages within about four minutes.'. Cut it, or state it only if a source says it.",
+    "'Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.' is what the take rests on. Don't delete it and carry on: rebuild the reason on what the sources say. If no source supports a reason, the take is dropped."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All three unverifiable claims are now settled. The 'answered in minutes, worked on at 10am' beat survives as a typical 'you' scene (slides 4 and 7), not as data. The timestamp-as-evidence claim is gone. The four-minute figure is gone. The reason now rests on the sourced 79% fear figure (slide 6), which explains why the shortcut works. Nothing further is needed on those notes.",
+     "slide 5: 'Because the message was never about the sheet.' is the post's motive line. It holds because the reader can check it against slide 4, where the sheet waited till morning. Keep it as the writer's flat opinion. Don't add any line that claims managers plan this; the post works because the reader sees the pattern, not because it alleges intent.",
+     "slide 6: tie the 79% back to the sender in a few plain words so the cause-and-effect lands on one read. For example, the person sending it at 10pm knows you won't risk ignoring it. Right now the figure explains why you jump, but not why the ping gets sent at all."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 1",
+      "line": "88% of Indian workers get work messages after hours. Most of the 'urgent' ones are cover, not fire.",
+      "why": "survey stat is the hero, not how we behave; 'cover, not fire' is cryptic before it's earned",
+      "try": "88% of us get work pings after dinner, and almost all of us jump. Most of the 'urgent' ones aren't a fire. They're cover."
+     },
+     {
+      "where": "slide 6",
+      "line": "And it works because we're scared. 79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+      "why": "explains the mechanism and lets a full-sentence stat carry the slide",
+      "try": "And it works because 79% of us are scared that one ignored ping at 10pm shows up in the appraisal."
+     }
+    ],
+    "best": "If nothing moved till the office opened, reply tomorrow at 9:55am. Watch what burns.",
+    "claim": "88% of Indian workers get work messages after hours. Most of the 'urgent' ones are cover, not fire.",
+    "wit": "When you get a chance, but urgent. Okay.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Managers send 'urgent' after-hours messages mostly to pass the worry to you and cover themselves, not because something is actually on fire, so you should stop rushing to reply at night.",
+    "reason": "Because once the manager sends the message the worry becomes yours and they can say they flagged it, and employees go along with it because they fear ignoring it will hurt their careers.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'the message was never about the sheet' is a jump; had to re-read to get that it's about shifting blame"
+     },
+     {
+      "slide": 4,
+      "why": "'the sheet' appears suddenly, never said what sheet or what was wrong"
+     },
+     {
+      "slide": 5,
+      "why": "the 'I'd flagged it last night' line comes from nowhere, unclear who says it (manager?)"
+     }
+    ],
+    "ideas": [
+     "After-hours 'urgent' messages are mostly manager cover, not real emergencies, and fear keeps workers replying"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 4,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Most after-hours work messages in India are not urgent.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "Most aren't urgent.",
+     "Most of the 'urgent' ones are cover, not fire."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "88% of Indian workers get work messages after hours.",
+      "sentence": "88% of Indian workers get work messages after hours.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Most after-hours work messages in India are not urgent.",
+      "sentence": "Most aren't urgent.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.",
+      "sentence": "Most of the 'urgent' ones are cover, not fire.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "79% of Indian workers fear that ignoring after-hours messages could hurt their career.",
+      "sentence": "79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.",
+      "sentence": "A late night work message rarely moves the work.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Mechanism: after-hours 'urgent' messages are mostly not about the work; sending the message transfers the worry to the recipient, who replies within minutes out of fear for their career, while the work itself waits until morning; the sender can then say next day they flagged it, and the timestamp serves as the record. Therefore these messages work as cover for the sender rather than as real urgency.",
+      "sentence": "Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2024-09-30",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters (Indeed survey)",
+        "published_date": "2024-09-30",
+        "quote": "88% of employees are regularly contacted outside work hours.",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "The Indeed survey coverage doesn't say what share of after-hours messages are non-urgent. I found no source for this."
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "unverifiable",
+      "correct": "I found no data showing that most 'urgent' after-hours messages are cover rather than real emergencies."
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-09-30",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters (Indeed survey)",
+        "published_date": "2024-09-30",
+        "quote": "79% of employees worry that not responding to after-hours messages could hurt their career prospects.",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "unverifiable",
+      "correct": "I found no source showing that work typically doesn't progress until the next morning after a late-night message."
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+     "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+       "published_date": "2025-12",
+       "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+      },
+      {
+       "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+       "published_date": "2025-12-06",
+       "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+      },
+      {
+       "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+       "published_date": "2025-12-07",
+       "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+      }
+     ]
+    },
+    "text_hash": "791467a262c73a6863e72f907ae29cbe4a1cb5ec",
+    "at": "2026-12-06T13:25:39.205313+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-06T13:25:39.205719+00:00",
+ "sources": [
+  {
+   "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+   "fact": "An Indeed survey of Indian workers found 88% are regularly contacted outside work hours, and 79% fear career harm if they ignore such messages.",
+   "stance": "neutral: The page reports how common after-hours contact is and that employees feel pressure to reply. It does not say why managers send the messages, so it neither supports nor contradicts the 'sender is covered by the timestamp' reason.",
+   "excerpt": "88% of employees regularly contacted outside of work hours. ... express concerns that not responding to after-hours communications could jeopardise their career prospects.",
+   "date": "2024-09-30"
+  },
+  {
+   "url": "https://www.businesstoday.in/amp/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+   "fact": "The Right to Disconnect Bill, 2025, a private member's bill introduced in the Lok Sabha, would let employees ignore work communications after hours with no repercussions. Such bills rarely become law.",
+   "stance": "neutral: The page covers the legal context for after-hours messages and says nothing about why managers send them. India has no enacted right to disconnect, so nothing legally stops late-night messages.",
+   "excerpt": "not obligated to respond to work-related communications once the official workday concludes ... no repercussions for such refusals ... overtime pay at the normal wage rate.",
+   "date": "2025-12-06"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] 88% of us get [after-hours] work pings. Most aren't urgent.\nYou reply in minutes. The work still waits for morning.\n \n\n[slide 1] 88% of Indian workers get work messages after hours. Most of the 'urgent' ones are cover, not fire.\nSwipe to read →\n\n[slide 2] Halfway through dinner, WhatsApp buzzes: \"Can you look at this when you get a chance? Bit urgent.\"\nWhen you get a chance, but urgent. Okay.\n\n[slide 3] Everyone says a 10pm ping means something is burning. So the plate goes cold and the laptop comes out.\n\n[slide 4] So you reply within minutes. Then everyone logs off, and the sheet gets fixed next morning, after chai.\n\n[slide 5] Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.\nAnd next morning's line writes itself: \"I'd flagged it last night.\"\n\n[slide 6] And it works because we're scared. 79% of Indian workers fear ignoring after-hours messages could hurt their career.\n\n[slide 7] So the worry lands on your phone. The work doesn't move till morning. Your dinner moves to the microwave.\n\n[slide 8] Open the last three 'urgent' messages you answered at night, and check when anything moved.\nIf nothing moved till the office opened, reply tomorrow at 9:55am. Watch what burns.\n\n[end card] Open this the next time your phone buzzes with 'bit urgent' after 10pm.\nSend to the friend who answers WhatsApp from the dinner table and still starts the work next morning.\n\n[caption] A late night work message rarely moves the work. It moves the worry from your manager's phone to yours.\n\nThe timestamp is the real job. By morning it says they flagged it, and that you saw it at 10pm.\n\nSend this to the friend who answers WhatsApp from the dinner table and still starts the work after chai the next morning.\n\n[alt text] A seven-slide text post arguing that most late-night 'urgent' work messages in India aren't urgent. It opens with a survey figure: 88% of Indian workers are regularly contacted after hours. It describes a WhatsApp ping during dinner, a quick reply, and the fix still happening next morning after chai. It argues the message moves the worry to you, so the manager can say 'I'd flagged it last night', and that it works because 79% of Indian workers fear ignoring after-hours messages could hurt their career. It ends with a test: check when your last three night-time 'urgent' messages actually moved, and if nothing moved till the office opened, reply at 9:55am and watch what burns.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "88% of Indian workers get work messages after hours.",
+     "sentence": "88% of Indian workers get work messages after hours.",
+     "type": "figure",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c2",
+     "text": "Most after-hours work messages in India are not urgent.",
+     "sentence": "Most aren't urgent.",
+     "type": "figure",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c3",
+     "text": "Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.",
+     "sentence": "Most of the 'urgent' ones are cover, not fire.",
+     "type": "figure",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c4",
+     "text": "79% of Indian workers fear that ignoring after-hours messages could hurt their career.",
+     "sentence": "79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+     "type": "figure",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c5",
+     "text": "A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.",
+     "sentence": "A late night work message rarely moves the work.",
+     "type": "figure",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c6",
+     "text": "Mechanism: after-hours 'urgent' messages are mostly not about the work; sending the message transfers the worry to the recipient, who replies within minutes out of fear for their career, while the work itself waits until morning; the sender can then say next day they flagged it, and the timestamp serves as the record. Therefore these messages work as cover for the sender rather than as real urgency.",
+     "sentence": "Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.": {
+   "id": "c2",
+   "verdict": "unverifiable",
+   "correct": "I found no data on how fast 'bit urgent' messages sent after 10pm get answered, or on when work on them starts. The closest research is the 2021 email urgency bias study. It found recipients overestimate how urgent after-hours emails are, but it gives no 10am start time.",
+   "sources": [
+    {
+     "url": "https://www.inc.com/jessica-stillman/email-slack-remote-work-scheduling.html",
+     "publisher": "Inc.",
+     "published_date": "2021-01-01",
+     "quote": "Recipients Overestimate the Urgency of After-Hours Emails and It's Really Stressing Them Out, New Study Finds",
+     "tier": 2
+    }
+   ]
+  },
+  "The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.": {
+   "id": "c4",
+   "verdict": "unverifiable",
+   "correct": "WhatsApp does show a time on each sent message. I found no WhatsApp page or announcement saying the timestamp counts as evidence of when the manager flagged the issue. Whether it is accepted as evidence is a legal question, not a product feature.",
+   "sources": []
+  },
+  "Employees typically reply to such late-night 'urgent' messages within about four minutes.": {
+   "id": "c6",
+   "verdict": "unverifiable",
+   "correct": "I found no source for a typical reply time of about four minutes to late-night urgent messages. An older estimate says 76% of employees reply within the hour. The Indeed survey in the leads covers how often workers are contacted after hours, not how quickly they reply.",
+   "sources": [
+    {
+     "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+     "publisher": "People Matters",
+     "published_date": "2024-09-30",
+     "quote": "An Indeed survey of Indian workers found 88% are regularly contacted outside work hours, and 79% fear career harm if they ignore such messages.",
+     "tier": 2
+    }
+   ]
+  },
+  "_skeptic": {
+   "fca99ca103474e06dc97b6d3a012cac3faca828a": {
+    "holds": true,
+    "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+    "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+      "published_date": "2025-12",
+      "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+     },
+     {
+      "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+      "published_date": "2025-12-06",
+      "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+     },
+     {
+      "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+      "published_date": "2025-12-07",
+      "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+     }
+    ]
+   },
+   "e33a8dded7db55cb80cef2e2c56c8bcd1c62db31": {
+    "holds": true,
+    "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+    "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+      "published_date": "2025-12",
+      "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+     },
+     {
+      "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+      "published_date": "2025-12-06",
+      "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+     },
+     {
+      "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+      "published_date": "2025-12-07",
+      "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "55556256dceb837fd8c89f775f5351a526b6377e": {
+    "holds": true,
+    "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+    "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+      "published_date": "2025-12",
+      "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+     },
+     {
+      "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+      "published_date": "2025-12-06",
+      "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+     },
+     {
+      "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+      "published_date": "2025-12-07",
+      "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "fa9d12b917c0301cd91e81b18acc6f63df1cb495": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Employees typically reply to such late-night 'urgent' messages within about four minutes.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Most late-night (after 10pm) work messages marked 'urgent' or 'bit urgent' are not actually urgent.",
+      "sentence": "Most 10pm [urgent] work messages aren't urgent. They're cover.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Most 'bit urgent' messages received after 10pm get answered within minutes but the work on them is only started around 10am the next day.",
+      "sentence": "Most 'bit urgent' messages after 10pm get answered in minutes and worked on at 10am.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Managers send late-night 'urgent' messages mainly so they are covered, i.e. they can later say they flagged the issue the night before, not because the work needs doing that night.",
+      "sentence": "Because the message was never about the sheet. Once your manager hits send, they're covered.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "The timestamp on a sent WhatsApp message serves as evidence that the manager flagged the issue at that time.",
+      "sentence": "Tomorrow they can say \"I flagged it last night\", and the timestamp backs them up.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Sending the late-night message shifts responsibility/blame for the task from the manager to the recipient, while the actual work does not progress until morning.",
+      "sentence": "The work doesn't move till morning. The blame moves in one tap.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Employees typically reply to such late-night 'urgent' messages within about four minutes.",
+      "sentence": "So you reply in four minutes.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "If the recipient replied at 9:55am instead of at night, the supposedly urgent work would not 'burn', i.e. nothing bad would happen.",
+      "sentence": "try replying at 9:55am. Watch what burns.",
+      "type": "mechanism",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I found no data on how fast 'bit urgent' messages sent after 10pm get answered, or on when work on them starts. The closest research is the 2021 email urgency bias study. It found recipients overestimate how urgent after-hours emails are, but it gives no 10am start time.",
+      "sources": [
+       {
+        "url": "https://www.inc.com/jessica-stillman/email-slack-remote-work-scheduling.html",
+        "publisher": "Inc.",
+        "published_date": "2021-01-01",
+        "quote": "Recipients Overestimate the Urgency of After-Hours Emails and It's Really Stressing Them Out, New Study Finds",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "unverifiable",
+      "correct": "WhatsApp does show a time on each sent message. I found no WhatsApp page or announcement saying the timestamp counts as evidence of when the manager flagged the issue. Whether it is accepted as evidence is a legal question, not a product feature.",
+      "sources": []
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "unverifiable",
+      "correct": "I found no source for a typical reply time of about four minutes to late-night urgent messages. An older estimate says 76% of employees reply within the hour. The Indeed survey in the leads covers how often workers are contacted after hours, not how quickly they reply.",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters",
+        "published_date": "2024-09-30",
+        "quote": "An Indeed survey of Indian workers found 88% are regularly contacted outside work hours, and 79% fear career harm if they ignore such messages.",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+     "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+       "published_date": "2025-12",
+       "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+      },
+      {
+       "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+       "published_date": "2025-12-06",
+       "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+      },
+      {
+       "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+       "published_date": "2025-12-07",
+       "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+      }
+     ]
+    },
+    "text_hash": "fa9d12b917c0301cd91e81b18acc6f63df1cb495",
+    "at": "2026-12-06T13:23:58.792301+00:00"
+   },
+   "791467a262c73a6863e72f907ae29cbe4a1cb5ec": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Most after-hours work messages in India are not urgent.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "Most aren't urgent.",
+     "Most of the 'urgent' ones are cover, not fire."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "88% of Indian workers get work messages after hours.",
+      "sentence": "88% of Indian workers get work messages after hours.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Most after-hours work messages in India are not urgent.",
+      "sentence": "Most aren't urgent.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.",
+      "sentence": "Most of the 'urgent' ones are cover, not fire.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "79% of Indian workers fear that ignoring after-hours messages could hurt their career.",
+      "sentence": "79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.",
+      "sentence": "A late night work message rarely moves the work.",
+      "type": "figure",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Mechanism: after-hours 'urgent' messages are mostly not about the work; sending the message transfers the worry to the recipient, who replies within minutes out of fear for their career, while the work itself waits until morning; the sender can then say next day they flagged it, and the timestamp serves as the record. Therefore these messages work as cover for the sender rather than as real urgency.",
+      "sentence": "Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2024-09-30",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters (Indeed survey)",
+        "published_date": "2024-09-30",
+        "quote": "88% of employees are regularly contacted outside work hours.",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "The Indeed survey coverage doesn't say what share of after-hours messages are non-urgent. I found no source for this."
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "unverifiable",
+      "correct": "I found no data showing that most 'urgent' after-hours messages are cover rather than real emergencies."
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-09-30",
+      "sources": [
+       {
+        "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+        "publisher": "People Matters (Indeed survey)",
+        "published_date": "2024-09-30",
+        "quote": "79% of employees worry that not responding to after-hours messages could hurt their career prospects.",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "unverifiable",
+      "correct": "I found no source showing that work typically doesn't progress until the next morning after a late-night message."
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+     "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+       "published_date": "2025-12",
+       "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+      },
+      {
+       "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+       "published_date": "2025-12-06",
+       "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+      },
+      {
+       "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+       "published_date": "2025-12-07",
+       "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+      }
+     ]
+    },
+    "text_hash": "791467a262c73a6863e72f907ae29cbe4a1cb5ec",
+    "at": "2026-12-06T13:25:39.205313+00:00"
+   }
+  },
+  "88% of Indian workers get work messages after hours.": {
+   "id": "c1",
+   "verdict": "supported",
+   "event_date": "2024-09-30",
+   "sources": [
+    {
+     "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+     "publisher": "People Matters (Indeed survey)",
+     "published_date": "2024-09-30",
+     "quote": "88% of employees are regularly contacted outside work hours.",
+     "tier": 2
+    }
+   ]
+  },
+  "Most after-hours work messages in India are not urgent.": {
+   "id": "c2",
+   "verdict": "unverifiable",
+   "correct": "The Indeed survey coverage doesn't say what share of after-hours messages are non-urgent. I found no source for this."
+  },
+  "Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.": {
+   "id": "c3",
+   "verdict": "unverifiable",
+   "correct": "I found no data showing that most 'urgent' after-hours messages are cover rather than real emergencies."
+  },
+  "79% of Indian workers fear that ignoring after-hours messages could hurt their career.": {
+   "id": "c4",
+   "verdict": "supported",
+   "event_date": "2024-09-30",
+   "sources": [
+    {
+     "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+     "publisher": "People Matters (Indeed survey)",
+     "published_date": "2024-09-30",
+     "quote": "79% of employees worry that not responding to after-hours messages could hurt their career prospects.",
+     "tier": 2
+    }
+   ]
+  },
+  "A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.": {
+   "id": "c5",
+   "verdict": "unverifiable",
+   "correct": "I found no source showing that work typically doesn't progress until the next morning after a late-night message."
   }
  },
- "history": [],
- "updated_at": "2026-11-25T03:15:12.366284+00:00"
+ "draft": {
+  "cover": {
+   "headline": "88% of us get [after-hours] work pings. Most aren't urgent.",
+   "sub": "You reply in minutes. The work still waits for morning."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "88% of Indian workers get work messages after hours. Most of the 'urgent' ones are cover, not fire.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "If it isn't a fire, what is it covering?"
+   },
+   {
+    "paragraphs": [
+     "Halfway through dinner, WhatsApp buzzes: \"Can you look at this when you get a chance? Bit urgent.\"",
+     "When you get a chance, but urgent. Okay."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Everyone says a 10pm ping means something is burning. So the plate goes cold and the laptop comes out."
+    ],
+    "why_swipe": "Was it actually on fire?"
+   },
+   {
+    "paragraphs": [
+     "So you reply within minutes. Then everyone logs off, and the sheet gets fixed next morning, after chai."
+    ],
+    "why_swipe": "Then what was the message for?"
+   },
+   {
+    "paragraphs": [
+     "Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.",
+     "And next morning's line writes itself: \"I'd flagged it last night.\""
+    ],
+    "why_swipe": "So why do we jump every time?"
+   },
+   {
+    "paragraphs": [
+     "And it works because we're scared. 79% of Indian workers fear ignoring after-hours messages could hurt their career."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "So the worry lands on your phone. The work doesn't move till morning. Your dinner moves to the microwave."
+    ],
+    "why_swipe": "How do you know if yours were real?"
+   },
+   {
+    "paragraphs": [
+     "Open the last three 'urgent' messages you answered at night, and check when anything moved.",
+     "If nothing moved till the office opened, reply tomorrow at 9:55am. Watch what burns."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open this the next time your phone buzzes with 'bit urgent' after 10pm.",
+   "send": "Send to the friend who answers WhatsApp from the dinner table and still starts the work next morning.",
+   "promise": "How Indian offices really work."
+  },
+  "alt_text": "A seven-slide text post arguing that most late-night 'urgent' work messages in India aren't urgent. It opens with a survey figure: 88% of Indian workers are regularly contacted after hours. It describes a WhatsApp ping during dinner, a quick reply, and the fix still happening next morning after chai. It argues the message moves the worry to you, so the manager can say 'I'd flagged it last night', and that it works because 79% of Indian workers fear ignoring after-hours messages could hurt their career. It ends with a test: check when your last three night-time 'urgent' messages actually moved, and if nothing moved till the office opened, reply at 9:55am and watch what burns.",
+  "claims": [
+   {
+    "text": "88% of Indian workers are regularly contacted outside work hours.",
+    "source_url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887"
+   },
+   {
+    "text": "79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+    "source_url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887"
+   }
+  ],
+  "caption": "A late night work message rarely moves the work. It moves the worry from your manager's phone to yours.\n\nThe timestamp is the real job. By morning it says they flagged it, and that you saw it at 10pm.\n\nSend this to the friend who answers WhatsApp from the dinner table and still starts the work after chai the next morning.",
+  "hashtags": [
+   "#WorkLifeBalance",
+   "#IndianBrands"
+  ],
+  "caption_style": "send",
+  "search_phrase": "late night work message",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": false,
+  "take_dead": false,
+  "notes": [
+   "Could not verify: 'Most after-hours work messages in India are not urgent.'. Cut it, or state it only if a source says it.",
+   "Could not verify: 'Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.'. Cut it, or state it only if a source says it.",
+   "Could not verify: 'A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.'. Cut it, or state it only if a source says it."
+  ],
+  "core_cut": [
+   "Most aren't urgent.",
+   "Most of the 'urgent' ones are cover, not fire."
+  ],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "88% of Indian workers get work messages after hours.",
+    "sentence": "88% of Indian workers get work messages after hours.",
+    "type": "figure",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c2",
+    "text": "Most after-hours work messages in India are not urgent.",
+    "sentence": "Most aren't urgent.",
+    "type": "figure",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c3",
+    "text": "Most of the messages labelled 'urgent' that arrive after hours are cover (a way to shift responsibility) rather than real emergencies.",
+    "sentence": "Most of the 'urgent' ones are cover, not fire.",
+    "type": "figure",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c4",
+    "text": "79% of Indian workers fear that ignoring after-hours messages could hurt their career.",
+    "sentence": "79% of Indian workers fear ignoring after-hours messages could hurt their career.",
+    "type": "figure",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c5",
+    "text": "A late-night work message rarely moves the work; the work in such cases typically does not progress until the next morning.",
+    "sentence": "A late night work message rarely moves the work.",
+    "type": "figure",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c6",
+    "text": "Mechanism: after-hours 'urgent' messages are mostly not about the work; sending the message transfers the worry to the recipient, who replies within minutes out of fear for their career, while the work itself waits until morning; the sender can then say next day they flagged it, and the timestamp serves as the record. Therefore these messages work as cover for the sender rather than as real urgency.",
+    "sentence": "Because the message was never about the sheet. Once your manager hits send, the worry is officially yours.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {
+   "c1": {
+    "id": "c1",
+    "verdict": "supported",
+    "event_date": "2024-09-30",
+    "sources": [
+     {
+      "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+      "publisher": "People Matters (Indeed survey)",
+      "published_date": "2024-09-30",
+      "quote": "88% of employees are regularly contacted outside work hours.",
+      "tier": 2
+     }
+    ]
+   },
+   "c2": {
+    "id": "c2",
+    "verdict": "unverifiable",
+    "correct": "The Indeed survey coverage doesn't say what share of after-hours messages are non-urgent. I found no source for this."
+   },
+   "c3": {
+    "id": "c3",
+    "verdict": "unverifiable",
+    "correct": "I found no data showing that most 'urgent' after-hours messages are cover rather than real emergencies."
+   },
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "event_date": "2024-09-30",
+    "sources": [
+     {
+      "url": "https://www.peoplematters.in/article/organisational-culture/indian-workers-say-yes-to-right-to-disconnect-42887",
+      "publisher": "People Matters (Indeed survey)",
+      "published_date": "2024-09-30",
+      "quote": "79% of employees worry that not responding to after-hours messages could hurt their career prospects.",
+      "tier": 2
+     }
+    ]
+   },
+   "c5": {
+    "id": "c5",
+    "verdict": "unverifiable",
+    "correct": "I found no source showing that work typically doesn't progress until the next morning after a late-night message."
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "None of the premises can be shown false. All four are opinions: a generalization about office life (most late-night 'urgent' messages aren't urgent), a reading of managers' motives (cover), a view of how blame moves at work, and a rhetorical dare (reply at 9:55am and see what burns). None of them says anything checkable about a law, price, contract or market. One related fact backs the take up: India has no right-to-disconnect law. The Right to Disconnect Bill, 2025 is only a private member's bill that was introduced in the Lok Sabha and has not passed. So nothing in law limits after-hours messages or sets out who answers for them. Whether the message actually moves responsibility depends on the workplace, not on any rule, and that fits the post's framing as opinion. Because the post goes live on 2026-12-15, someone should check the bill's status on Digital Sansad before then. The sources here are from December 2025.",
+   "actual_mechanism": "In India, after-hours work messages are not regulated by any statute. The Right to Disconnect Bill, 2025, which would let employees ignore calls and emails outside working hours, was introduced as a private member's bill and has not become law. So whether a 10pm message 'moves blame' or demands a reply depends on company culture and the people involved, not on any legal duty. That leaves the post's claims as a reading of workplace behaviour, not a claim about how a law or product works.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://www.thequint.com/news/webqoof/ncp-sp-leader-supriya-sule-right-to-disconnect-bill-passed-lok-sabha-fact-check",
+     "published_date": "2025-12",
+     "quote": "'The Right to Disconnect Bill, 2025' was introduced in the Lok Sabha as a private member's bill on 5 December... It has only been introduced and not passed in the Lok Sabha."
+    },
+    {
+     "url": "https://www.businesstoday.in/india/story/right-to-disconnect-bill-2025-introduced-in-lok-sabha-what-it-means-for-employees-505419-2025-12-06",
+     "published_date": "2025-12-06",
+     "quote": "Right to Disconnect Bill 2025 introduced in Lok Sabha. What it means for employees"
+    },
+    {
+     "url": "https://www.indiatvnews.com/explainers/right-to-disconnect-bill-explained-what-is-it-and-its-chances-of-becoming-law-and-be-passed-in-parliament-2025-12-07-1020601",
+     "published_date": "2025-12-07",
+     "quote": "Right to Disconnect Bill explained: what is it and its chances of becoming law and be passed in Parliament"
+    }
+   ]
+  },
+  "text_hash": "791467a262c73a6863e72f907ae29cbe4a1cb5ec",
+  "at": "2026-12-06T13:25:39.205313+00:00"
+ }
 }
