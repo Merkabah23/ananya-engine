@@ -1,7 +1,7 @@
 {
  "id": "2026-12-12",
- "status": "planned",
- "due": "2026-12-29T20:30:00+05:30",
+ "status": "rejected",
+ "due": "2026-12-27T20:30:00+05:30",
  "format": "carousel",
  "topic": {
   "title": "UPI pays in two seconds, disputes take paperwork",
@@ -58,8 +58,651 @@
     "because": 4
    },
    "format_fit": "single"
-  }
+  },
+  "shape": "reveal"
  },
- "history": [],
- "updated_at": "2026-11-25T03:15:19.193834+00:00"
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 2 and slide 5: the concert ticket is sent \"to a stranger\", which is a person-to-person transfer. The sources describe the new reason codes for goods or services not received as merchant (P2M) disputes, so the slide 5 flow doesn't clearly cover that case, and the mechanism wobbles. Swap the ticket for a second merchant payment every reader has made, such as paying a small online brand's UPI QR or a site's UPI checkout for something that never came. Keep slide 5 general (\"the same dispute reasons\") rather than naming 'undelivered goods' with the 25 November date. The companion circular that adds the 'not received' code (1064) takes effect on 23 December.",
+     "slide 7: the because is thin and leans on a mirrored pair (\"the pay button was built for speed. Refunds are built for doubt\"). Say the real reason plainly, in the reader's terms. When money comes back, one side says 'I paid' and the other says 'I shipped', and the app can't see the parcel. So it asks the person complaining for paper. That is the insider beat the post is missing. Don't state an app revenue motive as fact; payments versus refunds as a cost the app avoids is enough.",
+     "slide 5: \"demand proof\" is stronger than the source, which says evidence such as payment receipts and purchase invoices is required depending on the dispute category. Rewrite it as the scene the reader will actually hit: a list of reasons to pick from, then a box asking for a receipt or an invoice. That keeps the fact supporting the opinion, makes the slide feel lived rather than reported, and makes slide 6's \"a chat screenshot was never an invoice\" land harder.",
+     "slide 1: \"Every Indian can pay anyone in two seconds\" never says UPI, so a first-time reader has to guess what the post is about. Name it in the line, for example \"Every Indian can UPI anyone in two seconds. Getting that money back still takes a folder.\" Keep the folder image; it's the hook.",
+     "slide 3: every detail is visual. Add one sound on this slide: the payment-success chime going off while the seller's chat still sits on one grey tick. It sharpens the speed-versus-silence contrast the whole post runs on."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "slide 2 and slide 5: the concert ticket is sent \"to a stranger\", which is a person-to-person transfer. The sources describe the new reason codes for goods or services not received as merchant (P2M) disputes, so the slide 5 flow doesn't clearly cover that case, and the mechanism wobbles. Swap the ticket for a second merchant payment every reader has made, such as paying a small online brand's UPI QR or a site's UPI checkout for something that never came. Keep slide 5 general (\"the same dispute reasons\") rather than naming 'undelivered goods' with the 25 November date. The companion circular that adds the 'not received' code (1064) takes effect on 23 December.",
+    "slide 7: the because is thin and leans on a mirrored pair (\"the pay button was built for speed. Refunds are built for doubt\"). Say the real reason plainly, in the reader's terms. When money comes back, one side says 'I paid' and the other says 'I shipped', and the app can't see the parcel. So it asks the person complaining for paper. That is the insider beat the post is missing. Don't state an app revenue motive as fact; payments versus refunds as a cost the app avoids is enough.",
+    "slide 5: \"demand proof\" is stronger than the source, which says evidence such as payment receipts and purchase invoices is required depending on the dispute category. Rewrite it as the scene the reader will actually hit: a list of reasons to pick from, then a box asking for a receipt or an invoice. That keeps the fact supporting the opinion, makes the slide feel lived rather than reported, and makes slide 6's \"a chat screenshot was never an invoice\" land harder.",
+    "slide 1: \"Every Indian can pay anyone in two seconds\" never says UPI, so a first-time reader has to guess what the post is about. Name it in the line, for example \"Every Indian can UPI anyone in two seconds. Getting that money back still takes a folder.\" Keep the folder image; it's the hook.",
+    "slide 3: every detail is visual. Add one sound on this slide: the payment-success chime going off while the seller's chat still sits on one grey tick. It sharpens the speed-versus-silence contrast the whole post runs on."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 3: the sound note from the last round is still open. \"The money is gone before you lock your phone. And the seller's WhatsApp still shows one grey tick.\" is all sight. Add the payment-success chime going off while the chat stays silent, for example: \"The payment chime goes off before you lock your phone. The seller's WhatsApp still shows one grey tick.\" This sharpens the speed-versus-silence contrast the post runs on.",
+     "Settled from last round. Slide 1 now names UPI and keeps the folder. Slide 2 swaps the stranger's ticket for a merchant purchase (an Instagram store shirt), so the dispute flow fits. Slide 5 stays general (\"the same dispute reasons\") and turns \"demand proof\" into the scene of picking a reason and a box asking for a receipt. Slide 7 now gives the plain because (\"I paid\" vs \"I shipped\", the app can't see the parcel) with no revenue motive stated as fact.",
+     "slide 5: keep the receipt box as the reader's typical experience. Don't name specific fields or screens, because the source sets evidence by dispute category and doesn't describe each app's screen."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "So before your next big UPI payment, run one test. Could you show what you bought, from whom, and for how much?",
+      "why": "coach voice, unasked-for advice",
+      "try": "Which means every big UPI payment is quietly asking you one thing. Could you show what you bought, from whom, and for how much?"
+     },
+     {
+      "where": "slide 6",
+      "line": "And that part is genuinely good. Same reasons, same proof, any app. But a chat screenshot was never an invoice.",
+      "why": "engineered triple list, polite 'genuinely good'",
+      "try": "And honestly, that bit's an upgrade. Every app now wants the same proof. But a chat screenshot was never an invoice."
+     }
+    ],
+    "best": "It was faith, with a PIN.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back still takes a folder.",
+    "wit": "It was faith, with a PIN.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 8): 'So before your next big UPI payment, run one test. Could you show what you bought, from whom, and for how much?' reads as coach voice, unasked-for advice. Say it the way he would, e.g. 'Which means every big UPI payment is quietly asking you one thing. Could you show what you bought, from whom, and for how much?' (his register, your words, same facts).",
+    "Not Varun (slide 6): 'And that part is genuinely good. Same reasons, same proof, any app. But a chat screenshot was never an invoice.' reads as engineered triple list, polite 'genuinely good'. Say it the way he would, e.g. 'And honestly, that bit's an upgrade. Every app now wants the same proof. But a chat screenshot was never an invoice.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 8: settled. 'Which means every big UPI payment is asking you one thing' now reads as his observation, not coaching. Keep it as written.",
+     "slide 6: settled. 'And honestly, that bit's an upgrade. Every app now wants the same proof.' gives the mixed-feelings concession in his register without the triple list. It does not repeat slide 5, which covers dispute reasons, not proof. Keep it as written."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [],
+    "best": "If all you have is a WhatsApp chat and a green \"Payment successful\", that wasn't a purchase. It was faith, with a PIN.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back still takes a folder.",
+    "wit": "It was faith, with a PIN.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Getting money back from a UPI payment to a scammy online seller needs paper proof of what you bought, and a WhatsApp chat plus a payment success screen isn't enough.",
+    "reason": "The app can't see whether the parcel was shipped, so with two conflicting claims it asks you for documents like an invoice.",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'takes a folder' is vague, had to guess it means paperwork"
+     },
+     {
+      "slide": 5,
+      "why": "NPCI rules and 25 November dates appear suddenly, not sure what changed or why it matters"
+     },
+     {
+      "slide": 6,
+      "why": "calls it an upgrade right after the receipt demand, then 'but', slightly confusing stance"
+     },
+     {
+      "slide": 9,
+      "why": "'faith, with a PIN' is a clever line but I had to think about what it meant"
+     }
+    ],
+    "ideas": [
+     "UPI refunds for failed online purchases depend on proof of purchase, not just proof of payment"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'The app can't see whether the parcel was shipped, so with two conflicting claims it asks you for documents like an invoice.'. Say the because once, plainly, on one slide, from the reader's side of the screen.",
+    "Unclear (slide 1): a first-time reader got lost here: 'takes a folder' is vague, had to guess it means paperwork. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: NPCI rules and 25 November dates appear suddenly, not sure what changed or why it matters. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: calls it an upgrade right after the receipt demand, then 'but', slightly confusing stance. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 9): a first-time reader got lost here: 'faith, with a PIN' is a clever line but I had to think about what it meant. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All five earlier notes are settled. Slide 1 now says 'proving your case, on paper', which is plain. Slide 5 brings in the 25 November change as something the reader meets inside the app. Slide 6 now holds one stance: fair, with a catch. Slide 7 gives the because once and plainly: the app never saw the parcel. Slide 9 closes on a line a first-time reader gets on the first read.",
+     "slide 5: 'Every app now lists the same reasons since 25 November.' This says a little more than the source. The circular standardises the dispute reasons banks and apps use. It does not say every app shows an identical menu on screen. Fix: 'Since 25 November, the reasons are the same whichever app you use.' That keeps the date and the point and stays as strong as the source. The sentence also reads less awkwardly.",
+     "slide 7: 'your invoice decides' is a touch stronger than how a dispute works, where the invoice is evidence the bank weighs. A small fix keeps the punch and stays true: 'your invoice is what they go by.' The alt text already says this.",
+     "slide 6: 'The catch:' sits close to stock scaffolding. If the writer is touching this slide anyway, a plainer link carries it: 'But a chat screenshot was never an invoice.' Optional; do not rewrite anything else on the slide."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "You open the app's help section. Every app now lists the same reasons since 25 November. You pick one, and it asks for a receipt or invoice.",
+      "why": "scene narration with no turn, stiff 'now lists... since'",
+      "try": "Since 25 November, every app has the same dispute list. Pick your reason. It asks for a receipt or an invoice."
+     },
+     {
+      "where": "slide 8",
+      "line": "Which means every big UPI payment is asking you one thing. Could you show what you bought, from whom, and for how much?",
+      "why": "'which means' explaining, polite quiz-master tone",
+      "try": "So every big UPI payment comes with a quiz. What did you buy, from whom, for how much? And can you show it?"
+     }
+    ],
+    "best": "The money is gone before you lock your phone. And the seller's WhatsApp still shows one grey tick.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back means proving your case, on paper.",
+    "wit": "You just trusted a stranger, very fast.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "UPI makes paying instant, but getting money back from a scam or non-delivery needs proper proof like an invoice, which a WhatsApp chat doesn't give you.",
+    "reason": "The app never sees the parcel or the deal, so when buyer and seller disagree, your invoice is what decides the dispute.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'Same reasons since 25 November' comes from nowhere; unclear what rule or change this refers to"
+     },
+     {
+      "slide": 7,
+      "why": "'App only sees half the story' and the 'I paid / they shipped' dispute is a sudden jump; unclear who decides or what process this is"
+     },
+     {
+      "slide": 8,
+      "why": "'Every big UPI payment is asking you' is vague; unclear what 'big' means or who is asking"
+     }
+    ],
+    "ideas": [
+     "UPI refunds need documentary proof like an invoice, not just a chat screenshot and payment confirmation"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'The app never sees the parcel or the deal, so when buyer and seller disagree, your invoice is what decides the dispute.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Revision note settled. Slide 7 now gives the reason once, plainly, from the reader's side of the screen: \"Because the app saw only one thing: your money leaving.\" It ties straight into the buyer-versus-seller standoff. A first-time reader can say why the proof is their job without re-reading. Keep slide 7 as it is.",
+     "slide 7: The line \"your invoice settles it\" is a touch stronger than the source. The source says evidence such as invoices and receipts is required depending on the dispute type; it does not say the invoice decides the outcome. If the writer touches this line again, use \"your invoice is what you can show\" or \"your invoice is your side of the story\" to stay within the source. This is not a failure as written, since the meaning holds.",
+     "Accepted lines stand; no other changes needed. Ship to the owner."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "You open the app's help section. Every app now lists the same reasons since 25 November. You pick one, and it asks for a receipt or invoice.",
+      "why": "flat scene narration with no punch; the date reads as the hero",
+      "try": "So you open the app's help section. Since 25 November, every app has the same list of reasons. You pick one and it wants a receipt or invoice. For a shirt you bought off Instagram."
+     },
+     {
+      "where": "slide 6",
+      "line": "That part is fair. You know what proof to keep.",
+      "why": "polite and explaining where he'd be quick and blunt",
+      "try": "Fair, honestly. At least now you know what to keep. Except a chat screenshot was never an invoice."
+     },
+     {
+      "where": "slide 8",
+      "line": "Which means every big UPI payment is asking you one thing. Could you show what you bought, from whom, and for how much?",
+      "why": "lesson voice, a coach's question to the reader",
+      "try": "Basically every big UPI payment now comes with a pop quiz: what did you buy, from whom, for how much."
+     },
+     {
+      "where": "slide 4",
+      "line": "It left that easily, so surely it comes back the same way.",
+      "why": "stiff written logic ('surely'), explains the belief instead of letting it land",
+      "try": "It left in two seconds. Obviously it comes back in two seconds."
+     }
+    ],
+    "best": "You just trusted a stranger, very fast.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back means proving your case, on paper.",
+    "wit": "You just trusted a stranger, very fast.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "UPI makes sending money instant, but getting it back after a scam needs proof like an invoice, and a WhatsApp chat screenshot doesn't count as that proof.",
+    "reason": "The app only sees your money leaving, so when you and the seller disagree, your invoice is what decides it.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'Every app lists the same reasons since 25 November' came from nowhere; what reasons, what rule change?"
+     },
+     {
+      "slide": 6,
+      "why": "'That part is fair' unclear what part; the jump to 'chat screenshot was never an invoice' needed a re-read"
+     },
+     {
+      "slide": 7,
+      "why": "'The app saw only one thing' and who settles the dispute is vague; I had to guess who the app is siding with"
+     },
+     {
+      "slide": 9,
+      "why": "'You didn't buy anything you can prove' felt like a leap from the earlier slides; the tone shifts to blaming me as trusting"
+     }
+    ],
+    "ideas": [
+     "UPI refunds need proof of purchase such as an invoice, not chat screenshots"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'The app only sees your money leaving, so when you and the seller disagree, your invoice is what decides it.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Slide 7: the earlier note is settled. The because now sits once, plainly, on one slide: \"Because the app only sees your money leave. It never sees the shirt arrive.\" One optional polish: put both sides of the standoff in view so the reader's side is spoken too. For example: \"You say it never came. The seller says 'I sent it'. The app can't tell who's right.\" Keep \"Your invoice decides.\" as the punch. No other changes are needed."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "You open the app's help section. Every app lists the same reasons since 25 November. You pick one, and it asks for a receipt or invoice.",
+      "why": "flat scene narration, stiff tense, no punch",
+      "try": "So you open the help section. Since 25 November, every app shows the same list of reasons. Pick one. It wants a receipt or an invoice."
+     },
+     {
+      "where": "slide 8",
+      "line": "Which means every big UPI payment is asking you one thing. Could you show what you bought, from whom, and for how much?",
+      "why": "coach voice, written setup",
+      "try": "So every big UPI payment now comes with a quiz. What did you buy, from whom, for how much? Show it."
+     },
+     {
+      "where": "slide 4",
+      "line": "It left that easily, so surely it comes back the same way.",
+      "why": "over-explains the Hinglish line; 'surely' is a written word",
+      "try": "Two seconds to leave. So two seconds to come back, na?"
+     },
+     {
+      "where": "slide 6",
+      "line": "That part is fair. You know what proof to keep.",
+      "why": "stiff, polite throat-clearing before the catch",
+      "try": "Fair enough, at least now you know what to keep."
+     }
+    ],
+    "best": "You just trusted a stranger, very fast.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back means proving your case, on paper.",
+    "wit": "You just trusted a stranger, very fast.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "If you pay someone on UPI and get scammed, you can only get your money back if you can show an invoice or proof of purchase, and a WhatsApp chat screenshot doesn't count.",
+    "reason": "The app only sees money leaving your account, not the goods arriving, so when the seller disputes it, it can't tell who is right and relies on your invoice.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'Same reasons since 25 November' came from nowhere; what changed on that date and which app is unclear"
+     },
+     {
+      "slide": 7,
+      "why": "Jumps to 'the app' and a seller saying 'I sent it' as if a dispute was already underway; had to reread"
+     },
+     {
+      "slide": 8,
+      "why": "'Every big UPI payment is asking you one thing' is abstract; unclear what 'big' means or who is asking"
+     }
+    ],
+    "ideas": [
+     "UPI refunds need documented proof of purchase, not just payment confirmation"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 5,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'The app only sees money leaving your account, not the goods arriving, so when the seller disputes it, it can't tell who is right and relies on your invoice.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  },
+  {
+   "attempt": 6,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Last draft's note on the because is settled. Slide 7 now says it once, plainly, from the reader's side: \"your UPI app only saw money leave your account. It has no idea whether a shirt reached your door.\" A first-time reader can now say both the point and the reason. Keep this slide exactly as it is.",
+     "The edit didn't break anything. Slide 7 (why the proof is yours) and slide 8 (the test) do different jobs and don't repeat. No new invented specifics, no 'I', and the mechanism stays within what the sources support. No further changes needed for this pass.",
+     "Optional, only if you touch slide 3 again: every detail in the post is something you see. One small sound or touch beat would make the scene land harder, such as the phone's payment 'ding' going off before you've even locked it. Don't add a time or an amount. This is not required to pass."
+    ]
+   }
+  },
+  {
+   "attempt": 6,
+   "varun": {
+    "pass": false,
+    "score": 3,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "You open the app's help section. Every app lists the same reasons since 25 November. You pick one, and it asks for a receipt or invoice.",
+      "why": "flat scene narration with no punch, stiff tense",
+      "try": "Open the app's help section. Since 25 November, every app shows the same list of reasons. Pick one, and it wants a receipt or an invoice. Feelings not accepted."
+     },
+     {
+      "where": "slide 8",
+      "line": "Which means every big UPI payment is asking you one thing. Could you show what you bought, from whom, and for how much?",
+      "why": "stiff 'from whom', engineered triple list, coach tone",
+      "try": "So every big UPI payment comes with a pop quiz. Can you prove who sold you what, and for how much?"
+     },
+     {
+      "where": "slide 7",
+      "line": "So showing what you paid for becomes your job.",
+      "why": "over-explained, restates the turn after it landed",
+      "try": "Because your UPI app only saw money leave. Whether a shirt ever reached your door, it has no clue. That part's on you."
+     }
+    ],
+    "best": "You just trusted a stranger, very fast.",
+    "claim": "Every Indian can UPI anyone in two seconds. Getting that money back means proving your case, on paper.",
+    "wit": "You just trusted a stranger, very fast.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 6,
+   "reader": {
+    "point": "Sending money by UPI is instant, but getting it back after a scam means you must prove what you bought, and a chat screenshot isn't proof.",
+    "reason": "Because the UPI app only sees money leaving your account, not whether the goods arrived, so the burden of proof falls on you.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'Every app lists the same reasons since 25 November' came from nowhere; what rule or date is this?"
+     },
+     {
+      "slide": 5,
+      "why": "Unclear which help section or dispute reasons are meant, and why a receipt is asked for"
+     },
+     {
+      "slide": 6,
+      "why": "'That part is fair' then 'the catch' felt like a sudden turn; had to re-read to see what is fair"
+     }
+    ],
+    "ideas": [
+     "UPI refunds need proof of purchase, which a chat screenshot doesn't give"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 6,
+   "problems": [
+    "Unclear: a first-time reader took the reason as 'Because the UPI app only sees money leaving your account, not whether the goods arrived, so the burden of proof falls on you.'. Say the because once, plainly, on one slide, from the reader's side of the screen."
+   ]
+  }
+ ],
+ "updated_at": "2026-12-18T10:46:14.076188+00:00",
+ "sources": [
+  {
+   "url": "https://teamleaseregtech.com/updates/article/61096/npci-standardisation-of-upi-dispute-management-rules-in-urcs/",
+   "fact": "NPCI's 4 Nov 2026 circular standardises UPI dispute rules in URCS from 25 Nov 2026. It sets evidence requirements by dispute category, including purchase invoices and payment receipts.",
+   "stance": "Supports the 'standardised reasons and evidence' part of the post. It says nothing about app incentives or who carries the burden of proof. This is a secondary legal-update summary, not NPCI's own text.",
+   "excerpt": "The revised dispute management rules will be implemented in URCS with effect from November 25, 2026. // The circular also prescribes supporting evidence requirements, including customer complaints, payment receipts, purchase invoices, FIR/NCRP copies and customer confirmations, depending on the dispute category. // Reason Code 1084 – Duplicate/Multiple Transaction has been discontinued.",
+   "date": "2026-11-05"
+  },
+  {
+   "url": "https://teamleaseregtech.com/updates/article/61113/npci-revises-dispute-routing-logic-for-upi-p2m-transactions-in-urcs",
+   "fact": "A companion NPCI circular dated 4 Nov 2026 adds reason code 1064 for goods or services not provided or received. It routes applicable P2M disputes to the Payee PSP bank, and existing timelines and compensation rules stay unchanged.",
+   "stance": "Neutral to partly supporting. It confirms a standard 'goods not received' reason code, and that disputes go to the merchant's PSP. It says nothing about incentives or the burden of proof. Its effective date (23 Dec 2026) differs from the 25 Nov date in the news peg, which belongs to the other circular.",
+   "excerpt": "goods/services not provided or received (1064) // applicable P2M disputes will be routed to the Payee Payment Service Provider (PSP) Bank instead of the Beneficiary Bank. // All existing dispute management rules, timelines, RBI-prescribed turnaround times // will come into effect from December 23, 2026.",
+   "date": "2026-11-05"
+  }
+ ],
+ "verification_cache": {},
+ "draft": {
+  "cover": {
+   "headline": "Paying by UPI takes two seconds. [Getting it back] takes proof.",
+   "sub": "Since 25 November, the refund side has its own checklist."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Every Indian can UPI anyone in two seconds. Getting that money back means proving your case, on paper.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Why would getting money back be slower than paying it?"
+   },
+   {
+    "paragraphs": [
+     "You pay an Instagram store ₹3,500 for a shirt that never ships."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "The money is gone before you lock your phone. And the seller's WhatsApp still shows one grey tick."
+    ],
+    "why_swipe": "What do we all tell ourselves next?"
+   },
+   {
+    "paragraphs": [
+     "Then we all say the same thing. \"UPI hai na, paisa wapas aa jayega.\" It left that easily, so surely it comes back the same way."
+    ],
+    "why_swipe": "Does the money really come back as easily as it left?"
+   },
+   {
+    "paragraphs": [
+     "You open the app's help section. Every app lists the same reasons since 25 November. You pick one, and it asks for a receipt or invoice."
+    ],
+    "why_swipe": "Is that good news or bad news?"
+   },
+   {
+    "paragraphs": [
+     "That part is fair. You know what proof to keep.",
+     "The catch: a chat screenshot was never an invoice."
+    ],
+    "why_swipe": "So why is the proof your job?"
+   },
+   {
+    "paragraphs": [
+     "Because your UPI app only saw money leave your account. It has no idea whether a shirt reached your door.",
+     "So showing what you paid for becomes your job."
+    ],
+    "why_swipe": "How do you know if you're covered?"
+   },
+   {
+    "paragraphs": [
+     "Which means every big UPI payment is asking you one thing. Could you show what you bought, from whom, and for how much?"
+    ],
+    "why_swipe": "What if the answer is no?"
+   },
+   {
+    "paragraphs": [
+     "If all you have is a WhatsApp chat and a green \"Payment successful\", you didn't buy anything you can prove.",
+     "You just trusted a stranger, very fast."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Come back to this before you pay an Instagram seller you've never bought from.",
+   "send": "Send to the friend who pays online sellers by UPI and never keeps a single invoice.",
+   "promise": "How the things we use every day really work."
+  },
+  "alt_text": "A nine-slide text post from Above MRP. It argues that UPI made paying instant, but getting money back means proving your case on paper. It gives an everyday example: an Instagram shirt that never ships, while the seller's chat sits on one grey tick. It notes that since NPCI's new rules came in on 25 November 2026, every app shows the same list of dispute reasons and asks for a receipt or invoice. It calls that fair, because you know what proof to keep, but says a chat screenshot was never an invoice. It explains why the proof is your job: your UPI app only saw money leave your account and has no idea whether the shirt ever reached your door, so showing what you paid for falls to you. It ends by saying every big UPI payment asks whether you can show what you bought, from whom and for how much. If all you have is a chat and a success screen, you just trusted a stranger, very fast.",
+  "claims": [
+   {
+    "text": "Since 25 November 2026, NPCI's new rules standardise UPI dispute reasons across banks and apps.",
+    "source_url": "https://teamleaseregtech.com/updates/article/61096/npci-standardisation-of-upi-dispute-management-rules-in-urcs/"
+   },
+   {
+    "text": "Depending on the dispute reason, supporting evidence such as payment receipts and purchase invoices is required.",
+    "source_url": "https://teamleaseregtech.com/updates/article/61096/npci-standardisation-of-upi-dispute-management-rules-in-urcs/"
+   }
+  ]
+ }
 }

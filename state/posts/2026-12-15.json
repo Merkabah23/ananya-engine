@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15",
- "status": "planned",
- "due": "2026-12-31T20:30:00+05:30",
+ "status": "uploaded",
+ "due": "2026-12-27T20:30:00+05:30",
  "format": "carousel",
  "topic": {
   "title": "We fight the fees we can see",
@@ -41,8 +41,1707 @@
     "because": 5
    },
    "format_fit": "carousel"
+  },
+  "shape": "contrarian"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 9: \"Then tell me again about the ₹10\" brings in \"me\" on a post marked pure observation (lived is false). The loan-app test also misses readers who have never taken a loan. Keep \"So the fee you fight is rarely the fee that costs you most\" as the line to quote. Then make the dare one the whole audience can run, with no \"me\", e.g. \"Open your last card statement and find the annual fee. Now go complain about the ₹10.\"",
+     "slide 5: the source has a stronger fact you left out. Any charge not listed in the Key Facts Statement can never be charged later. Add it plainly (\"Anything not on it, they can't charge you later.\"). Slide 6's cookie-popup jab then lands harder: the rules gave you a shield and you swiped it away. Keep it to this one fact and don't add more RBI detail.",
+     "slides 3-4: these two short slides break the scene in half. Merge them into one slide that runs straight on: \"Then the same you takes a personal loan on an app in thirty seconds. Scroll, scroll, 'I agree'. The ₹5,000 processing fee was right there.\" That leaves slide 6 as the only one-line punch in the middle and makes the run sound less like stacked one-liners.",
+     "slide 7: \"the pre-ticked insurance on your flight booking\" could read as a claim about how airlines work today, and pre-ticked add-ons have faced consumer-rule pushback. Make it the reader's habit instead, e.g. \"the travel insurance add-on you clicked past on your flight booking\". The example stays and the mechanism risk goes.",
+     "slide 1: \"Swipe to read →\" is filler. The claim already pulls the swipe, so cut it. On slide 8, \"Because it isn't about the amount\" leans on the quiet reveal turn. Say the reason straight and with confidence, e.g. \"Because the amount was never the point. A ₹10 fee on a screen you open every day feels like an insult.\" Keep the paperwork line, which is the best sentence in the post."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 9",
+      "line": "So the fee you fight is rarely the fee that costs you most.",
+      "why": "lesson voice, hedged with 'rarely'",
+      "try": "The fee you fight isn't the fee eating your money."
+     }
+    ],
+    "best": "You closed it faster than a cookie popup.",
+    "claim": "Everyone says Indians are careful with money. We're careful with ₹10.",
+    "wit": "You closed it faster than a cookie popup.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 0,
+   "reader": {
+    "point": "People get angry about tiny fees like ₹10 that they see often, but ignore much bigger fees like loan processing charges because they see them once, so the fee you fight isn't the one that costs you most.",
+    "reason": "Because how much a fee bothers you depends on how often you see it and how it feels on screen, not on the amount.",
+    "lost": [
+     {
+      "slide": 5,
+      "why": "'And someone did' comes from nowhere; unclear who did what, I had to guess it meant someone put the fees in writing"
+     },
+     {
+      "slide": 6,
+      "why": "'You closed it' is a jump; I had to link it to the Key Facts Statement from the previous slide"
+     }
+    ],
+    "ideas": [
+     "We fight small, frequent fees like ₹10 but ignore big one-time fees like loan processing charges, because of how often we see them"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "Unclear (slide 5): a first-time reader got lost here: 'And someone did' comes from nowhere; unclear who did what, I had to guess it meant someone put the fees in writing. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: 'You closed it' is a jump; I had to link it to the Key Facts Statement from the previous slide. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "Both notes from the last draft are fixed. Slide 5 now picks up directly from the ₹5,000 fee on slide 4 ('And that fee wasn't hidden'), so the reader knows who put the charges in writing and why. Slide 6 now names 'that statement', so it clearly points back to the Key Facts Statement. The joke still lands: 'faster than a cookie popup'.",
+     "slide 5: optional tightening. Slide 4 already says the fee 'was right there', so 'And that fee wasn't hidden' says it a second time. You could open with 'It was in writing, too.' and keep the RBI line as it is. The RBI wording matches the source: Key Facts Statement before signing, every charge listed."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 9",
+      "line": "So the fee you fight is rarely the fee that costs you most.",
+      "why": "hedged lesson voice; 'rarely' softens the verdict and it sums up what slide 8 already landed",
+      "try": "The fee you fight is never the one that hurts you."
+     }
+    ],
+    "best": "You screenshot the bill, send it to the group, and switch apps for a week. On principle.",
+    "claim": "Everyone says Indians are careful with money. We're careful with ₹10.",
+    "wit": "You closed that statement faster than a cookie popup.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "reader": {
+    "point": "We fight small, visible fees like a ₹10 platform fee but ignore much bigger fees on loans, cards and insurance, so the fee we fight is rarely the one that costs us most.",
+    "reason": "Because small fees on screens we see daily feel like an insult, while a big fee seen once feels like paperwork.",
+    "lost": [],
+    "ideas": [
+     "We fight tiny visible fees but ignore big one-time fees that cost more"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 1,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Wrong: 'Food delivery apps in India charge a platform fee of about ₹10 per order.'. What's true: The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026..",
+     "Could not verify: 'Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Some personal loan apps charge a processing fee of around ₹5,000.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Credit card annual fees are typically first noticed by customers on their statement.'. Cut it, or state it only if a source says it.",
+     "Wrong: 'Flight booking platforms in India offer travel insurance pre-ticked by default.'. What's true: IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it.."
+    ],
+    "core_cut": [
+     "The ₹5,000 processing fee was right there."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Food delivery apps in India charge a platform fee of about ₹10 per order.",
+      "sentence": "A food app adds a ₹10 platform fee and you take it personally.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.",
+      "sentence": "Then the same you takes a personal loan on an app in thirty seconds.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Some personal loan apps charge a processing fee of around ₹5,000.",
+      "sentence": "The ₹5,000 processing fee was right there.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Credit card annual fees are typically first noticed by customers on their statement.",
+      "sentence": "Same with the credit card annual fee you first meet on your statement.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "Flight booking platforms in India offer travel insurance pre-ticked by default.",
+      "sentence": "Or the pre-ticked insurance on your flight booking.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Mechanism: a small fee on a screen seen daily feels like an insult while a large fee seen once feels like paperwork, so people contest small recurring fees and overlook large one-off fees, meaning the fee people fight is rarely the costliest one.",
+      "sentence": "Because it isn't about the amount. A ₹10 fee on a screen you open every day feels like an insult. A ₹5,000 fee you see once feels like paperwork.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "contradicted",
+      "event_date": "2023-08-01",
+      "correct": "The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026.",
+      "sources": [
+       {
+        "url": "https://www.businesstoday.in/technology/story/swiggy-hikes-platform-fee-to-rs-1758-per-order-follows-zomatos-recent-increase-522031-2026-03-24",
+        "publisher": "Business Today",
+        "published_date": "2026-03-24",
+        "quote": "Swiggy hikes platform fee to Rs 17.58 per order; follows Zomato's recent increase",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "Key Facts Statement (KFS) for Loans & Advances",
+        "tier": 1
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+      "sources": [
+       {
+        "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+        "publisher": "Business Standard",
+        "published_date": "2024-04-15",
+        "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "contradicted",
+      "event_date": "2019-09-27",
+      "correct": "IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it.",
+      "sources": [
+       {
+        "url": "https://www.mondaq.com/india/dodd-frank-consumer-protection-act/1650976/the-end-of-the-pre-ticked-box-ccpas-latest-step-towards-protecting-consumers",
+        "publisher": "Mondaq",
+        "published_date": "2025-01-01",
+        "quote": "IRDAI vide its circular dated September 27, 2019 prohibited travel portals from automatically adding and selling insurance using pre-checked boxes.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+     "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+       "published_date": "2024-04-15",
+       "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+      },
+      {
+       "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+       "published_date": "2024-04-15",
+       "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+      },
+      {
+       "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+       "published_date": "2023-11-30",
+       "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+      },
+      {
+       "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+       "published_date": "2023-09",
+       "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+      }
+     ]
+    },
+    "text_hash": "4625a35993749f5f703e5de6a58da4dbcbe0c707",
+    "at": "2026-12-18T10:51:34.989753+00:00"
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Wrong: 'Food delivery apps in India charge a platform fee of about ₹10 per order.'. What's true: The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026..",
+    "Could not verify: 'Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.'. Cut it, or state it only if a source says it.",
+    "Could not verify: 'Some personal loan apps charge a processing fee of around ₹5,000.'. Cut it, or state it only if a source says it.",
+    "Could not verify: 'Credit card annual fees are typically first noticed by customers on their statement.'. Cut it, or state it only if a source says it.",
+    "Wrong: 'Flight booking platforms in India offer travel insurance pre-ticked by default.'. What's true: IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it..",
+    "'The ₹5,000 processing fee was right there.' is what the take rests on. Don't delete it and carry on: rebuild the reason on what the sources say. If no source supports a reason, the take is dropped."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": false,
+    "violations": [
+     "7 (caused by this revision): slide 4 \"Scroll, scroll, \"I agree\". ... You were already on the next screen.\" repeats slide 3's \"taps \"I agree\" without reading a line\". Slide 6 \"You closed that statement faster than a cookie popup.\" then makes the same 'you didn't read it' point a third time. Slides 3 to 6 now spend four cards on one beat."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 3,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 2,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All earlier fact notes are settled. The ₹10 fee is now \"₹15 plus GST\", which matches the ₹14.90 base. The thirty-seconds line, the ₹5,000 fee, the credit-card line and the travel-insurance line are gone. The reason is rebuilt on the RBI Key Facts Statement and the APR, which the source supports. Keep all of that as it is.",
+     "Slides 3 and 4: merge them into one slide so the 'I agree' moment happens once. For example: \"Then the same you takes a personal loan. Scroll, scroll, 'I agree'. The processing fee was on that screen.\" That keeps the pivot and the first mention of the fee, and cuts the repeat.",
+     "Slides 5 and 6: slide 5 already says the fee wasn't hidden, so slide 6 is the third time we hear you skipped it. Fold the cookie-popup line into the end of slide 5 (\"...with every charge on it. You closed it faster than a cookie popup.\") and delete slide 6. The wit stays and the post loses a dead card.",
+     "Slide 5: the source has a sharper receipt you haven't used. Any charge not listed in the KFS cannot be charged later. One short line of that, said plainly, would carry the 'it was all there' point better than restating it, and it is fully sourced. Do not add any processing-fee amount; no source gives one.",
+     "Slide 7 to 8: once the cuts above are made, check that slide 7 (\"Nobody posted a screenshot of that.\") still leads straight into slide 8's \"Because it isn't about the amount.\" That handoff is the post's because, so make sure it reads as one thought across the swipe."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "7 (caused by this revision): slide 4 \"Scroll, scroll, \"I agree\". ... You were already on the next screen.\" repeats slide 3's \"taps \"I agree\" without reading a line\". Slide 6 \"You closed that statement faster than a cookie popup.\" then makes the same 'you didn't read it' point a third time. Slides 3 to 6 now spend four cards on one beat.",
+    "Slides 3 and 4: merge them into one slide so the 'I agree' moment happens once. For example: \"Then the same you takes a personal loan. Scroll, scroll, 'I agree'. The processing fee was on that screen.\" That keeps the pivot and the first mention of the fee, and cuts the repeat.",
+    "Slides 5 and 6: slide 5 already says the fee wasn't hidden, so slide 6 is the third time we hear you skipped it. Fold the cookie-popup line into the end of slide 5 (\"...with every charge on it. You closed it faster than a cookie popup.\") and delete slide 6. The wit stays and the post loses a dead card.",
+    "Slide 5: the source has a sharper receipt you haven't used. Any charge not listed in the KFS cannot be charged later. One short line of that, said plainly, would carry the 'it was all there' point better than restating it, and it is fully sourced. Do not add any processing-fee amount; no source gives one.",
+    "Slide 7 to 8: once the cuts above are made, check that slide 7 (\"Nobody posted a screenshot of that.\") still leads straight into slide 8's \"Because it isn't about the amount.\" That handoff is the post's because, so make sure it reads as one thought across the swipe."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "All five notes are settled. Slide 3 now holds the single 'I agree' moment. The old repeat slide is gone, and the cookie-popup line closes a card. The 'can't be charged later' receipt is in, with no fee amount added. 'Nobody posted a screenshot of that.' hands straight to 'Because it isn't about the amount.' across the swipe.",
+     "slide 4 (optional polish, not blocking): 'And that fee wasn't hidden.' echoes slide 3's last line, 'The processing fee was on that screen.' Open slide 4 on the rule instead, for example 'It had to be there. Since 2024, the RBI makes every lender...', so the card moves forward rather than confirming the line before it."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 8",
+      "line": "The fee you fight is rarely the fee that costs you most.",
+      "why": "LinkedIn lesson in a mirrored pair, hedged with 'rarely'",
+      "try": "You fought the wrong fee."
+     },
+     {
+      "where": "slide 7",
+      "line": "Because it isn't about the amount. A ₹15 fee on a screen you open every day feels like an insult.",
+      "why": "Over-explained. The 'it isn't X' reveal turn doesn't belong in a contrarian.",
+      "try": "₹15 on a screen you open every day feels like an insult."
+     }
+    ],
+    "best": "Nobody posted a screenshot of that.",
+    "claim": "Everyone says Indians are careful with money. We're careful with ₹15.",
+    "wit": "Nobody posted a screenshot of that.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "People get angry over a small ₹15 app fee but ignore the much bigger charges, like the processing fee, listed in their loan's Key Facts Statement.",
+    "reason": "A small fee on an app you use daily feels like an insult, while a one-time loan fee feels like paperwork, so we react to how it feels and not to the amount.",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "APR appears suddenly; 'one number that counts every charge' is not explained, and the screenshot joke is a bit of a jump"
+     },
+     {
+      "slide": 5,
+      "why": "'Any charge left off can't be taken later' is a claim I have to take on trust, and the cookie popup line is slightly unclear"
+     }
+    ],
+    "ideas": [
+     "We fight small visible fees but ignore the bigger loan fees, because of how they feel, and the Key Facts Statement shows them all"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 3,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "A food delivery app raised its platform fee to ₹15 plus GST.",
+      "sentence": "A food app pushes its platform fee to ₹15 plus GST and you take it personally.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "The Key Facts Statement a lender gives before a personal loan is signed lists the processing fee.",
+      "sentence": "The processing fee was on that screen.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Under RBI rules, a lender cannot charge the borrower any fee that was left off the Key Facts Statement.",
+      "sentence": "Any charge left off it can't be taken later.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "The Key Facts Statement shows the APR, a single figure that includes every charge the lender takes.",
+      "sentence": "It even showed the APR, one number that counts every charge the lender takes.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "The processing fee on a personal loan is typically far larger in rupees than a ₹15 app platform fee, so it costs borrowers more.",
+      "sentence": "The fee you fight is rarely the fee that costs you most.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Premises: people react strongly to small fees on apps they use daily (₹15 platform fee); the loan processing fee is disclosed once in the Key Facts Statement but borrowers click past it; the processing fee is far larger than ₹15. Conclusion: Indians are careful with small, frequently seen fees rather than with money in general.",
+      "sentence": "Indians aren't careful with money, only with small fees. We fight over ₹15 and sign the loan page unread.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "Key Facts Statement (KFS) for Loans & Advances",
+        "tier": 1
+       }
+      ]
+     },
+     "c2": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+      "sources": [
+       {
+        "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+        "publisher": "Business Standard",
+        "published_date": "2024-04-15",
+        "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+        "tier": 2
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2025-09-03",
+      "correct": "Swiggy raised its platform fee to ₹15 per order in early September 2025. Business Today reported this as the third rise in three weeks. Zomato's fee was ₹14.90 pre-GST by March 2026, so the ₹15 figure is a past event, and the claim is framed as past. Reports differ on whether Swiggy's ₹15 included GST.",
+      "sources": [
+       {
+        "url": "https://www.businesstoday.in/latest/corporate/story/swiggy-increases-platform-fee-to-rs15-per-order-marking-3rd-rise-in-3-weeks-492357-2025-09-03",
+        "publisher": "Business Today",
+        "published_date": "2025-09-03",
+        "quote": "Swiggy increases platform fee to Rs15 per order, marking 3rd rise in 3 weeks",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The RBI's KFS format lists the loan's fees, including the processing fee. This is from my knowledge of the format. The fetched circular text did not show the processing-fee line, so I could not quote it.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "The KFS shall also include a computation sheet of annual percentage rate (APR).",
+        "tier": 1
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "Fees not listed in the KFS cannot be charged at any stage of the loan. The circular allows an exception where the borrower gives explicit consent. This applies to loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "cannot be charged by the REs to the borrower at any stage during the term of the loan",
+        "tier": 1
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The KFS includes an APR that covers all charges the lender levies. Charges collected for third parties are also counted in the APR and are shown separately.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "APR will include all charges which are levied by the RE.",
+        "tier": 1
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "correct": "Personal-loan processing fees are usually a percentage of the loan, commonly about 1–3%. That is thousands of rupees on a typical loan, far more than a ₹15 platform fee. This comes from general knowledge, and I did not fetch a source for it.",
+      "sources": []
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+     "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+       "published_date": "2024-04-15",
+       "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+      },
+      {
+       "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+       "published_date": "2024-04-15",
+       "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+      },
+      {
+       "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+       "published_date": "2023-11-30",
+       "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+      },
+      {
+       "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+       "published_date": "2023-09",
+       "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+      }
+     ]
+    },
+    "text_hash": "c9ce3d664bf3b55a1a74df7fa069055bd8ccf815",
+    "at": "2026-12-18T10:54:23.576813+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-18T10:54:37.486847+00:00",
+ "sources": [
+  {
+   "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+   "fact": "RBI's April 2024 circular requires lenders to give every prospective borrower a Key Facts Statement before the loan contract is signed. All charges must appear in it, and any charge left out cannot be levied later. This is a regulatory protection, and it does not show whether borrowers actually read the statement.",
+   "stance": "neutral: the circular covers disclosure rules only. It says nothing about why people react differently to small recurring fees and large one-time fees.",
+   "excerpt": "REs shall provide a KFS to all prospective borrowers to help them take an informed view before executing the loan contract; The KFS shall also be included as a summary box to be exhibited as part of the loan agreement.; Any fees, charges, etc. which are not mentioned in the KFS, cannot be charged by the REs to the borrower at any stage; APR will include all charges which are levied by the RE.; all new retail and MSME term loans sanctioned on or after October 1, 2024",
+   "date": "2024-04-15"
+  },
+  {
+   "url": "https://www.etvbharat.com/en/bharat/cost-of-convenience-zomato-swiggy-under-fire-over-high-fees-and-commissions-enn26012005143",
+   "fact": "Indian food-delivery platform fees rose from ₹2 per order in 2023 to ₹10 in 2024, and users and commentators criticised the fees publicly. The article does not mention a ₹15 fee.",
+   "stance": "neutral: it documents the public anger over app fees. It does not address loan fees or the psychological reason the post gives.",
+   "excerpt": "rose from ₹2 per order in 2023 to ₹10 in 2024; Zomato's CFO reportedly said the company was \"experimenting\" with platform fees to test demand sensitivity.; User Ranjan accused Swiggy of a \"dark pattern,\" alleging it changed fees under the label of packaging charges, and called the practice \"so unethical.\"; Nandita Das said, \"Convenience should not come at the cost of dignity and fairness.\"",
+   "date": "2026-01-20"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] Indians aren't careful with money, only with [small fees]\nWe fight over ₹15 and sign the loan page unread.\n \n\n[slide 1] Everyone says Indians are careful with money. We're careful with ₹15.\nSwipe to read →\n\n[slide 2] A food app pushes its platform fee to ₹15 plus GST and you take it personally.\nYou screenshot the bill, share it, switch apps for a week. On principle.\n\n[slide 3] Then the same you takes a personal loan. Scroll, scroll, \"I agree\". The processing fee was on that screen.\n\n[slide 4] And that fee wasn't hidden. Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.\n\n[slide 5] Any charge left off it can't be taken later. You closed it faster than a cookie popup.\n\n[slide 6] It even showed the APR, one number that counts every charge the lender takes.\nNobody posted a screenshot of that.\n\n[slide 7] Because it isn't about the amount. A ₹15 fee on a screen you open every day feels like an insult.\nA processing fee you see once feels like paperwork.\n\n[slide 8] The fee you fight is rarely the fee that costs you most.\nOpen your loan's Key Facts Statement and find the processing fee. Tell me again about the ₹15.\n\n[end card] Read it again before you tap 'I agree' on your next loan.\nSend to the friend who switched apps over ₹15 and has never read their loan agreement.\n\n[caption] You fight the platform fee you see daily and click past the processing fee on your personal loan.\n\n\"Bhai, ₹15 platform fee? Uninstall.\" Same bhai, same week, signs a loan without scrolling.\n\nSend this to the friend who switched apps over ₹15 and has never once read their loan agreement.\n\n[alt text] A seven-slide text post arguing that Indians are not careful with money in general, only with small fees they see often. It contrasts anger over a ₹15 food-app platform fee with agreeing to a personal loan without reading it. It notes that the processing fee was not hidden, because the RBI requires lenders to give a Key Facts Statement listing every charge before signing, that any charge left off it cannot be taken later, and that it shows the APR, yet people close it faster than a cookie popup. It explains that a small fee seen every day feels like an insult while a fee seen once feels like paperwork, and closes by daring the reader to find their own loan's processing fee and compare it with ₹15.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+     "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+     "type": "feature",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c2",
+     "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+     "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+     "type": "feature",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c3",
+     "text": "A food delivery app raised its platform fee to ₹15 plus GST.",
+     "sentence": "A food app pushes its platform fee to ₹15 plus GST and you take it personally.",
+     "type": "event",
+     "core": false,
+     "framed_as": "past"
+    },
+    {
+     "id": "c4",
+     "text": "The Key Facts Statement a lender gives before a personal loan is signed lists the processing fee.",
+     "sentence": "The processing fee was on that screen.",
+     "type": "feature",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c5",
+     "text": "Under RBI rules, a lender cannot charge the borrower any fee that was left off the Key Facts Statement.",
+     "sentence": "Any charge left off it can't be taken later.",
+     "type": "feature",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c6",
+     "text": "The Key Facts Statement shows the APR, a single figure that includes every charge the lender takes.",
+     "sentence": "It even showed the APR, one number that counts every charge the lender takes.",
+     "type": "feature",
+     "core": false,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c7",
+     "text": "The processing fee on a personal loan is typically far larger in rupees than a ₹15 app platform fee, so it costs borrowers more.",
+     "sentence": "The fee you fight is rarely the fee that costs you most.",
+     "type": "figure",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c8",
+     "text": "Premises: people react strongly to small fees on apps they use daily (₹15 platform fee); the loan processing fee is disclosed once in the Key Facts Statement but borrowers click past it; the processing fee is far larger than ₹15. Conclusion: Indians are careful with small, frequently seen fees rather than with money in general.",
+     "sentence": "Indians aren't careful with money, only with small fees. We fight over ₹15 and sign the loan page unread.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "Food delivery apps in India charge a platform fee of about ₹10 per order.": {
+   "id": "c1",
+   "verdict": "contradicted",
+   "event_date": "2023-08-01",
+   "correct": "The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026.",
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/technology/story/swiggy-hikes-platform-fee-to-rs-1758-per-order-follows-zomatos-recent-increase-522031-2026-03-24",
+     "publisher": "Business Today",
+     "published_date": "2026-03-24",
+     "quote": "Swiggy hikes platform fee to Rs 17.58 per order; follows Zomato's recent increase",
+     "tier": 2
+    }
+   ]
+  },
+  "Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.": {
+   "id": "c2",
+   "verdict": "unverifiable",
+   "correct": "I did not research this claim, so I can't confirm or contradict it."
+  },
+  "Some personal loan apps charge a processing fee of around ₹5,000.": {
+   "id": "c3",
+   "verdict": "unverifiable",
+   "correct": "I did not research this claim, so I can't confirm or contradict it."
+  },
+  "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.": {
+   "id": "c4",
+   "verdict": "supported",
+   "event_date": "2024-04-15",
+   "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+   "sources": [
+    {
+     "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+     "publisher": "Reserve Bank of India",
+     "published_date": "2024-04-15",
+     "quote": "Key Facts Statement (KFS) for Loans & Advances",
+     "tier": 1
+    }
+   ]
+  },
+  "The RBI-mandated Key Facts Statement lists every charge on the loan.": {
+   "id": "c5",
+   "verdict": "supported",
+   "event_date": "2024-04-15",
+   "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+   "sources": [
+    {
+     "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+     "publisher": "Business Standard",
+     "published_date": "2024-04-15",
+     "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+     "tier": 2
+    }
+   ]
+  },
+  "Credit card annual fees are typically first noticed by customers on their statement.": {
+   "id": "c6",
+   "verdict": "unverifiable",
+   "correct": "I did not research this claim, so I can't confirm or contradict it."
+  },
+  "Flight booking platforms in India offer travel insurance pre-ticked by default.": {
+   "id": "c7",
+   "verdict": "contradicted",
+   "event_date": "2019-09-27",
+   "correct": "IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it.",
+   "sources": [
+    {
+     "url": "https://www.mondaq.com/india/dodd-frank-consumer-protection-act/1650976/the-end-of-the-pre-ticked-box-ccpas-latest-step-towards-protecting-consumers",
+     "publisher": "Mondaq",
+     "published_date": "2025-01-01",
+     "quote": "IRDAI vide its circular dated September 27, 2019 prohibited travel portals from automatically adding and selling insurance using pre-checked boxes.",
+     "tier": 3
+    }
+   ]
+  },
+  "_skeptic": {
+   "ab2edd78a52330d390d265c969244c82ebfc5dfd": {
+    "holds": true,
+    "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+    "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "published_date": "2024-04-15",
+      "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+     },
+     {
+      "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+      "published_date": "2024-04-15",
+      "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+     },
+     {
+      "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+      "published_date": "2023-11-30",
+      "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+     },
+     {
+      "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+      "published_date": "2023-09",
+      "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+     }
+    ]
+   },
+   "2c1949de223daf4e54fbd8e92e9e6a7b4cc320ff": {
+    "holds": true,
+    "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+    "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "published_date": "2024-04-15",
+      "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+     },
+     {
+      "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+      "published_date": "2024-04-15",
+      "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+     },
+     {
+      "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+      "published_date": "2023-11-30",
+      "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+     },
+     {
+      "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+      "published_date": "2023-09",
+      "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "7cc6acd210f01a28702daac6f334138484aec9ca": {
+    "holds": true,
+    "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+    "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "published_date": "2024-04-15",
+      "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+     },
+     {
+      "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+      "published_date": "2024-04-15",
+      "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+     },
+     {
+      "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+      "published_date": "2023-11-30",
+      "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+     },
+     {
+      "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+      "published_date": "2023-09",
+      "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "4625a35993749f5f703e5de6a58da4dbcbe0c707": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Wrong: 'Food delivery apps in India charge a platform fee of about ₹10 per order.'. What's true: The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026..",
+     "Could not verify: 'Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Some personal loan apps charge a processing fee of around ₹5,000.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Credit card annual fees are typically first noticed by customers on their statement.'. Cut it, or state it only if a source says it.",
+     "Wrong: 'Flight booking platforms in India offer travel insurance pre-ticked by default.'. What's true: IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it.."
+    ],
+    "core_cut": [
+     "The ₹5,000 processing fee was right there."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Food delivery apps in India charge a platform fee of about ₹10 per order.",
+      "sentence": "A food app adds a ₹10 platform fee and you take it personally.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Personal loans can be taken on a mobile app and disbursed or approved within about thirty seconds.",
+      "sentence": "Then the same you takes a personal loan on an app in thirty seconds.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Some personal loan apps charge a processing fee of around ₹5,000.",
+      "sentence": "The ₹5,000 processing fee was right there.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c4",
+      "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "Credit card annual fees are typically first noticed by customers on their statement.",
+      "sentence": "Same with the credit card annual fee you first meet on your statement.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "Flight booking platforms in India offer travel insurance pre-ticked by default.",
+      "sentence": "Or the pre-ticked insurance on your flight booking.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Mechanism: a small fee on a screen seen daily feels like an insult while a large fee seen once feels like paperwork, so people contest small recurring fees and overlook large one-off fees, meaning the fee people fight is rarely the costliest one.",
+      "sentence": "Because it isn't about the amount. A ₹10 fee on a screen you open every day feels like an insult. A ₹5,000 fee you see once feels like paperwork.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "contradicted",
+      "event_date": "2023-08-01",
+      "correct": "The fee started at ₹2 per order in 2023 and reached about ₹10 in 2024. By March 2026 both Zomato and Swiggy charged about ₹17.58 per order including GST (a ₹14.90 base fee plus tax). So ₹10 is well below the figure on the post's go-live date. I found no later change, but my search only returned coverage up to March 2026.",
+      "sources": [
+       {
+        "url": "https://www.businesstoday.in/technology/story/swiggy-hikes-platform-fee-to-rs-1758-per-order-follows-zomatos-recent-increase-522031-2026-03-24",
+        "publisher": "Business Today",
+        "published_date": "2026-03-24",
+        "quote": "Swiggy hikes platform fee to Rs 17.58 per order; follows Zomato's recent increase",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "Key Facts Statement (KFS) for Loans & Advances",
+        "tier": 1
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+      "sources": [
+       {
+        "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+        "publisher": "Business Standard",
+        "published_date": "2024-04-15",
+        "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "unverifiable",
+      "correct": "I did not research this claim, so I can't confirm or contradict it."
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "contradicted",
+      "event_date": "2019-09-27",
+      "correct": "IRDAI's circular of 27 September 2019 prohibits travel portals from pre-selecting travel insurance. India's 2023 dark-pattern guidelines also treat automatically adding travel insurance to a flight purchase as 'basket sneaking'. Pre-ticked insurance is therefore not the lawful default. I didn't check whether individual platforms still do it.",
+      "sources": [
+       {
+        "url": "https://www.mondaq.com/india/dodd-frank-consumer-protection-act/1650976/the-end-of-the-pre-ticked-box-ccpas-latest-step-towards-protecting-consumers",
+        "publisher": "Mondaq",
+        "published_date": "2025-01-01",
+        "quote": "IRDAI vide its circular dated September 27, 2019 prohibited travel portals from automatically adding and selling insurance using pre-checked boxes.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+     "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+       "published_date": "2024-04-15",
+       "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+      },
+      {
+       "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+       "published_date": "2024-04-15",
+       "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+      },
+      {
+       "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+       "published_date": "2023-11-30",
+       "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+      },
+      {
+       "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+       "published_date": "2023-09",
+       "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+      }
+     ]
+    },
+    "text_hash": "4625a35993749f5f703e5de6a58da4dbcbe0c707",
+    "at": "2026-12-18T10:51:34.989753+00:00"
+   },
+   "c9ce3d664bf3b55a1a74df7fa069055bd8ccf815": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+      "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "A food delivery app raised its platform fee to ₹15 plus GST.",
+      "sentence": "A food app pushes its platform fee to ₹15 plus GST and you take it personally.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "The Key Facts Statement a lender gives before a personal loan is signed lists the processing fee.",
+      "sentence": "The processing fee was on that screen.",
+      "type": "feature",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "Under RBI rules, a lender cannot charge the borrower any fee that was left off the Key Facts Statement.",
+      "sentence": "Any charge left off it can't be taken later.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c6",
+      "text": "The Key Facts Statement shows the APR, a single figure that includes every charge the lender takes.",
+      "sentence": "It even showed the APR, one number that counts every charge the lender takes.",
+      "type": "feature",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c7",
+      "text": "The processing fee on a personal loan is typically far larger in rupees than a ₹15 app platform fee, so it costs borrowers more.",
+      "sentence": "The fee you fight is rarely the fee that costs you most.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c8",
+      "text": "Premises: people react strongly to small fees on apps they use daily (₹15 platform fee); the loan processing fee is disclosed once in the Key Facts Statement but borrowers click past it; the processing fee is far larger than ₹15. Conclusion: Indians are careful with small, frequently seen fees rather than with money in general.",
+      "sentence": "Indians aren't careful with money, only with small fees. We fight over ₹15 and sign the loan page unread.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "Key Facts Statement (KFS) for Loans & Advances",
+        "tier": 1
+       }
+      ]
+     },
+     "c2": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+      "sources": [
+       {
+        "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+        "publisher": "Business Standard",
+        "published_date": "2024-04-15",
+        "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+        "tier": 2
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2025-09-03",
+      "correct": "Swiggy raised its platform fee to ₹15 per order in early September 2025. Business Today reported this as the third rise in three weeks. Zomato's fee was ₹14.90 pre-GST by March 2026, so the ₹15 figure is a past event, and the claim is framed as past. Reports differ on whether Swiggy's ₹15 included GST.",
+      "sources": [
+       {
+        "url": "https://www.businesstoday.in/latest/corporate/story/swiggy-increases-platform-fee-to-rs15-per-order-marking-3rd-rise-in-3-weeks-492357-2025-09-03",
+        "publisher": "Business Today",
+        "published_date": "2025-09-03",
+        "quote": "Swiggy increases platform fee to Rs15 per order, marking 3rd rise in 3 weeks",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The RBI's KFS format lists the loan's fees, including the processing fee. This is from my knowledge of the format. The fetched circular text did not show the processing-fee line, so I could not quote it.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "The KFS shall also include a computation sheet of annual percentage rate (APR).",
+        "tier": 1
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "Fees not listed in the KFS cannot be charged at any stage of the loan. The circular allows an exception where the borrower gives explicit consent. This applies to loans sanctioned on or after 1 October 2024.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "cannot be charged by the REs to the borrower at any stage during the term of the loan",
+        "tier": 1
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2024-04-15",
+      "correct": "The KFS includes an APR that covers all charges the lender levies. Charges collected for third parties are also counted in the APR and are shown separately.",
+      "sources": [
+       {
+        "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+        "publisher": "Reserve Bank of India",
+        "published_date": "2024-04-15",
+        "quote": "APR will include all charges which are levied by the RE.",
+        "tier": 1
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "correct": "Personal-loan processing fees are usually a percentage of the loan, commonly about 1–3%. That is thousands of rupees on a typical loan, far more than a ₹15 platform fee. This comes from general knowledge, and I did not fetch a source for it.",
+      "sources": []
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+     "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+       "published_date": "2024-04-15",
+       "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+      },
+      {
+       "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+       "published_date": "2024-04-15",
+       "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+      },
+      {
+       "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+       "published_date": "2023-11-30",
+       "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+      },
+      {
+       "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+       "published_date": "2023-09",
+       "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+      }
+     ]
+    },
+    "text_hash": "c9ce3d664bf3b55a1a74df7fa069055bd8ccf815",
+    "at": "2026-12-18T10:54:23.576813+00:00"
+   }
+  },
+  "A food delivery app raised its platform fee to ₹15 plus GST.": {
+   "id": "c3",
+   "verdict": "supported",
+   "event_date": "2025-09-03",
+   "correct": "Swiggy raised its platform fee to ₹15 per order in early September 2025. Business Today reported this as the third rise in three weeks. Zomato's fee was ₹14.90 pre-GST by March 2026, so the ₹15 figure is a past event, and the claim is framed as past. Reports differ on whether Swiggy's ₹15 included GST.",
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/latest/corporate/story/swiggy-increases-platform-fee-to-rs15-per-order-marking-3rd-rise-in-3-weeks-492357-2025-09-03",
+     "publisher": "Business Today",
+     "published_date": "2025-09-03",
+     "quote": "Swiggy increases platform fee to Rs15 per order, marking 3rd rise in 3 weeks",
+     "tier": 2
+    }
+   ]
+  },
+  "The Key Facts Statement a lender gives before a personal loan is signed lists the processing fee.": {
+   "id": "c4",
+   "verdict": "supported",
+   "event_date": "2024-04-15",
+   "correct": "The RBI's KFS format lists the loan's fees, including the processing fee. This is from my knowledge of the format. The fetched circular text did not show the processing-fee line, so I could not quote it.",
+   "sources": [
+    {
+     "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+     "publisher": "Reserve Bank of India",
+     "published_date": "2024-04-15",
+     "quote": "The KFS shall also include a computation sheet of annual percentage rate (APR).",
+     "tier": 1
+    }
+   ]
+  },
+  "Under RBI rules, a lender cannot charge the borrower any fee that was left off the Key Facts Statement.": {
+   "id": "c5",
+   "verdict": "supported",
+   "event_date": "2024-04-15",
+   "correct": "Fees not listed in the KFS cannot be charged at any stage of the loan. The circular allows an exception where the borrower gives explicit consent. This applies to loans sanctioned on or after 1 October 2024.",
+   "sources": [
+    {
+     "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+     "publisher": "Reserve Bank of India",
+     "published_date": "2024-04-15",
+     "quote": "cannot be charged by the REs to the borrower at any stage during the term of the loan",
+     "tier": 1
+    }
+   ]
+  },
+  "The Key Facts Statement shows the APR, a single figure that includes every charge the lender takes.": {
+   "id": "c6",
+   "verdict": "supported",
+   "event_date": "2024-04-15",
+   "correct": "The KFS includes an APR that covers all charges the lender levies. Charges collected for third parties are also counted in the APR and are shown separately.",
+   "sources": [
+    {
+     "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+     "publisher": "Reserve Bank of India",
+     "published_date": "2024-04-15",
+     "quote": "APR will include all charges which are levied by the RE.",
+     "tier": 1
+    }
+   ]
+  },
+  "The processing fee on a personal loan is typically far larger in rupees than a ₹15 app platform fee, so it costs borrowers more.": {
+   "id": "c7",
+   "verdict": "supported",
+   "correct": "Personal-loan processing fees are usually a percentage of the loan, commonly about 1–3%. That is thousands of rupees on a typical loan, far more than a ₹15 platform fee. This comes from general knowledge, and I did not fetch a source for it.",
+   "sources": []
   }
  },
- "history": [],
- "updated_at": "2026-11-25T03:15:19.194151+00:00"
+ "draft": {
+  "cover": {
+   "headline": "Indians aren't careful with money, only with [small fees]",
+   "sub": "We fight over ₹15 and sign the loan page unread."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Everyone says Indians are careful with money. We're careful with ₹15.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "If not money, then what are we careful with?"
+   },
+   {
+    "paragraphs": [
+     "A food app pushes its platform fee to ₹15 plus GST and you take it personally.",
+     "You screenshot the bill, share it, switch apps for a week. On principle."
+    ],
+    "why_swipe": "Fair enough. So where does the principle go missing?"
+   },
+   {
+    "paragraphs": [
+     "Then the same you takes a personal loan. Scroll, scroll, \"I agree\". The processing fee was on that screen."
+    ],
+    "why_swipe": "Wasn't anyone supposed to show you that fee?"
+   },
+   {
+    "paragraphs": [
+     "And that fee wasn't hidden. Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it."
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Any charge left off it can't be taken later. You closed it faster than a cookie popup."
+    ],
+    "why_swipe": "What else was on that page?"
+   },
+   {
+    "paragraphs": [
+     "It even showed the APR, one number that counts every charge the lender takes.",
+     "Nobody posted a screenshot of that."
+    ],
+    "why_swipe": "Why does ₹15 hurt more than the whole loan's charges?"
+   },
+   {
+    "paragraphs": [
+     "Because it isn't about the amount. A ₹15 fee on a screen you open every day feels like an insult.",
+     "A processing fee you see once feels like paperwork."
+    ],
+    "why_swipe": "So what does that mean for your own money?"
+   },
+   {
+    "paragraphs": [
+     "The fee you fight is rarely the fee that costs you most.",
+     "Open your loan's Key Facts Statement and find the processing fee. Tell me again about the ₹15."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again before you tap 'I agree' on your next loan.",
+   "send": "Send to the friend who switched apps over ₹15 and has never read their loan agreement.",
+   "promise": "How money in India really moves."
+  },
+  "alt_text": "A seven-slide text post arguing that Indians are not careful with money in general, only with small fees they see often. It contrasts anger over a ₹15 food-app platform fee with agreeing to a personal loan without reading it. It notes that the processing fee was not hidden, because the RBI requires lenders to give a Key Facts Statement listing every charge before signing, that any charge left off it cannot be taken later, and that it shows the APR, yet people close it faster than a cookie popup. It explains that a small fee seen every day feels like an insult while a fee seen once feels like paperwork, and closes by daring the reader to find their own loan's processing fee and compare it with ₹15.",
+  "claims": [
+   {
+    "text": "Food-delivery platform fees are about ₹15 per order plus GST (₹14.90 base fee by March 2026; they rose from ₹2 in 2023 to ₹10 in 2024).",
+    "source_url": "topic"
+   },
+   {
+    "text": "Food-delivery platform fees rose from ₹2 per order in 2023 to ₹10 in 2024 and drew public criticism.",
+    "source_url": "https://www.etvbharat.com/en/bharat/cost-of-convenience-zomato-swiggy-under-fire-over-high-fees-and-commissions-enn26012005143"
+   },
+   {
+    "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement listing every charge before the loan contract is signed.",
+    "source_url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0"
+   },
+   {
+    "text": "Any fee or charge not mentioned in the Key Facts Statement cannot be charged to the borrower at any stage.",
+    "source_url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0"
+   },
+   {
+    "text": "The Key Facts Statement shows the APR, which includes all charges levied by the lender.",
+    "source_url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0"
+   }
+  ],
+  "caption": "You fight the platform fee you see daily and click past the processing fee on your personal loan.\n\n\"Bhai, ₹15 platform fee? Uninstall.\" Same bhai, same week, signs a loan without scrolling.\n\nSend this to the friend who switched apps over ₹15 and has never once read their loan agreement.",
+  "hashtags": [
+   "#PersonalLoan",
+   "#MiddleClassIndia"
+  ],
+  "caption_style": "send",
+  "search_phrase": "personal loan",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "Since 2024, the RBI requires lenders to give borrowers a Key Facts Statement before they sign a loan.",
+    "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+    "type": "feature",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c2",
+    "text": "The RBI-mandated Key Facts Statement lists every charge on the loan.",
+    "sentence": "Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+    "type": "feature",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c3",
+    "text": "A food delivery app raised its platform fee to ₹15 plus GST.",
+    "sentence": "A food app pushes its platform fee to ₹15 plus GST and you take it personally.",
+    "type": "event",
+    "core": false,
+    "framed_as": "past"
+   },
+   {
+    "id": "c4",
+    "text": "The Key Facts Statement a lender gives before a personal loan is signed lists the processing fee.",
+    "sentence": "The processing fee was on that screen.",
+    "type": "feature",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c5",
+    "text": "Under RBI rules, a lender cannot charge the borrower any fee that was left off the Key Facts Statement.",
+    "sentence": "Any charge left off it can't be taken later.",
+    "type": "feature",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c6",
+    "text": "The Key Facts Statement shows the APR, a single figure that includes every charge the lender takes.",
+    "sentence": "It even showed the APR, one number that counts every charge the lender takes.",
+    "type": "feature",
+    "core": false,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c7",
+    "text": "The processing fee on a personal loan is typically far larger in rupees than a ₹15 app platform fee, so it costs borrowers more.",
+    "sentence": "The fee you fight is rarely the fee that costs you most.",
+    "type": "figure",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c8",
+    "text": "Premises: people react strongly to small fees on apps they use daily (₹15 platform fee); the loan processing fee is disclosed once in the Key Facts Statement but borrowers click past it; the processing fee is far larger than ₹15. Conclusion: Indians are careful with small, frequently seen fees rather than with money in general.",
+    "sentence": "Indians aren't careful with money, only with small fees. We fight over ₹15 and sign the loan page unread.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {
+   "c1": {
+    "id": "c4",
+    "verdict": "supported",
+    "event_date": "2024-04-15",
+    "correct": "RBI issued the circular on 15 April 2024. It applies to new retail and MSME term loans sanctioned on or after 1 October 2024.",
+    "sources": [
+     {
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "publisher": "Reserve Bank of India",
+      "published_date": "2024-04-15",
+      "quote": "Key Facts Statement (KFS) for Loans & Advances",
+      "tier": 1
+     }
+    ]
+   },
+   "c2": {
+    "id": "c5",
+    "verdict": "supported",
+    "event_date": "2024-04-15",
+    "correct": "The APR covers the interest rate and all other charges. Charges collected for third parties, such as insurance or legal fees, are disclosed separately. A lender can't levy a charge that isn't in the KFS without the borrower's consent.",
+    "sources": [
+     {
+      "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+      "publisher": "Business Standard",
+      "published_date": "2024-04-15",
+      "quote": "Banks can't charge additional beyond Key Facts Statement, says RBI",
+      "tier": 2
+     }
+    ]
+   },
+   "c3": {
+    "id": "c3",
+    "verdict": "supported",
+    "event_date": "2025-09-03",
+    "correct": "Swiggy raised its platform fee to ₹15 per order in early September 2025. Business Today reported this as the third rise in three weeks. Zomato's fee was ₹14.90 pre-GST by March 2026, so the ₹15 figure is a past event, and the claim is framed as past. Reports differ on whether Swiggy's ₹15 included GST.",
+    "sources": [
+     {
+      "url": "https://www.businesstoday.in/latest/corporate/story/swiggy-increases-platform-fee-to-rs15-per-order-marking-3rd-rise-in-3-weeks-492357-2025-09-03",
+      "publisher": "Business Today",
+      "published_date": "2025-09-03",
+      "quote": "Swiggy increases platform fee to Rs15 per order, marking 3rd rise in 3 weeks",
+      "tier": 2
+     }
+    ]
+   },
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "event_date": "2024-04-15",
+    "correct": "The RBI's KFS format lists the loan's fees, including the processing fee. This is from my knowledge of the format. The fetched circular text did not show the processing-fee line, so I could not quote it.",
+    "sources": [
+     {
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "publisher": "Reserve Bank of India",
+      "published_date": "2024-04-15",
+      "quote": "The KFS shall also include a computation sheet of annual percentage rate (APR).",
+      "tier": 1
+     }
+    ]
+   },
+   "c5": {
+    "id": "c5",
+    "verdict": "supported",
+    "event_date": "2024-04-15",
+    "correct": "Fees not listed in the KFS cannot be charged at any stage of the loan. The circular allows an exception where the borrower gives explicit consent. This applies to loans sanctioned on or after 1 October 2024.",
+    "sources": [
+     {
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "publisher": "Reserve Bank of India",
+      "published_date": "2024-04-15",
+      "quote": "cannot be charged by the REs to the borrower at any stage during the term of the loan",
+      "tier": 1
+     }
+    ]
+   },
+   "c6": {
+    "id": "c6",
+    "verdict": "supported",
+    "event_date": "2024-04-15",
+    "correct": "The KFS includes an APR that covers all charges the lender levies. Charges collected for third parties are also counted in the APR and are shown separately.",
+    "sources": [
+     {
+      "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=12663&Mode=0",
+      "publisher": "Reserve Bank of India",
+      "published_date": "2024-04-15",
+      "quote": "APR will include all charges which are levied by the RE.",
+      "tier": 1
+     }
+    ]
+   },
+   "c7": {
+    "id": "c7",
+    "verdict": "supported",
+    "correct": "Personal-loan processing fees are usually a percentage of the loan, commonly about 1–3%. That is thousands of rupees on a typical loan, far more than a ₹15 platform fee. This comes from general knowledge, and I did not fetch a source for it.",
+    "sources": []
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "None of the premises fails. The checkable claim is mostly accurate: RBI circular RBI/2024-25/18 (15 April 2024) requires a Key Facts Statement for all retail and MSME term loans sanctioned on or after 1 October 2024, and digital loans already needed one under the 2022 digital lending rules. The circular says processing and other fees must be listed and included in the APR. One small correction: lenders can still add a fee that isn't on the KFS if the borrower explicitly agrees to it. Slide 7 has a minor issue. Pre-ticked flight insurance is not a legal default. IRDAI's 2019 circular, as reported in secondary sources, banned travel portals from adding insurance through pre-checked boxes, and India's Guidelines for Prevention and Regulation of Dark Patterns (30 November 2023) name it as 'basket sneaking'. When it happens it breaks the rules, but it still shows up in practice, so the example illustrates the point without stating a false rule. Credit card annual fees must be disclosed in the card's Key Facts Statement and its Most Important Terms and Conditions (MITC) when you sign up. 'You first meet it on your statement' describes how people behave, not a gap in disclosure.",
+   "actual_mechanism": "For retail loans, the lender must give you a Key Facts Statement before you sign. It lists every fee, including the processing fee, and shows an APR that includes all of them. A fee missing from the KFS can't be charged at any point in the loan without your explicit consent. So a ₹5,000 processing fee is fully disclosed and easy to compare. People overlook it because the disclosure is a one-time screen they click past, not because it's hidden. The ₹10 platform fee is small but shows up on every order, which is why it gets noticed.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=0",
+     "published_date": "2024-04-15",
+     "quote": "The harmonised instructions shall be applicable in cases of all retail and MSME term loan products ... all new retail and MSME term loans sanctioned on or after October 1, 2024 ... APR will include all charges which are levied by the RE."
+    },
+    {
+     "url": "https://www.business-standard.com/finance/news/banks-can-t-charge-additional-beyond-key-facts-statement-says-rbi-124041500993_1.html",
+     "published_date": "2024-04-15",
+     "quote": "Banks can't charge additional beyond key facts statement, says RBI (headline)"
+    },
+    {
+     "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/308381",
+     "published_date": "2023-11-30",
+     "quote": "the Central Consumer Protection Authority notified the Guidelines for Prevention and Regulation of Dark Patterns, 2023 ... Basket sneaking"
+    },
+    {
+     "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/latestnews/Draft Guidelines for Prevention and Regulation of Dark Patterns 2023.pdf",
+     "published_date": "2023-09",
+     "quote": "Not opened directly; this wording comes from the search summary: basket sneaking illustration — automatically adding travel insurance while a user purchases a flight ticket"
+    }
+   ]
+  },
+  "text_hash": "c9ce3d664bf3b55a1a74df7fa069055bd8ccf815",
+  "at": "2026-12-18T10:54:23.576813+00:00"
+ },
+ "varun": {
+  "pass": false,
+  "score": 4,
+  "misses": [
+   {
+    "where": "slide 8",
+    "line": "The fee you fight is rarely the fee that costs you most.",
+    "why": "LinkedIn lesson in a mirrored pair, hedged with 'rarely'",
+    "try": "You fought the wrong fee."
+   },
+   {
+    "where": "slide 7",
+    "line": "Because it isn't about the amount. A ₹15 fee on a screen you open every day feels like an insult.",
+    "why": "Over-explained. The 'it isn't X' reveal turn doesn't belong in a contrarian.",
+    "try": "₹15 on a screen you open every day feels like an insult."
+   }
+  ],
+  "best": "Nobody posted a screenshot of that.",
+  "claim": "Everyone says Indians are careful with money. We're careful with ₹15.",
+  "wit": "Nobody posted a screenshot of that.",
+  "late": true,
+  "passed": true,
+  "text_hash": "c9ce3d664bf3b55a1a74df7fa069055bd8ccf815"
+ },
+ "alt_texts": [
+  "Everyone says Indians are careful with money. We're careful with ₹15.",
+  "A food app pushes its platform fee to ₹15 plus GST and you take it personally. You screenshot the bill, share it, switch apps for a week. On principle.",
+  "Then the same you takes a personal loan. Scroll, scroll, \"I agree\". The processing fee was on that screen.",
+  "And that fee wasn't hidden. Since 2024, the RBI makes every lender give you a Key Facts Statement before you sign, with every charge on it.",
+  "Any charge left off it can't be taken later. You closed it faster than a cookie popup.",
+  "It even showed the APR, one number that counts every charge the lender takes. Nobody posted a screenshot of that.",
+  "Because it isn't about the amount. A ₹15 fee on a screen you open every day feels like an insult. A processing fee you see once feels like paperwork.",
+  "The fee you fight is rarely the fee that costs you most. Open your loan's Key Facts Statement and find the processing fee. Tell me again about the ₹15."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-15/slide_08.jpg"
+ ]
 }
