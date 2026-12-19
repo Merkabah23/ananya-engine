@@ -1,6 +1,6 @@
 {
  "id": "2026-12-49",
- "status": "planned",
+ "status": "scheduled",
  "due": "2026-12-25T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -59,8 +59,2802 @@
     "because": 4
    },
    "format_fit": "single"
+  },
+  "shape": "roast"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [
+     "20. Not smooth: slide 3 (\"It got a title fast: \\\"coldest handshake ever.\\\"\") is a fan quote standing almost alone as a slide. It only finishes slide 2's beat. Slide 5 then jumps from the cricket ground to your laptop with a bare \"Then you shut your laptop.\" Nothing links the two scenes. The post also stacks hard two-beat punches on slides 4, 5, 8 and 9, so it starts to read as a run of one-liners."
+    ],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 3,
+     "pull": 4,
+     "payoff": 3,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 3,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 3: Fold this slide into slide 2 and delete it. Suggested slide 2: \"Kohli and Gambhir shared a brief, formal handshake at a Visakhapatnam practice session. The whole country hit pause, zoomed in, and named it within the hour: 'coldest handshake ever.'\" This removes the quote-only slide and keeps the roast moving one event per slide.",
+     "slide 5: \"Then you shut your laptop.\" says 'then' but there is no link to the handshake, so the reader feels a jump. Bridge it with the roast's turn in one sentence, without explaining why we do it. For example: \"Same skill, smaller screen. You shut your laptop and see your manager's reply to your long, careful update: 'Noted.'\" Keep \"Full stop included. Dinner is now cancelled.\" That line is the funniest beat so far.",
+     "slide 9: The close says \"Your manager's 'ok'\", but the whole evening was about \"Noted.\" This breaks the callback right at the punchline. \"even shorter\" also compares seconds to a word. Use the post's own word and a clean contrast, for example: \"That handshake lasted two seconds, and India gave it a week. Your manager's 'Noted.' is one word. You've given it years.\" This keeps the topic's payoff and lands it as a punchline, not a lesson.",
+     "slide 1: \"Every Indian is a trained body-language expert\" promises body language, but most of the post is about decoding a one-word text, which is not body language. Widen the claim so it covers both the handshake and the reply. For example: \"Every Indian is a trained expert in reading two-second signals. We just never got the certificate.\" Drop \"Swipe to read →\". It is filler, and the why_swipe already does that job.",
+     "slide 4: Make this one flowing sentence so slides 4, 8 and 9 aren't all hard two-beat punches. For example: \"Neither man has said a word about it, which is fine, because the rest of us have said every word for them.\" Save the hard two-beat rhythm for slide 8 (\"No smiley. / You start again.\") and the close."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "20. Not smooth: slide 3 (\"It got a title fast: \\\"coldest handshake ever.\\\"\") is a fan quote standing almost alone as a slide. It only finishes slide 2's beat. Slide 5 then jumps from the cricket ground to your laptop with a bare \"Then you shut your laptop.\" Nothing links the two scenes. The post also stacks hard two-beat punches on slides 4, 5, 8 and 9, so it starts to read as a run of one-liners.",
+    "slide 3: Fold this slide into slide 2 and delete it. Suggested slide 2: \"Kohli and Gambhir shared a brief, formal handshake at a Visakhapatnam practice session. The whole country hit pause, zoomed in, and named it within the hour: 'coldest handshake ever.'\" This removes the quote-only slide and keeps the roast moving one event per slide.",
+    "slide 5: \"Then you shut your laptop.\" says 'then' but there is no link to the handshake, so the reader feels a jump. Bridge it with the roast's turn in one sentence, without explaining why we do it. For example: \"Same skill, smaller screen. You shut your laptop and see your manager's reply to your long, careful update: 'Noted.'\" Keep \"Full stop included. Dinner is now cancelled.\" That line is the funniest beat so far.",
+    "slide 9: The close says \"Your manager's 'ok'\", but the whole evening was about \"Noted.\" This breaks the callback right at the punchline. \"even shorter\" also compares seconds to a word. Use the post's own word and a clean contrast, for example: \"That handshake lasted two seconds, and India gave it a week. Your manager's 'Noted.' is one word. You've given it years.\" This keeps the topic's payoff and lands it as a punchline, not a lesson.",
+    "slide 1: \"Every Indian is a trained body-language expert\" promises body language, but most of the post is about decoding a one-word text, which is not body language. Widen the claim so it covers both the handshake and the reply. For example: \"Every Indian is a trained expert in reading two-second signals. We just never got the certificate.\" Drop \"Swipe to read →\". It is filler, and the why_swipe already does that job.",
+    "slide 4: Make this one flowing sentence so slides 4, 8 and 9 aren't all hard two-beat punches. For example: \"Neither man has said a word about it, which is fine, because the rest of us have said every word for them.\" Save the hard two-beat rhythm for slide 8 (\"No smiley. / You start again.\") and the close."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 5,
+     "iq": 3,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 1: \"Swipe to read →\" is still there. The last round asked for it to be dropped because it is filler and why_swipe already does that job. Delete it so slide 1 ends on \"We just never got the certificate.\"",
+     "slide 2: \"named it within the hour\" puts a timing on a real event that no source gives. Make it \"named it before the clip finished trending\" or just \"and named it:\". Keep \"The whole country hit pause, zoomed in\" because that beat is working.",
+     "Checked and settled: slide 3's quote is folded into slide 2, the laptop jump is bridged by \"Same skill, smaller screen.\", the close now calls back to \"Noted.\" with a clean contrast, and the old slide 4 is one flowing sentence. The two-beat punches now sit only on slide 7 and the close. Leave those lines as they are."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 2",
+      "line": "Kohli and Gambhir shared a brief, formal handshake at a Visakhapatnam practice session. The whole country hit pause, zoomed in, and named it within the hour: \"coldest handshake ever.\"",
+      "why": "news-wire words ('shared a brief, formal') plus a triple list",
+      "try": "Kohli and Gambhir shook hands at a Vizag practice session. Quick, formal, done. Within the hour the whole country had zoomed in and named it: \"coldest handshake ever.\""
+     },
+     {
+      "where": "cover",
+      "line": "A cricket handshake proved it. Your manager's replies prove it daily.",
+      "why": "engineered mirrored pair",
+      "try": "One cricket handshake and the whole country turned decoder. Your manager's replies get the same treatment daily."
+     },
+     {
+      "where": "end.send",
+      "line": "Send to the friend who gets your screenshots with 'what does this mean' at dinner time.",
+      "why": "stiff and clunky, over-built sentence",
+      "try": "Send to the friend who gets all your 'what does this mean' screenshots."
+     }
+    ],
+    "best": "Full stop included. Dinner is now cancelled.",
+    "claim": "Every Indian is a trained expert in reading two-second signals. We just never got the certificate.",
+    "wit": "Neither man has said a word about it, which is fine, because the rest of us have said every word for them.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 2): 'Kohli and Gambhir shared a brief, formal handshake at a Visakhapatnam practice session. The whole country hit pause, zoomed in, and named it within the hour: \"coldest handshake ever.\"' reads as news-wire words ('shared a brief, formal') plus a triple list. Say it the way he would, e.g. 'Kohli and Gambhir shook hands at a Vizag practice session. Quick, formal, done. Within the hour the whole country had zoomed in and named it: \"coldest handshake ever.\"' (his register, your words, same facts).",
+    "Not Varun (cover): 'A cricket handshake proved it. Your manager's replies prove it daily.' reads as engineered mirrored pair. Say it the way he would, e.g. 'One cricket handshake and the whole country turned decoder. Your manager's replies get the same treatment daily.' (his register, your words, same facts).",
+    "Not Varun (end.send): 'Send to the friend who gets your screenshots with 'what does this mean' at dinner time.' reads as stiff and clunky, over-built sentence. Say it the way he would, e.g. 'Send to the friend who gets all your 'what does this mean' screenshots.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 5,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "All three earlier notes are settled. Slide 2 now reads in his voice ('Quick, formal, done.'). The cover sub and end.send are fixed too, though those fields aren't shown on the cards.",
+     "Slide 2: the edit holds the sourced facts: a brief, formal handshake at a Vizag practice session, with fans calling it 'coldest handshake ever'. It adds nothing stronger than the sources support. No new hard failure.",
+     "Slide 8: the callback lands. It ties the two-second handshake to years spent on 'Noted.' and matches the topic's payoff. Keep it as it is; no soft or sad turn crept in, so the roast shape holds."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 5,
+    "misses": [],
+    "best": "Neither man has said a word about it, which is fine, because the rest of us have said every word for them.",
+    "claim": "Every Indian is a trained expert in reading two-second signals. We just never got the certificate.",
+    "wit": "Full stop included. Dinner is now cancelled.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Indians are very good at over-reading tiny signals, like a brief handshake or a one-word reply, and blow them up into big stories.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'trained expert' and 'certificate' is a vague claim, unclear what skill until later"
+     },
+     {
+      "slide": 2,
+      "why": "Kohli and Gambhir handshake appears with no context on why it mattered"
+     },
+     {
+      "slide": 3,
+      "why": "Jump to 'the rest of us' speaking for them; slightly unclear link to the opening claim"
+     },
+     {
+      "slide": 5,
+      "why": "Sudden friend appears from nowhere; 'He usually sends a thumbs up, na?' needs a re-read to see who 'he' is"
+     },
+     {
+      "slide": 8,
+      "why": "'You've given it years' is a vague jump, unclear what it means"
+     }
+    ],
+    "ideas": [
+     "Indians over-read two-second signals, from a celebrity handshake to a manager's 'Noted.'"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 1): a first-time reader got lost here: 'trained expert' and 'certificate' is a vague claim, unclear what skill until later. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 2): a first-time reader got lost here: Kohli and Gambhir handshake appears with no context on why it mattered. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 3): a first-time reader got lost here: Jump to 'the rest of us' speaking for them; slightly unclear link to the opening claim. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: Sudden friend appears from nowhere; 'He usually sends a thumbs up, na?' needs a re-read to see who 'he' is. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 5,
+     "iq": 3,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Slide 1: settled. The skill is now named in the claim ('read a whole fight into a two-second handshake'), and 'Ask anyone with a manager' sets up the turn. Keep it.",
+     "Slide 2: settled, but fix the timing. The practice-session handshake was on 10 December and today is 19 December, so 'This week it was Virat Kohli...' is wrong. Change it to 'Last week it was Virat Kohli...' or 'At a Vizag practice session before the series decider, Virat Kohli and...'. The rest of the slide now gives the context a first-time reader needed.",
+     "Slide 3: settled. 'Neither man has confirmed a rift, or said anything at all' now leads straight into 'the rest of us did the decoding'. The link to the slide-1 claim is clear.",
+     "Slide 5 and 6: settled. The friend is introduced as 'your closest friend from work', and slide 6 says 'Your manager', so the thumbs-up line reads on the first pass. No change."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "cover",
+      "line": "One cricket clip proved it. Your manager's replies get it daily.",
+      "why": "stiff, unclear second beat; 'get it' is vague",
+      "try": "One cricket clip proved it. Your manager's \"Noted.\" proves it daily."
+     }
+    ],
+    "best": "Before the dal goes cold, you've updated your CV.",
+    "claim": "Every Indian can read a whole fight into a two-second handshake.",
+    "wit": "Full stop included. Dinner is now cancelled.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Indians are very good at over-reading tiny, ambiguous signals from bosses, like a two-second handshake or a one-word 'Noted.', and spend far too long decoding them.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "opening line about reading a fight in a handshake is abstract; 'ask anyone with a manager' unclear why a manager"
+     },
+     {
+      "slide": 4,
+      "why": "jump from the cricket story to a 'you' with a manager; 'dinner is now cancelled' came from nowhere at first"
+     },
+     {
+      "slide": 6,
+      "why": "sudden friend 'her' appears, quoted question about thumbs up, felt like it came from nowhere"
+     }
+    ],
+    "ideas": [
+     "Indians over-decode small gestures, shown by the Kohli-Gambhir handshake and the manager's 'Noted.'"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'The Kohli-Gambhir handshake lasted about two seconds.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "That handshake lasted two seconds, and India gave it a week."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "The Kohli-Gambhir handshake lasted about two seconds.",
+      "sentence": "That handshake lasted two seconds, and India gave it a week.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "The handshake was discussed in India for about a week.",
+      "sentence": "That handshake lasted two seconds, and India gave it a week.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "current"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Sources call the handshake only 'brief' or 'short'. None gives a duration in seconds.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "brief, seemingly cold, formal handshake",
+        "tier": 2
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Coverage ran from 11 Dec to at least 17 Dec, so roughly a week.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "9c5e2fe09c73f178044f62d1d8dcf6b4ddd72be5",
+    "at": "2026-12-19T10:03:53.410887+00:00"
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Could not verify: 'The Kohli-Gambhir handshake lasted about two seconds.'. Cut it, or state it only if a source says it.",
+    "'That handshake lasted two seconds, and India gave it a week.' is what the take rests on. Don't delete it and carry on: rebuild the reason on what the sources say. If no source supports a reason, the take is dropped."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Both revision notes are settled. The unsourced 'two seconds' is gone. The close now rests on sourced facts: Kohli walking off with his kitbag (India News Network) and 'a week' (10 Dec handshake to speculation still reported on 17 Dec; the derived_from sum is correct).",
+     "Slide 9: the rebuilt line holds, but it could land harder. 'Over before Kohli walked off with his kitbag' measures time, and 'one word' measures length, so the two halves don't quite mirror. Optional fix: keep both halves about time ('was over before Kohli picked up his kitbag' / 'Your manager typed \"Noted.\" in a second. You've given it years.'). That way the reversal reads as one clean callback to slide 1. Only touch this line if it stays sourced."
+    ]
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "cover",
+      "line": "One cricket clip proved it. Your manager's replies get it daily.",
+      "why": "stiff, clunky phrasing; 'get it daily' doesn't land",
+      "try": "One cricket clip proved it. Your manager's \"Noted.\" proves it every day."
+     }
+    ],
+    "best": "Before the dal goes cold, you've updated your CV.",
+    "claim": "Every Indian can read a whole fight into one short handshake.",
+    "wit": "Full stop included. Dinner is now cancelled.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Indians overanalyse tiny workplace signals like a one-word reply from a manager, the same way fans dissected the Kohli-Gambhir handshake, but we spend far longer on our own cases.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "'Read a whole fight into a handshake' is vague at first, and 'ask anyone with a manager' comes from nowhere"
+     },
+     {
+      "slide": 4,
+      "why": "Jump from cricket to 'you' and your manager with no link; had to guess it's the 'same skill'"
+     },
+     {
+      "slide": 6,
+      "why": "Friend suddenly appears, 'expert one' and the thumbs up question is unexplained at first"
+     },
+     {
+      "slide": 9,
+      "why": "'India gave it a week' and 'you've given it years' is a muddled comparison, had to re-read"
+     }
+    ],
+    "ideas": [
+     "Indians over-read small gestures, as with the Kohli-Gambhir handshake",
+     "Same overreading happens with a manager's terse messages at work"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 4,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Indian fans and public discussed the Kohli–Gambhir handshake for about a week.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "The Kohli–Gambhir handshake at the Vizag practice session was over before Kohli walked off with his kitbag.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag, and India gave it a week.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "Indian fans and public discussed the Kohli–Gambhir handshake for about a week.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag, and India gave it a week.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c9",
+      "text": "Neither Virat Kohli nor Gautam Gambhir has publicly said anything about the handshake.",
+      "sentence": "Neither of them said a word, and that silence is exactly what kept everyone guessing.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c10",
+      "text": "Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.",
+      "sentence": "We decoded the Kohli Gambhir handshake in seconds because we practise daily on our manager's texts.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c11",
+      "text": "Premises: Indians routinely over-analyse terse messages from their managers, and fans over-analysed a brief Kohli–Gambhir handshake as a sign of a fight. Conclusion: daily practice at decoding manager texts is why Indians can read a whole fight into one short handshake.",
+      "sentence": "We decoded the Kohli Gambhir handshake in seconds because we practise daily on our manager's texts.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "event_date": "2025-12-10",
+      "correct": "The handshake was brief, and Kohli then walked away with his kitbag. The date is 10 December as given in the leads. The Outlook piece says the year was 2026, but the leads and the post's timeline may differ.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "After the handshake, Kohli walked away carrying his kitbag.",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Sources show online discussion starting around 10–11 December, with commentary still running on 17 December. None gives a duration of about a week.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c9": {
+      "id": "c9",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "As of the reports (11 and 17 December), neither man had publicly commented on the handshake. I could not check for later statements. The post goes live on 25 December.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither Kohli nor Gambhir has publicly commented on the interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c10": {
+      "id": "c10",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Fans did read a rift into the handshake, but no source says how fast they did it. The 'within seconds' timing is not documented.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "the exchange sparked fresh conversation among fans",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "5b14a78b9a92474555b95e615965e40170c8e0d6",
+    "at": "2026-12-19T10:05:17.793669+00:00"
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Could not verify: 'Indian fans and public discussed the Kohli–Gambhir handshake for about a week.'. Cut it, or state it only if a source says it.",
+    "Could not verify: 'Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.'. Cut it, or state it only if a source says it."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 5,
+     "iq": 3,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "Both earlier notes are settled. The 'about a week' and 'within seconds' claims are gone. Slide 3's 'frame by frame' describes how fans watched the clip, not how long they took, so it needs no source.",
+     "slide 2: 'This week it was Virat Kohli...' The handshake was on 10 December, so by posting day it is more than a week old. Change it to 'Last week it was Virat Kohli and India's head coach, Gautam Gambhir.' or 'Before the series decider, it was...' so the timing stays true.",
+     "slide 7: every detail in the post is something you see on a screen. Add one detail of sound or touch to the detective beat, for example 'You replay the standup. The pressure cooker whistles twice and you don't hear it.' Keep it in the same sentence flow so it doesn't become a stacked fragment."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "cover",
+      "line": "One cricket clip proved it. Your manager's replies get it daily.",
+      "why": "stiff, unclear: 'get it daily' doesn't land",
+      "try": "One cricket clip proved it. Your manager proves it every day."
+     }
+    ],
+    "best": "Full stop included. Dinner is now cancelled.",
+    "claim": "Every Indian can read a whole fight into one short handshake.",
+    "wit": "Your manager's \"Noted.\" is one word. You've given it years.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "Indians overanalyse tiny, ambiguous signals like a short handshake or a manager's curt 'Noted.' and read hidden meaning into them, just as the internet did with Kohli and Gambhir.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 1,
+      "why": "opening claim about 'every Indian' reading a fight into a handshake felt vague and sweeping; unclear what it's leading to"
+     },
+     {
+      "slide": 4,
+      "why": "jump from cricket to 'you' and your manager; 'Same skill, smaller screen' needed a re-read, and 'dinner is now cancelled' seemed to come from nowhere"
+     },
+     {
+      "slide": 6,
+      "why": "'Her' friend appears suddenly, and 'expert one' question is a bit odd; unclear why thumbs up matters until I guess"
+     },
+     {
+      "slide": 7,
+      "why": "leap from checking messages to updating CV felt exaggerated, and the teammate's 'Great work!' came out of nowhere"
+     }
+    ],
+    "ideas": [
+     "Indians over-read small gestures and messages for hidden meaning (handshake, 'Noted.')"
+    ],
+    "endings": 2,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 5,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "After the Kohli–Gambhir handshake at the Vizag practice session, Virat Kohli walked off with his kitbag, and the handshake was over before he left.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "Many people online came up with theories about the Kohli–Gambhir handshake.",
+      "sentence": "the whole internet still had a theory",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c9",
+      "text": "Neither Virat Kohli nor Gautam Gambhir has said anything publicly about the handshake or a rift.",
+      "sentence": "Neither man has said a word",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c10",
+      "text": "Indians read a rift into the brief Kohli–Gambhir handshake because they have spent years decoding terse messages from their own managers, and the two men's silence keeps the theories going.",
+      "sentence": "You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager. Neither man has said a word, and that silence is exactly what keeps the theories coming.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "India News Network",
+        "published_date": "2026-12-17",
+        "quote": "the two men exchanged a short handshake before Kohli walked away carrying his kitbag",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "India News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation about the nature of their working relationship",
+        "tier": 3
+       },
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "sparked fresh conversations among cricket fans",
+        "tier": 2
+       }
+      ]
+     },
+     "c9": {
+      "id": "c9",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "As of the latest reports (11 and 17 December 2026), neither man had commented. I couldn't check after that, and the post goes live on 25 December, so a later comment is possible.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "c2433b37804506ed81a4c4b33c20a72092588ceb",
+    "at": "2026-12-19T10:06:35.957634+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-19T10:06:51.583811+00:00",
+ "sources": [
+  {
+   "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+   "fact": "Outlook reported that Kohli and Gambhir shared a brief, seemingly cold, formal handshake at the Vizag practice session on 10 December 2026. Neither has commented, and unnamed BCCI sources reportedly told Kohli not to speak publicly.",
+   "stance": "supports: Neither player has commented, and BCCI sources reportedly advised Kohli to stay silent. That fits the claim that the people involved say nothing and the guesswork continues. The page says nothing about platforms profiting from the debate, and the BCCI advice rests on unnamed sources.",
+   "excerpt": "a brief, seemingly cold handshake. | there was little else to suggest a warm reunion | the meeting appeared strictly formal | has sparked fresh conversations among cricket fans | Neither has publicly commented on the latest interaction. | BCCI source: \"The dressing room needs a calmer atmosphere.\" (Summary of the page; these are not all exact quotes.)",
+   "date": "2026-12-11"
+  },
+  {
+   "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+   "fact": "The short handshake, after which Kohli walked away with his kitbag, led to considerable online speculation about the two men's working relationship. No direct quotes from either man were included.",
+   "stance": "neutral: It confirms the online speculation and that Kohli was reportedly advised not to comment. It offers no evidence on platform earnings or on the motives of those involved.",
+   "excerpt": "the two men exchanged a short handshake before Kohli walked away carrying his kitbag. | The brevity of the exchange has led to considerable online commentary and speculation about the nature of their working relationship.",
+   "date": "2026-12-17"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] Every Indian can read a whole fight into [one short handshake]\nOne cricket clip proved it. Your manager's replies get it daily.\n \n\n[slide 1] Every Indian can read a whole fight into one short handshake. Ask anyone with a manager.\nSwipe to read →\n\n[slide 2] This week it was Virat Kohli and India's head coach, Gautam Gambhir. They shook hands at a Vizag practice session. Quick, formal, done. Fans named it: \"coldest handshake ever.\"\n\n[slide 3] Neither man has confirmed a rift, or said anything at all. So the rest of us did the decoding for them, frame by frame.\n\n[slide 4] Same skill, smaller screen. You shut your laptop and see your manager's reply to your long, careful update: \"Noted.\"\nFull stop included. Dinner is now cancelled.\n\n[slide 5] So you screenshot it and send it to your closest friend from work, captioned \"what does this mean.\"\n\n[slide 6] Her first question is the expert one: \"Your manager usually sends a thumbs up, na?\"\n\n[slide 7] Then the detective work begins. You check what he sent your teammate yesterday (\"Great work!\"). You replay the standup. Before the dal goes cold, you've updated your CV.\n\n[slide 8] Next morning he says \"Hi\" on Teams. No smiley.\nYou start again.\n\n[slide 9] That handshake was over before Kohli walked off with his kitbag, and the whole internet still had a theory.\nYour manager's \"Noted.\" is one word. You've given it years.\n\n[end card] Read it again the next time a one-word reply ruins your dinner.\nSend to the friend who gets all your 'what does this mean' screenshots.\n\n[caption] You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager.\n\nNeither man has said a word, and that silence is exactly what keeps the theories coming.\n\n\"Noted. Full stop bhi lagaya hai. Matlab gussa hai na?\"\n\nSend this to the friend who gets every 'what does this mean' screenshot you've ever taken.\n\n[alt text] Text carousel of nine slides. It claims every Indian can read a whole fight into one short handshake. It points to the quick, formal handshake between Virat Kohli and India's head coach Gautam Gambhir at a Vizag practice session, which fans named the coldest handshake ever, and notes neither man has confirmed a rift or commented, so fans decoded it frame by frame. It then follows a reader decoding a manager's one-word 'Noted.' reply over dinner: screenshotting it to a close friend from work, checking old messages, updating their CV, then starting again when the next morning's 'Hi' has no smiley. It ends: the handshake was over before Kohli walked off with his kitbag, and the whole internet still had a theory; your manager's 'Noted.' is one word and you've given it years.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+     "sentence": "They shook hands at a Vizag practice session.",
+     "type": "event",
+     "core": true,
+     "framed_as": "current"
+    },
+    {
+     "id": "c2",
+     "text": "Gautam Gambhir is India's head coach.",
+     "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+     "type": "entity_attribute",
+     "core": false,
+     "framed_as": "current"
+    },
+    {
+     "id": "c3",
+     "text": "The Kohli-Gambhir handshake was quick and formal.",
+     "sentence": "Quick, formal, done.",
+     "type": "event",
+     "core": false,
+     "framed_as": "current"
+    },
+    {
+     "id": "c4",
+     "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+     "sentence": "Fans named it: \"coldest handshake ever.\"",
+     "type": "event",
+     "core": true,
+     "framed_as": "current"
+    },
+    {
+     "id": "c5",
+     "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+     "sentence": "Neither man has confirmed a rift, or said anything at all.",
+     "type": "event",
+     "core": true,
+     "framed_as": "current"
+    },
+    {
+     "id": "c6",
+     "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+     "sentence": "So the rest of us did the decoding for them, frame by frame.",
+     "type": "event",
+     "core": true,
+     "framed_as": "current"
+    },
+    {
+     "id": "c7",
+     "text": "After the Kohli–Gambhir handshake at the Vizag practice session, Virat Kohli walked off with his kitbag, and the handshake was over before he left.",
+     "sentence": "That handshake was over before Kohli walked off with his kitbag",
+     "type": "event",
+     "core": false,
+     "framed_as": "current"
+    },
+    {
+     "id": "c8",
+     "text": "Many people online came up with theories about the Kohli–Gambhir handshake.",
+     "sentence": "the whole internet still had a theory",
+     "type": "event",
+     "core": false,
+     "framed_as": "current"
+    },
+    {
+     "id": "c9",
+     "text": "Neither Virat Kohli nor Gautam Gambhir has said anything publicly about the handshake or a rift.",
+     "sentence": "Neither man has said a word",
+     "type": "event",
+     "core": true,
+     "framed_as": "current"
+    },
+    {
+     "id": "c10",
+     "text": "Indians read a rift into the brief Kohli–Gambhir handshake because they have spent years decoding terse messages from their own managers, and the two men's silence keeps the theories going.",
+     "sentence": "You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager. Neither man has said a word, and that silence is exactly what keeps the theories coming.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).": {
+   "id": "c1",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+     "tier": 2
+    }
+   ]
+  },
+  "Gautam Gambhir is India's head coach.": {
+   "id": "c2",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "Indian News Network",
+     "published_date": "2026-12-17",
+     "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+     "tier": 3
+    }
+   ]
+  },
+  "The Kohli-Gambhir handshake was quick and formal.": {
+   "id": "c3",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "appeared strictly formal",
+     "tier": 2
+    }
+   ]
+  },
+  "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"": {
+   "id": "c4",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+     "tier": 2
+    }
+   ]
+  },
+  "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.": {
+   "id": "c5",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "Neither has publicly commented on the latest interaction.",
+     "tier": 2
+    }
+   ]
+  },
+  "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.": {
+   "id": "c6",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "Indian News Network",
+     "published_date": "2026-12-17",
+     "quote": "considerable online commentary and speculation",
+     "tier": 3
+    }
+   ]
+  },
+  "The Kohli-Gambhir handshake lasted about two seconds.": {
+   "id": "c7",
+   "verdict": "unverifiable",
+   "event_date": "2026-12-10",
+   "correct": "Sources call the handshake only 'brief' or 'short'. None gives a duration in seconds.",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "brief, seemingly cold, formal handshake",
+     "tier": 2
+    }
+   ]
+  },
+  "The handshake was discussed in India for about a week.": {
+   "id": "c8",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "Coverage ran from 11 Dec to at least 17 Dec, so roughly a week.",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "Indian News Network",
+     "published_date": "2026-12-17",
+     "quote": "considerable online commentary and speculation",
+     "tier": 3
+    }
+   ]
+  },
+  "_skeptic": {
+   "8316fd6967c424953676a8ee25e9f2429fbb33d0": {
+    "holds": true,
+    "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+    "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+      "published_date": "2026-12-14",
+      "quote": "head coach Gautam Gambhir lashed out at his critics"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+      "published_date": "2026-12-11",
+      "quote": "a frosty handshake on the field"
+     },
+     {
+      "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+      "published_date": "",
+      "quote": "coldest handshake ever"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+      "published_date": "2026-12-18",
+      "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+     }
+    ]
+   },
+   "0c683838f32a3005431059d20f1f22301f89cfe8": {
+    "holds": true,
+    "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+    "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+      "published_date": "2026-12-14",
+      "quote": "head coach Gautam Gambhir lashed out at his critics"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+      "published_date": "2026-12-11",
+      "quote": "a frosty handshake on the field"
+     },
+     {
+      "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+      "published_date": "",
+      "quote": "coldest handshake ever"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+      "published_date": "2026-12-18",
+      "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+     }
+    ]
+   },
+   "23bc1ed508c760089c09c434b21c7df38d8b3aee": {
+    "holds": true,
+    "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+    "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+      "published_date": "2026-12-14",
+      "quote": "head coach Gautam Gambhir lashed out at his critics"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+      "published_date": "2026-12-11",
+      "quote": "a frosty handshake on the field"
+     },
+     {
+      "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+      "published_date": "",
+      "quote": "coldest handshake ever"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+      "published_date": "2026-12-18",
+      "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "37c8014a30430d5b9a5bae91957bfca144151cc4": {
+    "holds": true,
+    "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+    "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+      "published_date": "2026-12-14",
+      "quote": "head coach Gautam Gambhir lashed out at his critics"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+      "published_date": "2026-12-11",
+      "quote": "a frosty handshake on the field"
+     },
+     {
+      "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+      "published_date": "",
+      "quote": "coldest handshake ever"
+     },
+     {
+      "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+      "published_date": "2026-12-18",
+      "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "9c5e2fe09c73f178044f62d1d8dcf6b4ddd72be5": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'The Kohli-Gambhir handshake lasted about two seconds.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "That handshake lasted two seconds, and India gave it a week."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "The Kohli-Gambhir handshake lasted about two seconds.",
+      "sentence": "That handshake lasted two seconds, and India gave it a week.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "The handshake was discussed in India for about a week.",
+      "sentence": "That handshake lasted two seconds, and India gave it a week.",
+      "type": "figure",
+      "core": true,
+      "framed_as": "current"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Sources call the handshake only 'brief' or 'short'. None gives a duration in seconds.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "brief, seemingly cold, formal handshake",
+        "tier": 2
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Coverage ran from 11 Dec to at least 17 Dec, so roughly a week.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "9c5e2fe09c73f178044f62d1d8dcf6b4ddd72be5",
+    "at": "2026-12-19T10:03:53.410887+00:00"
+   },
+   "5b14a78b9a92474555b95e615965e40170c8e0d6": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'Indian fans and public discussed the Kohli–Gambhir handshake for about a week.'. Cut it, or state it only if a source says it.",
+     "Could not verify: 'Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "The Kohli–Gambhir handshake at the Vizag practice session was over before Kohli walked off with his kitbag.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag, and India gave it a week.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "Indian fans and public discussed the Kohli–Gambhir handshake for about a week.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag, and India gave it a week.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c9",
+      "text": "Neither Virat Kohli nor Gautam Gambhir has publicly said anything about the handshake.",
+      "sentence": "Neither of them said a word, and that silence is exactly what kept everyone guessing.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c10",
+      "text": "Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.",
+      "sentence": "We decoded the Kohli Gambhir handshake in seconds because we practise daily on our manager's texts.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c11",
+      "text": "Premises: Indians routinely over-analyse terse messages from their managers, and fans over-analysed a brief Kohli–Gambhir handshake as a sign of a fight. Conclusion: daily practice at decoding manager texts is why Indians can read a whole fight into one short handshake.",
+      "sentence": "We decoded the Kohli Gambhir handshake in seconds because we practise daily on our manager's texts.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "event_date": "2025-12-10",
+      "correct": "The handshake was brief, and Kohli then walked away with his kitbag. The date is 10 December as given in the leads. The Outlook piece says the year was 2026, but the leads and the post's timeline may differ.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "After the handshake, Kohli walked away carrying his kitbag.",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Sources show online discussion starting around 10–11 December, with commentary still running on 17 December. None gives a duration of about a week.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c9": {
+      "id": "c9",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "As of the reports (11 and 17 December), neither man had publicly commented on the handshake. I could not check for later statements. The post goes live on 25 December.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither Kohli nor Gambhir has publicly commented on the interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c10": {
+      "id": "c10",
+      "verdict": "unverifiable",
+      "event_date": "2026-12-10",
+      "correct": "Fans did read a rift into the handshake, but no source says how fast they did it. The 'within seconds' timing is not documented.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "the exchange sparked fresh conversation among fans",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "5b14a78b9a92474555b95e615965e40170c8e0d6",
+    "at": "2026-12-19T10:05:17.793669+00:00"
+   },
+   "c2433b37804506ed81a4c4b33c20a72092588ceb": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+      "sentence": "They shook hands at a Vizag practice session.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c2",
+      "text": "Gautam Gambhir is India's head coach.",
+      "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+      "type": "entity_attribute",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c3",
+      "text": "The Kohli-Gambhir handshake was quick and formal.",
+      "sentence": "Quick, formal, done.",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c4",
+      "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+      "sentence": "Fans named it: \"coldest handshake ever.\"",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c5",
+      "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+      "sentence": "Neither man has confirmed a rift, or said anything at all.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c6",
+      "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+      "sentence": "So the rest of us did the decoding for them, frame by frame.",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c7",
+      "text": "After the Kohli–Gambhir handshake at the Vizag practice session, Virat Kohli walked off with his kitbag, and the handshake was over before he left.",
+      "sentence": "That handshake was over before Kohli walked off with his kitbag",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c8",
+      "text": "Many people online came up with theories about the Kohli–Gambhir handshake.",
+      "sentence": "the whole internet still had a theory",
+      "type": "event",
+      "core": false,
+      "framed_as": "current"
+     },
+     {
+      "id": "c9",
+      "text": "Neither Virat Kohli nor Gautam Gambhir has said anything publicly about the handshake or a rift.",
+      "sentence": "Neither man has said a word",
+      "type": "event",
+      "core": true,
+      "framed_as": "current"
+     },
+     {
+      "id": "c10",
+      "text": "Indians read a rift into the brief Kohli–Gambhir handshake because they have spent years decoding terse messages from their own managers, and the two men's silence keeps the theories going.",
+      "sentence": "You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager. Neither man has said a word, and that silence is exactly what keeps the theories coming.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+        "tier": 2
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "appeared strictly formal",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+        "tier": 2
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     },
+     "c6": {
+      "id": "c6",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "Indian News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation",
+        "tier": 3
+       }
+      ]
+     },
+     "c7": {
+      "id": "c7",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "India News Network",
+        "published_date": "2026-12-17",
+        "quote": "the two men exchanged a short handshake before Kohli walked away carrying his kitbag",
+        "tier": 3
+       }
+      ]
+     },
+     "c8": {
+      "id": "c8",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "",
+      "sources": [
+       {
+        "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+        "publisher": "India News Network",
+        "published_date": "2026-12-17",
+        "quote": "considerable online commentary and speculation about the nature of their working relationship",
+        "tier": 3
+       },
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "sparked fresh conversations among cricket fans",
+        "tier": 2
+       }
+      ]
+     },
+     "c9": {
+      "id": "c9",
+      "verdict": "supported",
+      "event_date": "2026-12-10",
+      "correct": "As of the latest reports (11 and 17 December 2026), neither man had commented. I couldn't check after that, and the post goes live on 25 December, so a later comment is possible.",
+      "sources": [
+       {
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+        "publisher": "Outlook India",
+        "published_date": "2026-12-11",
+        "quote": "Neither has publicly commented on the latest interaction.",
+        "tier": 2
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+     "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+       "published_date": "2026-12-14",
+       "quote": "head coach Gautam Gambhir lashed out at his critics"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+       "published_date": "2026-12-11",
+       "quote": "a frosty handshake on the field"
+      },
+      {
+       "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+       "published_date": "",
+       "quote": "coldest handshake ever"
+      },
+      {
+       "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+       "published_date": "2026-12-18",
+       "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+      }
+     ]
+    },
+    "text_hash": "c2433b37804506ed81a4c4b33c20a72092588ceb",
+    "at": "2026-12-19T10:06:35.957634+00:00"
+   }
+  },
+  "The Kohli–Gambhir handshake at the Vizag practice session was over before Kohli walked off with his kitbag.": {
+   "id": "c7",
+   "verdict": "supported",
+   "event_date": "2025-12-10",
+   "correct": "The handshake was brief, and Kohli then walked away with his kitbag. The date is 10 December as given in the leads. The Outlook piece says the year was 2026, but the leads and the post's timeline may differ.",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "Indian News Network",
+     "published_date": "2026-12-17",
+     "quote": "After the handshake, Kohli walked away carrying his kitbag.",
+     "tier": 3
+    }
+   ]
+  },
+  "Indian fans and public discussed the Kohli–Gambhir handshake for about a week.": {
+   "id": "c8",
+   "verdict": "unverifiable",
+   "event_date": "2026-12-10",
+   "correct": "Sources show online discussion starting around 10–11 December, with commentary still running on 17 December. None gives a duration of about a week.",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "Indian News Network",
+     "published_date": "2026-12-17",
+     "quote": "considerable online commentary and speculation",
+     "tier": 3
+    }
+   ]
+  },
+  "Neither Virat Kohli nor Gautam Gambhir has publicly said anything about the handshake.": {
+   "id": "c9",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "As of the reports (11 and 17 December), neither man had publicly commented on the handshake. I could not check for later statements. The post goes live on 25 December.",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "Neither Kohli nor Gambhir has publicly commented on the interaction.",
+     "tier": 2
+    }
+   ]
+  },
+  "Fans quickly read a rift into the Kohli–Gambhir handshake within seconds.": {
+   "id": "c10",
+   "verdict": "unverifiable",
+   "event_date": "2026-12-10",
+   "correct": "Fans did read a rift into the handshake, but no source says how fast they did it. The 'within seconds' timing is not documented.",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "the exchange sparked fresh conversation among fans",
+     "tier": 2
+    }
+   ]
+  },
+  "After the Kohli–Gambhir handshake at the Vizag practice session, Virat Kohli walked off with his kitbag, and the handshake was over before he left.": {
+   "id": "c7",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "India News Network",
+     "published_date": "2026-12-17",
+     "quote": "the two men exchanged a short handshake before Kohli walked away carrying his kitbag",
+     "tier": 3
+    }
+   ]
+  },
+  "Many people online came up with theories about the Kohli–Gambhir handshake.": {
+   "id": "c8",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "",
+   "sources": [
+    {
+     "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+     "publisher": "India News Network",
+     "published_date": "2026-12-17",
+     "quote": "considerable online commentary and speculation about the nature of their working relationship",
+     "tier": 3
+    },
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "sparked fresh conversations among cricket fans",
+     "tier": 2
+    }
+   ]
+  },
+  "Neither Virat Kohli nor Gautam Gambhir has said anything publicly about the handshake or a rift.": {
+   "id": "c9",
+   "verdict": "supported",
+   "event_date": "2026-12-10",
+   "correct": "As of the latest reports (11 and 17 December 2026), neither man had commented. I couldn't check after that, and the post goes live on 25 December, so a later comment is possible.",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+     "publisher": "Outlook India",
+     "published_date": "2026-12-11",
+     "quote": "Neither has publicly commented on the latest interaction.",
+     "tier": 2
+    }
+   ]
   }
  },
- "history": [],
- "updated_at": "2026-12-18T11:03:26.655136+00:00"
+ "draft": {
+  "cover": {
+   "headline": "Every Indian can read a whole fight into [one short handshake]",
+   "sub": "One cricket clip proved it. Your manager's replies get it daily."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Every Indian can read a whole fight into one short handshake. Ask anyone with a manager.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "Whose handshake got the whole country decoding?"
+   },
+   {
+    "paragraphs": [
+     "This week it was Virat Kohli and India's head coach, Gautam Gambhir. They shook hands at a Vizag practice session. Quick, formal, done. Fans named it: \"coldest handshake ever.\""
+    ],
+    "why_swipe": "What did the two men say about it?"
+   },
+   {
+    "paragraphs": [
+     "Neither man has confirmed a rift, or said anything at all. So the rest of us did the decoding for them, frame by frame."
+    ],
+    "why_swipe": "Where does the reader come in?"
+   },
+   {
+    "paragraphs": [
+     "Same skill, smaller screen. You shut your laptop and see your manager's reply to your long, careful update: \"Noted.\"",
+     "Full stop included. Dinner is now cancelled."
+    ],
+    "why_swipe": "What do you do with a one-word reply?"
+   },
+   {
+    "paragraphs": [
+     "So you screenshot it and send it to your closest friend from work, captioned \"what does this mean.\""
+    ],
+    "why_swipe": "what happens next?"
+   },
+   {
+    "paragraphs": [
+     "Her first question is the expert one: \"Your manager usually sends a thumbs up, na?\""
+    ],
+    "why_swipe": "How deep does the investigation go?"
+   },
+   {
+    "paragraphs": [
+     "Then the detective work begins. You check what he sent your teammate yesterday (\"Great work!\"). You replay the standup. Before the dal goes cold, you've updated your CV."
+    ],
+    "why_swipe": "Does the morning fix it?"
+   },
+   {
+    "paragraphs": [
+     "Next morning he says \"Hi\" on Teams. No smiley.",
+     "You start again."
+    ],
+    "why_swipe": "So what's the verdict?"
+   },
+   {
+    "paragraphs": [
+     "That handshake was over before Kohli walked off with his kitbag, and the whole internet still had a theory.",
+     "Your manager's \"Noted.\" is one word. You've given it years."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again the next time a one-word reply ruins your dinner.",
+   "send": "Send to the friend who gets all your 'what does this mean' screenshots.",
+   "promise": "How Indians really read each other."
+  },
+  "alt_text": "Text carousel of nine slides. It claims every Indian can read a whole fight into one short handshake. It points to the quick, formal handshake between Virat Kohli and India's head coach Gautam Gambhir at a Vizag practice session, which fans named the coldest handshake ever, and notes neither man has confirmed a rift or commented, so fans decoded it frame by frame. It then follows a reader decoding a manager's one-word 'Noted.' reply over dinner: screenshotting it to a close friend from work, checking old messages, updating their CV, then starting again when the next morning's 'Hi' has no smiley. It ends: the handshake was over before Kohli walked off with his kitbag, and the whole internet still had a theory; your manager's 'Noted.' is one word and you've given it years.",
+  "claims": [
+   {
+    "text": "Kohli and head coach Gautam Gambhir shook hands, briefly and formally, at a Visakhapatnam (Vizag) practice session.",
+    "source_url": "topic"
+   },
+   {
+    "text": "Fans called it the 'coldest handshake ever' (used as scene colour from fan reactions).",
+    "source_url": "topic"
+   },
+   {
+    "text": "Neither Kohli nor Gambhir has confirmed a rift or commented on the handshake.",
+    "source_url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka"
+   },
+   {
+    "text": "After the short handshake, Kohli walked away carrying his kitbag, and the exchange led to considerable online speculation.",
+    "source_url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217"
+   }
+  ],
+  "caption": "You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager.\n\nNeither man has said a word, and that silence is exactly what keeps the theories coming.\n\n\"Noted. Full stop bhi lagaya hai. Matlab gussa hai na?\"\n\nSend this to the friend who gets every 'what does this mean' screenshot you've ever taken.",
+  "hashtags": [
+   "#KohliGambhir",
+   "#IndianCinema"
+  ],
+  "caption_style": "send",
+  "search_phrase": "Kohli Gambhir handshake",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "Virat Kohli and India's head coach Gautam Gambhir shook hands at a practice session in Vizag (Visakhapatnam).",
+    "sentence": "They shook hands at a Vizag practice session.",
+    "type": "event",
+    "core": true,
+    "framed_as": "current"
+   },
+   {
+    "id": "c2",
+    "text": "Gautam Gambhir is India's head coach.",
+    "sentence": "Virat Kohli and India's head coach, Gautam Gambhir.",
+    "type": "entity_attribute",
+    "core": false,
+    "framed_as": "current"
+   },
+   {
+    "id": "c3",
+    "text": "The Kohli-Gambhir handshake was quick and formal.",
+    "sentence": "Quick, formal, done.",
+    "type": "event",
+    "core": false,
+    "framed_as": "current"
+   },
+   {
+    "id": "c4",
+    "text": "Fans called the Kohli-Gambhir handshake the \"coldest handshake ever.\"",
+    "sentence": "Fans named it: \"coldest handshake ever.\"",
+    "type": "event",
+    "core": true,
+    "framed_as": "current"
+   },
+   {
+    "id": "c5",
+    "text": "Neither Kohli nor Gambhir has confirmed a rift or said anything publicly about the handshake.",
+    "sentence": "Neither man has confirmed a rift, or said anything at all.",
+    "type": "event",
+    "core": true,
+    "framed_as": "current"
+   },
+   {
+    "id": "c6",
+    "text": "Fans analysed the Kohli-Gambhir handshake frame by frame, speculating about a rift.",
+    "sentence": "So the rest of us did the decoding for them, frame by frame.",
+    "type": "event",
+    "core": true,
+    "framed_as": "current"
+   },
+   {
+    "id": "c7",
+    "text": "After the Kohli–Gambhir handshake at the Vizag practice session, Virat Kohli walked off with his kitbag, and the handshake was over before he left.",
+    "sentence": "That handshake was over before Kohli walked off with his kitbag",
+    "type": "event",
+    "core": false,
+    "framed_as": "current"
+   },
+   {
+    "id": "c8",
+    "text": "Many people online came up with theories about the Kohli–Gambhir handshake.",
+    "sentence": "the whole internet still had a theory",
+    "type": "event",
+    "core": false,
+    "framed_as": "current"
+   },
+   {
+    "id": "c9",
+    "text": "Neither Virat Kohli nor Gautam Gambhir has said anything publicly about the handshake or a rift.",
+    "sentence": "Neither man has said a word",
+    "type": "event",
+    "core": true,
+    "framed_as": "current"
+   },
+   {
+    "id": "c10",
+    "text": "Indians read a rift into the brief Kohli–Gambhir handshake because they have spent years decoding terse messages from their own managers, and the two men's silence keeps the theories going.",
+    "sentence": "You decoded the Kohli Gambhir handshake in seconds because you've had years of practice on your manager. Neither man has said a word, and that silence is exactly what keeps the theories coming.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {
+   "c1": {
+    "id": "c1",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "sources": [
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "during India's first practice session at the ACA-VDCA Cricket Stadium on December 10",
+      "tier": 2
+     }
+    ]
+   },
+   "c2": {
+    "id": "c2",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "sources": [
+     {
+      "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+      "publisher": "Indian News Network",
+      "published_date": "2026-12-17",
+      "quote": "A brief handshake between Indian cricket captain Virat Kohli and head coach Gautam Gambhir",
+      "tier": 3
+     }
+    ]
+   },
+   "c3": {
+    "id": "c3",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "sources": [
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "appeared strictly formal",
+      "tier": 2
+     }
+    ]
+   },
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "sources": [
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-india-vs-sri-lanka-handshake-fans-reaction",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "Coldest handshake ever (viral fan comment, per search summary of the fan-reaction piece)",
+      "tier": 2
+     }
+    ]
+   },
+   "c5": {
+    "id": "c5",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "sources": [
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "Neither has publicly commented on the latest interaction.",
+      "tier": 2
+     }
+    ]
+   },
+   "c6": {
+    "id": "c6",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "correct": "Fans and commentators speculated widely about a rift. I found no source describing a literal frame-by-frame analysis, but the picture is right.",
+    "sources": [
+     {
+      "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+      "publisher": "Indian News Network",
+      "published_date": "2026-12-17",
+      "quote": "considerable online commentary and speculation",
+      "tier": 3
+     }
+    ]
+   },
+   "c7": {
+    "id": "c7",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "correct": "",
+    "sources": [
+     {
+      "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+      "publisher": "India News Network",
+      "published_date": "2026-12-17",
+      "quote": "the two men exchanged a short handshake before Kohli walked away carrying his kitbag",
+      "tier": 3
+     }
+    ]
+   },
+   "c8": {
+    "id": "c8",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "correct": "",
+    "sources": [
+     {
+      "url": "https://www.indianewsnetwork.com/en/kohli-gambhir-brief-handshake-sparks-online-discussion-20261217",
+      "publisher": "India News Network",
+      "published_date": "2026-12-17",
+      "quote": "considerable online commentary and speculation about the nature of their working relationship",
+      "tier": 3
+     },
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "sparked fresh conversations among cricket fans",
+      "tier": 2
+     }
+    ]
+   },
+   "c9": {
+    "id": "c9",
+    "verdict": "supported",
+    "event_date": "2026-12-10",
+    "correct": "As of the latest reports (11 and 17 December 2026), neither man had commented. I couldn't check after that, and the post goes live on 25 December, so a later comment is possible.",
+    "sources": [
+     {
+      "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-gautam-gambhir-cold-handshake-vizag-video-india-vs-sri-lanka",
+      "publisher": "Outlook India",
+      "published_date": "2026-12-11",
+      "quote": "Neither has publicly commented on the latest interaction.",
+      "tier": 2
+     }
+    ]
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "None. Gautam Gambhir is India's head coach. Al Jazeera called him that on 14 Dec 2026, and Yahoo Sports reported his handshake with Kohli in Visakhapatnam on 11 Dec 2026. The handshake did happen at India's training session before the Sri Lanka ODI series. Fans and media called it frosty and even the 'coldest handshake ever', and I found no on-record statement from either man about it.",
+   "actual_mechanism": "BCCI appointed Gambhir head coach of India's men's team, with a term reported to run until December 2027. His job is under pressure: the BCCI issued a 'no personal remarks' advisory after he attacked his critics, a fan petition calls for his removal, and an 18 Dec report says he could be sacked. None of this is confirmed, so recheck his status just before the 25 Dec post date. The handshake happened at a Thursday practice session in Vizag (reported 11 Dec). Accounts differ on how cold it was: some say Gambhir smiled while Kohli held back. That difference supports the post's point that everyone is decoding a two-second clip.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst",
+     "published_date": "2026-12-14",
+     "quote": "head coach Gautam Gambhir lashed out at his critics"
+    },
+    {
+     "url": "https://sports.yahoo.com/cricket/articles/frosty-handshake-between-virat-kohli-040503576.html",
+     "published_date": "2026-12-11",
+     "quote": "a frosty handshake on the field"
+    },
+    {
+     "url": "https://newsdrum.in/sports/rohit-sharma-gautam-gambhir-viral-clips-handshake-fact-check-12917527",
+     "published_date": "",
+     "quote": "coldest handshake ever"
+    },
+    {
+     "url": "https://sports.yahoo.com/cricket/articles/fans-speculate-gautam-gambhir-could-135025371.html",
+     "published_date": "2026-12-18",
+     "quote": "Fans speculate Gautam Gambhir could be sacked as India coach"
+    }
+   ]
+  },
+  "text_hash": "c2433b37804506ed81a4c4b33c20a72092588ceb",
+  "at": "2026-12-19T10:06:35.957634+00:00"
+ },
+ "varun": {
+  "pass": true,
+  "score": 4,
+  "misses": [
+   {
+    "where": "cover",
+    "line": "One cricket clip proved it. Your manager's replies get it daily.",
+    "why": "stiff, unclear: 'get it daily' doesn't land",
+    "try": "One cricket clip proved it. Your manager proves it every day."
+   }
+  ],
+  "best": "Full stop included. Dinner is now cancelled.",
+  "claim": "Every Indian can read a whole fight into one short handshake.",
+  "wit": "Your manager's \"Noted.\" is one word. You've given it years.",
+  "late": true,
+  "passed": true,
+  "text_hash": "c2433b37804506ed81a4c4b33c20a72092588ceb"
+ },
+ "alt_texts": [
+  "Every Indian can read a whole fight into one short handshake. Ask anyone with a manager.",
+  "This week it was Virat Kohli and India's head coach, Gautam Gambhir. They shook hands at a Vizag practice session. Quick, formal, done. Fans named it: \"coldest handshake ever.\"",
+  "Neither man has confirmed a rift, or said anything at all. So the rest of us did the decoding for them, frame by frame.",
+  "Same skill, smaller screen. You shut your laptop and see your manager's reply to your long, careful update: \"Noted.\" Full stop included. Dinner is now cancelled.",
+  "So you screenshot it and send it to your closest friend from work, captioned \"what does this mean.\"",
+  "Her first question is the expert one: \"Your manager usually sends a thumbs up, na?\"",
+  "Then the detective work begins. You check what he sent your teammate yesterday (\"Great work!\"). You replay the standup. Before the dal goes cold, you've updated your CV.",
+  "Next morning he says \"Hi\" on Teams. No smiley. You start again.",
+  "That handshake was over before Kohli walked off with his kitbag, and the whole internet still had a theory. Your manager's \"Noted.\" is one word. You've given it years."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_08.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-49/slide_09.jpg"
+ ],
+ "buffer_attempted_at": "2026-12-19T10:06:50.606956+00:00",
+ "buffer_post_id": "6b26573bd0c4ec9f2a515a54"
 }
