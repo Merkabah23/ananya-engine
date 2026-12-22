@@ -1,8 +1,8 @@
 {
  "id": "2026-12-52",
- "status": "planned",
- "due": null,
- "format": "spare",
+ "status": "uploaded",
+ "due": "2026-12-31T20:30:00+05:30",
+ "format": "carousel",
  "topic": {
   "title": "We search the meme just to be in on it",
   "claim": "Half of what we call a viral meme is us Googling the joke so we are not the only one who doesn't get it.",
@@ -59,8 +59,1097 @@
     "because": 4
    },
    "format_fit": "single"
+  },
+  "shape": "roast"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": false,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 4,
+     "fresh_angle": 3,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 3,
+     "tight": 4,
+     "clear": 3,
+     "informative": 3
+    },
+    "notes": [
+     "slides 2, 3 and 5: the story runs in the opposite order to the cover. Slide 1 says we \"laughed at a meme first and Googled it later\", but here you Google 67 on slide 3 and only send the skulls on slide 5. Make the reader fake the laugh on slide 2: 67 lands in the group or the comments, everyone is dying, and you send the two skulls straight away. Move \"One looked like you weren't sure\" there too. Then slide 3 is the secret Google, and the cover claim is proved by the second swipe.",
+     "slide 5: once the skulls move to slide 2, this slide needs a new, funnier step after \"understood it less than before\". Use the beat the topic already has: you half understand it and repost it anyway. Have the reader put 67 on their own story, still with no idea what it means. This also fixes slide 7, where \"mummy saw 67 on your story\" comes from nowhere because we never saw you post it.",
+     "slide 6: \"And that went so well. So during the World Cup...\" is a choppy link, and it jumps away from 67 just before slide 7 returns to it. Join it into one spoken sentence that shows growing confidence, such as getting away with 67 being the same nerve that had you forwarding a football joke to the office group during the World Cup. Keep \"You still call half-time \\\"interval\\\"\" exactly as it is; it is the best line in the post.",
+     "slides 7 and 8: the ending works and the second Google is the right callback, so keep it and add no lesson. But \"Try me.\" sounds like a film line, not an Indian mother. Give her something she would really say, in the same Hinglish as \"Rehne do\", like \"Toh samjha na, main sun rahi hoon.\" Then make the last sentence land harder by joining the fake call and the Googling, so the final words are \"Googled it again\".",
+     "slide 1: cut \"Swipe to read →\". It is filler and weakens a confident claim. Let the line stand alone, or add a short second beat that sharpens the laugh without mentioning the second Google, which would give away the close."
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "slides 2, 3 and 5: the story runs in the opposite order to the cover. Slide 1 says we \"laughed at a meme first and Googled it later\", but here you Google 67 on slide 3 and only send the skulls on slide 5. Make the reader fake the laugh on slide 2: 67 lands in the group or the comments, everyone is dying, and you send the two skulls straight away. Move \"One looked like you weren't sure\" there too. Then slide 3 is the secret Google, and the cover claim is proved by the second swipe.",
+    "slide 5: once the skulls move to slide 2, this slide needs a new, funnier step after \"understood it less than before\". Use the beat the topic already has: you half understand it and repost it anyway. Have the reader put 67 on their own story, still with no idea what it means. This also fixes slide 7, where \"mummy saw 67 on your story\" comes from nowhere because we never saw you post it.",
+    "slide 6: \"And that went so well. So during the World Cup...\" is a choppy link, and it jumps away from 67 just before slide 7 returns to it. Join it into one spoken sentence that shows growing confidence, such as getting away with 67 being the same nerve that had you forwarding a football joke to the office group during the World Cup. Keep \"You still call half-time \\\"interval\\\"\" exactly as it is; it is the best line in the post.",
+    "slides 7 and 8: the ending works and the second Google is the right callback, so keep it and add no lesson. But \"Try me.\" sounds like a film line, not an Indian mother. Give her something she would really say, in the same Hinglish as \"Rehne do\", like \"Toh samjha na, main sun rahi hoon.\" Then make the last sentence land harder by joining the fake call and the Googling, so the final words are \"Googled it again\".",
+    "slide 1: cut \"Swipe to read →\". It is filler and weakens a confident claim. Let the line stand alone, or add a short second beat that sharpens the laugh without mentioning the second Google, which would give away the close."
+   ]
+  },
+  {
+   "attempt": 1,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 5,
+     "iq": 3,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "All five earlier notes are settled: the fake laugh now comes before the Google, the reader posts 67 on their own story, the football slide links in one spoken sentence, mummy sounds like a real mother, and slide 1 stands alone. No rewrite is needed.",
+     "slides 2, 3, 5 and 8 (optional polish): four sentences start with \"So\" (\"So you sent two skulls\", \"So you typed\", \"So naturally\", \"So you said\"). If you touch anything, drop it on slide 3 only: \"Then you typed \\\"67 meaning\\\" into Google with the brightness turned down.\" If you do, open slide 4 with \"You read the explanation twice\" so \"Then\" doesn't repeat. Leave every other line as it is."
+    ]
+   }
+  },
+  {
+   "attempt": 1,
+   "varun": {
+    "pass": false,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 6",
+      "line": "It's the same nerve that had you forwarding a football joke to the office group during the World Cup.",
+      "why": "written phrasing, explains the link instead of just saying it",
+      "try": "And this is the same you who forwarded a football joke to the office group during the World Cup."
+     },
+     {
+      "where": "cover",
+      "line": "The skull emoji was sent well before the joke was understood.",
+      "why": "stiff passive, reads like a report",
+      "try": "You sent the skull emoji way before you got the joke."
+     }
+    ],
+    "best": "So you typed \"67 meaning\" into Google with the brightness turned down. Like it was a medical problem.",
+    "claim": "Every Indian with a phone has laughed at a meme first and Googled it later.",
+    "wit": "Your friends replied with skulls. You now suspect every one of them.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Not Varun (slide 6): 'It's the same nerve that had you forwarding a football joke to the office group during the World Cup.' reads as written phrasing, explains the link instead of just saying it. Say it the way he would, e.g. 'And this is the same you who forwarded a football joke to the office group during the World Cup.' (his register, your words, same facts).",
+    "Not Varun (cover): 'The skull emoji was sent well before the joke was understood.' reads as stiff passive, reads like a report. Say it the way he would, e.g. 'You sent the skull emoji way before you got the joke.' (his register, your words, same facts)."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 3,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": []
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [],
+    "best": "You still call half-time \"interval\".",
+    "claim": "Every Indian with a phone has laughed at a meme first and Googled it later.",
+    "wit": "Your friends replied with skulls. You now suspect every one of them.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "We all laugh at memes like 67 and pretend to get them, then secretly Google them because we don't actually understand.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 2,
+      "why": "'Two skulls' and 'one looked like you weren't sure' took a re-read; I didn't get how one skull emoji can look unsure."
+     },
+     {
+      "slide": 4,
+      "why": "It says I read the explanation but never says what it was, so I still don't know what 67 means."
+     },
+     {
+      "slide": 6,
+      "why": "The World Cup football joke and 'interval' came from nowhere. I didn't see how it connects to 67."
+     }
+    ],
+    "ideas": [
+     "People laugh at and share memes they don't understand, then Google them secretly and bluff, even to family",
+     "You pretend to follow football while still being an outsider to it (office joke, 'interval')"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 2): a first-time reader got lost here: 'Two skulls' and 'one looked like you weren't sure' took a re-read; I didn't get how one skull emoji can look unsure.. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 4): a first-time reader got lost here: It says I read the explanation but never says what it was, so I still don't know what 67 means.. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 6): a first-time reader got lost here: The World Cup football joke and 'interval' came from nowhere. I didn't see how it connects to 67.. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 2: settled. One skull emoji sent with no idea why is clear on first read, and it sets up the secret Google on slide 3. No change needed.",
+     "slide 4: settled. \"67 doesn't really mean anything\" now gives the answer and makes the ending funnier. The supplied sources don't state it, so the fact check should confirm it before the post goes out. Keep the wording as plain as it is.",
+     "slide 6: settled. \"It wasn't even your first time\" links the World Cup joke back to 67, and \"You still call half-time 'interval'\" now lands as proof of the bluff. No change needed."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 4",
+      "line": "You read it twice, sure you had missed something.",
+      "why": "stiff, written phrasing; scene line with no joke or punch in it",
+      "try": "You read it twice. Bas? That's it?"
+     }
+    ],
+    "best": "You still call half-time \"interval\".",
+    "claim": "Every Indian with a phone has laughed at a meme first and Googled it later.",
+    "wit": "Your friends replied with skulls. You now suspect every one of them.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "People laugh at and share memes they don't understand, then secretly Google them so they don't look out of the loop, even when the meme (like 67) means nothing.",
+    "reason": "none",
+    "lost": [
+     {
+      "slide": 6,
+      "why": "Sudden jump back to a World Cup football joke, and the 'interval' line seemed to come from nowhere. Had to re-read to see it meant I don't really know football."
+     },
+     {
+      "slide": 8,
+      "why": "Had to think for a second about why I'd Google it again. I guess it's because I still can't explain it to mummy."
+     }
+    ],
+    "ideas": [
+     "We pretend to get memes and secretly Google them, as with 67"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": false
+   }
+  },
+  {
+   "attempt": 3,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "67 was a meme that circulated widely, including among people in India, in 2026.",
+      "sentence": "This year it was 67. Just the number.",
+      "type": "event",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c2",
+      "text": "Google published a list of top memes searched in India for 2026.",
+      "sentence": "67 topped Google India's meme list for 2026.",
+      "type": "event",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c3",
+      "text": "67 ranked first on Google India's meme search list for 2026.",
+      "sentence": "You had company. 67 topped Google India's meme list for 2026.",
+      "type": "superlative",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "The 67 meme has no real fixed meaning.",
+      "sentence": "And the answer was that 67 doesn't really mean anything.",
+      "type": "entity_attribute",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "A football World Cup was held in 2026.",
+      "sentence": "During the World Cup, you sent the office group a football joke you didn't get either.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+        "publisher": "Google India",
+        "published_date": "2026-12-09",
+        "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes",
+        "tier": 1
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+        "publisher": "Google Trends",
+        "quote": "67 meme",
+        "tier": 1
+       },
+       {
+        "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+        "publisher": "Google India",
+        "published_date": "2026-12-09",
+        "quote": "From red-carpet glamour and barbershop cuts to the memes and slang that took over our feeds.",
+        "tier": 1
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+        "publisher": "Google Trends",
+        "quote": "67 meme",
+        "tier": 1
+       },
+       {
+        "url": "https://udayavani.com/specials/year-ender-what-indians-searched-most-on-google-in-2026-839726?lang=en",
+        "publisher": "Udayavani",
+        "published_date": "2026-12-10",
+        "quote": "The '67' meme was the most searched meme of the year",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+        "publisher": "Dictionary.com",
+        "published_date": "2025-10-28",
+        "quote": "Perhaps the most defining feature of 67 is that it’s impossible to define.",
+        "tier": 1
+       },
+       {
+        "url": "https://en.wikipedia.org/wiki/6-7",
+        "publisher": "Wikipedia",
+        "quote": "It has no fixed meaning.",
+        "tier": 3
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-07-19",
+      "sources": [
+       {
+        "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+        "publisher": "FIFA",
+        "published_date": "2026-07-19",
+        "quote": "The game-changing FIFA World Cup 2026™ came to a thrilling close on Sunday",
+        "tier": 1
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "\"67\" (six-seven) is thought to come from Skrilla's song \"Doot Doot (6 7)\" and spread through short video clips. It has an origin and a loose \"so-so / maybe this, maybe that\" reading, but no fixed definition, and Dictionary.com calls it \"impossible to define\". Google's Year in Search 2026 page for India lists \"67 meme\" first under memes, so that claim holds too; such lists generally reflect trending growth rather than total search volume, but the post only says it topped the list.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+       "published_date": "2025-10-28",
+       "quote": "Perhaps the most defining feature of 67 is that it's impossible to define."
+      },
+      {
+       "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+       "published_date": "2025-10-28",
+       "quote": "Some say it means \"so-so,\" or \"maybe this, maybe that,\" especially when paired with its signature hand gesture."
+      },
+      {
+       "url": "https://trends.withgoogle.com/en-gb/year-in-search/2026/in/",
+       "published_date": "not shown on page (2026 edition)",
+       "quote": "1. 67 meme"
+      },
+      {
+       "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+       "published_date": "2026-12-09",
+       "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes"
+      }
+     ]
+    },
+    "text_hash": "fc4cb6f0ec7739164be5c839fd3b79ec7cc55968",
+    "at": "2026-12-22T11:40:58.167901+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-22T11:41:17.115633+00:00",
+ "sources": [
+  {
+   "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+   "fact": "Google's own India Year in Search 2026 post, published 9 December (before the 13 December reporting date in the news peg), highlights the 67, Ravi Kishan and Varun Dhawan memes and slang lookups, but the passages retrieved do not say why people searched or shared them, or mention the World Cup or football.",
+   "stance": "neutral: it shows interest in decoding memes and slang, but says nothing about platform earnings or group belonging, and does not support the claim that half of a viral meme is people Googling it.",
+   "excerpt": "📱 Decoded slang and memes: [...] Laughing through the 67, Ravi Kishan, and Varun Dhawan memes [...] while looking up slang from \"Clock it\" and \"niche\" to \"ragebait\". [...] From red-carpet glamour and barbershop cuts to the memes and slang that took over our feeds.",
+   "date": "2026-12-09"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12215788/",
+   "fact": "A peer-reviewed study in Nature Communications (fMRI with US university students and two online US samples) found people are more likely to share content they think others in their social circles will interpret the same way; it did not study memes, India or sharing without understanding, and did not test whether belonging is the easiest trigger.",
+   "stance": "supports: partly, as it links sharing to social connection and shared understanding, but it does not show that group belonging is 'the easiest thing to trigger' and says nothing about platform earnings.",
+   "excerpt": "It has been proposed that information sharing, which is a ubiquitous and consequential behavior, plays a critical role in cultivating and maintaining a sense of shared reality. Across three studies, we test this theory by investigating whether or not people are especially likely to share information that they believe will be interpreted similarly by others in their social circles. Using neuroimaging data collected while people who live in the same residential community viewed brief film clips, we find that more similar neural responses across participants is associated with a greater likelihood to share content. [...] In concert, our findings support the idea that people are driven to share information to create and reinforce shared understanding, which is critical to social connection.",
+   "date": "2025-07-01"
+  },
+  {
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "fact": "Meta's Q3 2026 results report revenue of $64.60 billion and describe ad performance through ad impressions delivered and average price per ad; the release does not mention shares or any earnings per share of content.",
+   "stance": "neutral: it gives no evidence that a platform earns from every share; ad money is discussed in terms of ads delivered and their price, so 'earns from every share' is unproven and should not be stated literally.",
+   "excerpt": "Revenue was $64.60 billion, an increase of 26% year-over-year on both a reported and constant currency basis. [...] Ad impressions delivered across our Family of Apps increased by 10% year-over-year. [...] Average price per ad increased by 14% year-over-year.",
+   "date": "2026-10-21"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] Every Indian has [laughed at a meme first] and Googled it later\nYou sent the skull emoji long before you got the joke.\n \n\n[slide 1] Every Indian with a phone has laughed at a meme first and Googled it later.\n\n[slide 2] This year it was 67. Just the number.\nSomeone dropped it in the group and everyone was dying. You had no idea why. You sent a skull emoji anyway.\n\n[slide 3] So you typed \"67 meaning\" into Google with the brightness turned down. Like it was a medical problem.\nYou had company. 67 topped Google India's meme list for 2026.\n\n[slide 4] And the answer was that 67 doesn't really mean anything.\nYou read it twice, sure you had missed something.\n\n[slide 5] So naturally, you put 67 on your own story.\nYour friends replied with skulls. You now suspect every one of them.\n\n[slide 6] It wasn't even your first time. During the World Cup, you sent the office group a football joke you didn't get either.\nYou still call half-time \"interval\".\n\n[slide 7] Then mummy saw 67 on your story and asked what it means.\nYou laughed and told her, \"Rehne do, you won't get it.\"\n\n[slide 8] She sat down and said, \"Toh samjha na, main sun rahi hoon.\"\nSo you said you had a call, went to the other room, and Googled it again.\n\n[end card] Open this the next time a random number takes over your comments.\nSend to the friend who forwards every reel with just a skull emoji. That friend has never once explained it.\n\n[caption] Half the time, the 67 meme meaning is just that nobody wants to be the one who asks.\n\nA skull emoji is the safest reply in any group. It looks like laughing and nobody checks.\n\nSend this to the friend who forwards every reel with just a skull emoji. They have never once explained it.\n\n[alt text] An eight-slide text post about laughing at memes before understanding them. 67 lands in the group and you reply with a skull emoji without knowing why it's funny. You Google it in secret, find out it doesn't really mean anything, and put it on your own story anyway. It wasn't your first time: during the World Cup you sent the office group a football joke you didn't get either. Your mother asks what 67 means. You say she won't get it, she asks you to explain, and you leave the room to Google it again.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "67 was a meme that circulated widely, including among people in India, in 2026.",
+     "sentence": "This year it was 67. Just the number.",
+     "type": "event",
+     "core": true,
+     "framed_as": "past"
+    },
+    {
+     "id": "c2",
+     "text": "Google published a list of top memes searched in India for 2026.",
+     "sentence": "67 topped Google India's meme list for 2026.",
+     "type": "event",
+     "core": true,
+     "framed_as": "past"
+    },
+    {
+     "id": "c3",
+     "text": "67 ranked first on Google India's meme search list for 2026.",
+     "sentence": "You had company. 67 topped Google India's meme list for 2026.",
+     "type": "superlative",
+     "core": true,
+     "framed_as": "past"
+    },
+    {
+     "id": "c4",
+     "text": "The 67 meme has no real fixed meaning.",
+     "sentence": "And the answer was that 67 doesn't really mean anything.",
+     "type": "entity_attribute",
+     "core": true,
+     "framed_as": "timeless"
+    },
+    {
+     "id": "c5",
+     "text": "A football World Cup was held in 2026.",
+     "sentence": "During the World Cup, you sent the office group a football joke you didn't get either.",
+     "type": "event",
+     "core": false,
+     "framed_as": "past"
+    }
+   ]
+  },
+  "67 was a meme that circulated widely, including among people in India, in 2026.": {
+   "id": "c1",
+   "verdict": "supported",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+     "publisher": "Google India",
+     "published_date": "2026-12-09",
+     "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes",
+     "tier": 1
+    }
+   ]
+  },
+  "Google published a list of top memes searched in India for 2026.": {
+   "id": "c2",
+   "verdict": "supported",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+     "publisher": "Google Trends",
+     "quote": "67 meme",
+     "tier": 1
+    },
+    {
+     "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+     "publisher": "Google India",
+     "published_date": "2026-12-09",
+     "quote": "From red-carpet glamour and barbershop cuts to the memes and slang that took over our feeds.",
+     "tier": 1
+    }
+   ]
+  },
+  "67 ranked first on Google India's meme search list for 2026.": {
+   "id": "c3",
+   "verdict": "supported",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+     "publisher": "Google Trends",
+     "quote": "67 meme",
+     "tier": 1
+    },
+    {
+     "url": "https://udayavani.com/specials/year-ender-what-indians-searched-most-on-google-in-2026-839726?lang=en",
+     "publisher": "Udayavani",
+     "published_date": "2026-12-10",
+     "quote": "The '67' meme was the most searched meme of the year",
+     "tier": 2
+    }
+   ]
+  },
+  "The 67 meme has no real fixed meaning.": {
+   "id": "c4",
+   "verdict": "supported",
+   "sources": [
+    {
+     "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+     "publisher": "Dictionary.com",
+     "published_date": "2025-10-28",
+     "quote": "Perhaps the most defining feature of 67 is that it’s impossible to define.",
+     "tier": 1
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/6-7",
+     "publisher": "Wikipedia",
+     "quote": "It has no fixed meaning.",
+     "tier": 3
+    }
+   ]
+  },
+  "A football World Cup was held in 2026.": {
+   "id": "c5",
+   "verdict": "supported",
+   "event_date": "2026-07-19",
+   "sources": [
+    {
+     "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+     "publisher": "FIFA",
+     "published_date": "2026-07-19",
+     "quote": "The game-changing FIFA World Cup 2026™ came to a thrilling close on Sunday",
+     "tier": 1
+    }
+   ]
+  },
+  "_skeptic": {
+   "e837116356eb62398a0f56b483531732dc9bafde": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "\"67\" (six-seven) is thought to come from Skrilla's song \"Doot Doot (6 7)\" and spread through short video clips. It has an origin and a loose \"so-so / maybe this, maybe that\" reading, but no fixed definition, and Dictionary.com calls it \"impossible to define\". Google's Year in Search 2026 page for India lists \"67 meme\" first under memes, so that claim holds too; such lists generally reflect trending growth rather than total search volume, but the post only says it topped the list.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+      "published_date": "2025-10-28",
+      "quote": "Perhaps the most defining feature of 67 is that it's impossible to define."
+     },
+     {
+      "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+      "published_date": "2025-10-28",
+      "quote": "Some say it means \"so-so,\" or \"maybe this, maybe that,\" especially when paired with its signature hand gesture."
+     },
+     {
+      "url": "https://trends.withgoogle.com/en-gb/year-in-search/2026/in/",
+      "published_date": "not shown on page (2026 edition)",
+      "quote": "1. 67 meme"
+     },
+     {
+      "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+      "published_date": "2026-12-09",
+      "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes"
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "484c8157491a2788386bfa54d6eb4f2f526894f8": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "\"67\" (six-seven) is thought to come from Skrilla's song \"Doot Doot (6 7)\" and spread through short video clips. It has an origin and a loose \"so-so / maybe this, maybe that\" reading, but no fixed definition, and Dictionary.com calls it \"impossible to define\". Google's Year in Search 2026 page for India lists \"67 meme\" first under memes, so that claim holds too; such lists generally reflect trending growth rather than total search volume, but the post only says it topped the list.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+      "published_date": "2025-10-28",
+      "quote": "Perhaps the most defining feature of 67 is that it's impossible to define."
+     },
+     {
+      "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+      "published_date": "2025-10-28",
+      "quote": "Some say it means \"so-so,\" or \"maybe this, maybe that,\" especially when paired with its signature hand gesture."
+     },
+     {
+      "url": "https://trends.withgoogle.com/en-gb/year-in-search/2026/in/",
+      "published_date": "not shown on page (2026 edition)",
+      "quote": "1. 67 meme"
+     },
+     {
+      "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+      "published_date": "2026-12-09",
+      "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes"
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "fc4cb6f0ec7739164be5c839fd3b79ec7cc55968": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "67 was a meme that circulated widely, including among people in India, in 2026.",
+      "sentence": "This year it was 67. Just the number.",
+      "type": "event",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c2",
+      "text": "Google published a list of top memes searched in India for 2026.",
+      "sentence": "67 topped Google India's meme list for 2026.",
+      "type": "event",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c3",
+      "text": "67 ranked first on Google India's meme search list for 2026.",
+      "sentence": "You had company. 67 topped Google India's meme list for 2026.",
+      "type": "superlative",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "The 67 meme has no real fixed meaning.",
+      "sentence": "And the answer was that 67 doesn't really mean anything.",
+      "type": "entity_attribute",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c5",
+      "text": "A football World Cup was held in 2026.",
+      "sentence": "During the World Cup, you sent the office group a football joke you didn't get either.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+        "publisher": "Google India",
+        "published_date": "2026-12-09",
+        "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes",
+        "tier": 1
+       }
+      ]
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+        "publisher": "Google Trends",
+        "quote": "67 meme",
+        "tier": 1
+       },
+       {
+        "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+        "publisher": "Google India",
+        "published_date": "2026-12-09",
+        "quote": "From red-carpet glamour and barbershop cuts to the memes and slang that took over our feeds.",
+        "tier": 1
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "event_date": "2026-12-09",
+      "sources": [
+       {
+        "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+        "publisher": "Google Trends",
+        "quote": "67 meme",
+        "tier": 1
+       },
+       {
+        "url": "https://udayavani.com/specials/year-ender-what-indians-searched-most-on-google-in-2026-839726?lang=en",
+        "publisher": "Udayavani",
+        "published_date": "2026-12-10",
+        "quote": "The '67' meme was the most searched meme of the year",
+        "tier": 2
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+        "publisher": "Dictionary.com",
+        "published_date": "2025-10-28",
+        "quote": "Perhaps the most defining feature of 67 is that it’s impossible to define.",
+        "tier": 1
+       },
+       {
+        "url": "https://en.wikipedia.org/wiki/6-7",
+        "publisher": "Wikipedia",
+        "quote": "It has no fixed meaning.",
+        "tier": 3
+       }
+      ]
+     },
+     "c5": {
+      "id": "c5",
+      "verdict": "supported",
+      "event_date": "2026-07-19",
+      "sources": [
+       {
+        "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+        "publisher": "FIFA",
+        "published_date": "2026-07-19",
+        "quote": "The game-changing FIFA World Cup 2026™ came to a thrilling close on Sunday",
+        "tier": 1
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "\"67\" (six-seven) is thought to come from Skrilla's song \"Doot Doot (6 7)\" and spread through short video clips. It has an origin and a loose \"so-so / maybe this, maybe that\" reading, but no fixed definition, and Dictionary.com calls it \"impossible to define\". Google's Year in Search 2026 page for India lists \"67 meme\" first under memes, so that claim holds too; such lists generally reflect trending growth rather than total search volume, but the post only says it topped the list.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+       "published_date": "2025-10-28",
+       "quote": "Perhaps the most defining feature of 67 is that it's impossible to define."
+      },
+      {
+       "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+       "published_date": "2025-10-28",
+       "quote": "Some say it means \"so-so,\" or \"maybe this, maybe that,\" especially when paired with its signature hand gesture."
+      },
+      {
+       "url": "https://trends.withgoogle.com/en-gb/year-in-search/2026/in/",
+       "published_date": "not shown on page (2026 edition)",
+       "quote": "1. 67 meme"
+      },
+      {
+       "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+       "published_date": "2026-12-09",
+       "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes"
+      }
+     ]
+    },
+    "text_hash": "fc4cb6f0ec7739164be5c839fd3b79ec7cc55968",
+    "at": "2026-12-22T11:40:58.167901+00:00"
+   }
   }
  },
- "history": [],
- "updated_at": "2026-12-18T11:03:26.656522+00:00"
+ "draft": {
+  "cover": {
+   "headline": "Every Indian has [laughed at a meme first] and Googled it later",
+   "sub": "You sent the skull emoji long before you got the joke."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Every Indian with a phone has laughed at a meme first and Googled it later."
+    ],
+    "why_swipe": "The reader knows they've done this and wants to see which meme gets named."
+   },
+   {
+    "paragraphs": [
+     "This year it was 67. Just the number.",
+     "Someone dropped it in the group and everyone was dying. You had no idea why. You sent a skull emoji anyway."
+    ],
+    "why_swipe": "You've laughed. Do you have any idea what it means?"
+   },
+   {
+    "paragraphs": [
+     "So you typed \"67 meaning\" into Google with the brightness turned down. Like it was a medical problem.",
+     "You had company. 67 topped Google India's meme list for 2026."
+    ],
+    "why_swipe": "So what does 67 actually mean?"
+   },
+   {
+    "paragraphs": [
+     "And the answer was that 67 doesn't really mean anything.",
+     "You read it twice, sure you had missed something."
+    ],
+    "why_swipe": "So what do you do with a joke that has no meaning?"
+   },
+   {
+    "paragraphs": [
+     "So naturally, you put 67 on your own story.",
+     "Your friends replied with skulls. You now suspect every one of them."
+    ],
+    "why_swipe": "If you got away with that one, what else have you faked?"
+   },
+   {
+    "paragraphs": [
+     "It wasn't even your first time. During the World Cup, you sent the office group a football joke you didn't get either.",
+     "You still call half-time \"interval\"."
+    ],
+    "why_swipe": "Someone is bound to catch you soon."
+   },
+   {
+    "paragraphs": [
+     "Then mummy saw 67 on your story and asked what it means.",
+     "You laughed and told her, \"Rehne do, you won't get it.\""
+    ],
+    "why_swipe": "Will she let it go?"
+   },
+   {
+    "paragraphs": [
+     "She sat down and said, \"Toh samjha na, main sun rahi hoon.\"",
+     "So you said you had a call, went to the other room, and Googled it again."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Open this the next time a random number takes over your comments.",
+   "send": "Send to the friend who forwards every reel with just a skull emoji. That friend has never once explained it.",
+   "promise": "How we really behave online."
+  },
+  "alt_text": "An eight-slide text post about laughing at memes before understanding them. 67 lands in the group and you reply with a skull emoji without knowing why it's funny. You Google it in secret, find out it doesn't really mean anything, and put it on your own story anyway. It wasn't your first time: during the World Cup you sent the office group a football joke you didn't get either. Your mother asks what 67 means. You say she won't get it, she asks you to explain, and you leave the room to Google it again.",
+  "claims": [
+   {
+    "text": "67 topped Google India's meme list for 2026.",
+    "source_url": "https://www.businesstoday.in/trending/story/from-ravi-kishan-to-messi-google-reveals-top-10-memes-that-had-indians-laughing-scrolling-and-searching-in-2026-572785-2026-12-13",
+    "derived_from": ""
+   },
+   {
+    "text": "67 doesn't really mean anything (general knowledge about the meme; not stated in the supplied sources, so please verify).",
+    "source_url": "",
+    "derived_from": ""
+   },
+   {
+    "text": "During the World Cup, you sent the office group a football joke you didn't get (typical scene, based on football memes being shared in the World Cup year by people who rarely watch matches).",
+    "source_url": "https://www.businesstoday.in/trending/story/from-ravi-kishan-to-messi-google-reveals-top-10-memes-that-had-indians-laughing-scrolling-and-searching-in-2026-572785-2026-12-13",
+    "derived_from": ""
+   }
+  ],
+  "caption": "Half the time, the 67 meme meaning is just that nobody wants to be the one who asks.\n\nA skull emoji is the safest reply in any group. It looks like laughing and nobody checks.\n\nSend this to the friend who forwards every reel with just a skull emoji. They have never once explained it.",
+  "hashtags": [
+   "#SixSevenMeme",
+   "#Bollywood"
+  ],
+  "caption_style": "send",
+  "search_phrase": "67 meme meaning",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "67 was a meme that circulated widely, including among people in India, in 2026.",
+    "sentence": "This year it was 67. Just the number.",
+    "type": "event",
+    "core": true,
+    "framed_as": "past"
+   },
+   {
+    "id": "c2",
+    "text": "Google published a list of top memes searched in India for 2026.",
+    "sentence": "67 topped Google India's meme list for 2026.",
+    "type": "event",
+    "core": true,
+    "framed_as": "past"
+   },
+   {
+    "id": "c3",
+    "text": "67 ranked first on Google India's meme search list for 2026.",
+    "sentence": "You had company. 67 topped Google India's meme list for 2026.",
+    "type": "superlative",
+    "core": true,
+    "framed_as": "past"
+   },
+   {
+    "id": "c4",
+    "text": "The 67 meme has no real fixed meaning.",
+    "sentence": "And the answer was that 67 doesn't really mean anything.",
+    "type": "entity_attribute",
+    "core": true,
+    "framed_as": "timeless"
+   },
+   {
+    "id": "c5",
+    "text": "A football World Cup was held in 2026.",
+    "sentence": "During the World Cup, you sent the office group a football joke you didn't get either.",
+    "type": "event",
+    "core": false,
+    "framed_as": "past"
+   }
+  ],
+  "verdicts": {
+   "c1": {
+    "id": "c1",
+    "verdict": "supported",
+    "event_date": "2026-12-09",
+    "sources": [
+     {
+      "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+      "publisher": "Google India",
+      "published_date": "2026-12-09",
+      "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes",
+      "tier": 1
+     }
+    ]
+   },
+   "c2": {
+    "id": "c2",
+    "verdict": "supported",
+    "event_date": "2026-12-09",
+    "sources": [
+     {
+      "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+      "publisher": "Google Trends",
+      "quote": "67 meme",
+      "tier": 1
+     },
+     {
+      "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+      "publisher": "Google India",
+      "published_date": "2026-12-09",
+      "quote": "From red-carpet glamour and barbershop cuts to the memes and slang that took over our feeds.",
+      "tier": 1
+     }
+    ]
+   },
+   "c3": {
+    "id": "c3",
+    "verdict": "supported",
+    "event_date": "2026-12-09",
+    "sources": [
+     {
+      "url": "https://trends.withgoogle.com/year-in-search/2026/in/",
+      "publisher": "Google Trends",
+      "quote": "67 meme",
+      "tier": 1
+     },
+     {
+      "url": "https://udayavani.com/specials/year-ender-what-indians-searched-most-on-google-in-2026-839726?lang=en",
+      "publisher": "Udayavani",
+      "published_date": "2026-12-10",
+      "quote": "The '67' meme was the most searched meme of the year",
+      "tier": 2
+     }
+    ]
+   },
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "sources": [
+     {
+      "url": "https://www.dictionary.com/articles/word-of-the-year-2025",
+      "publisher": "Dictionary.com",
+      "published_date": "2025-10-28",
+      "quote": "Perhaps the most defining feature of 67 is that it’s impossible to define.",
+      "tier": 1
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/6-7",
+      "publisher": "Wikipedia",
+      "quote": "It has no fixed meaning.",
+      "tier": 3
+     }
+    ]
+   },
+   "c5": {
+    "id": "c5",
+    "verdict": "supported",
+    "event_date": "2026-07-19",
+    "sources": [
+     {
+      "url": "https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey",
+      "publisher": "FIFA",
+      "published_date": "2026-07-19",
+      "quote": "The game-changing FIFA World Cup 2026™ came to a thrilling close on Sunday",
+      "tier": 1
+     }
+    ]
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "",
+   "actual_mechanism": "\"67\" (six-seven) is thought to come from Skrilla's song \"Doot Doot (6 7)\" and spread through short video clips. It has an origin and a loose \"so-so / maybe this, maybe that\" reading, but no fixed definition, and Dictionary.com calls it \"impossible to define\". Google's Year in Search 2026 page for India lists \"67 meme\" first under memes, so that claim holds too; such lists generally reflect trending growth rather than total search volume, but the post only says it topped the list.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+     "published_date": "2025-10-28",
+     "quote": "Perhaps the most defining feature of 67 is that it's impossible to define."
+    },
+    {
+     "url": "https://www.dictionary.com/e/word-of-the-year-2025/",
+     "published_date": "2025-10-28",
+     "quote": "Some say it means \"so-so,\" or \"maybe this, maybe that,\" especially when paired with its signature hand gesture."
+    },
+    {
+     "url": "https://trends.withgoogle.com/en-gb/year-in-search/2026/in/",
+     "published_date": "not shown on page (2026 edition)",
+     "quote": "1. 67 meme"
+    },
+    {
+     "url": "https://blog.google/intl/en-in/products/indias-year-in-search-2026-moments-looks-and-memes-that-trended-this-year/",
+     "published_date": "2026-12-09",
+     "quote": "Laughing through the 67, Ravi Kishan, and Varun Dhawan memes"
+    }
+   ]
+  },
+  "text_hash": "fc4cb6f0ec7739164be5c839fd3b79ec7cc55968",
+  "at": "2026-12-22T11:40:58.167901+00:00"
+ },
+ "varun": {
+  "pass": true,
+  "score": 4,
+  "misses": [
+   {
+    "where": "slide 4",
+    "line": "You read it twice, sure you had missed something.",
+    "why": "stiff, written phrasing; scene line with no joke or punch in it",
+    "try": "You read it twice. Bas? That's it?"
+   }
+  ],
+  "best": "You still call half-time \"interval\".",
+  "claim": "Every Indian with a phone has laughed at a meme first and Googled it later.",
+  "wit": "Your friends replied with skulls. You now suspect every one of them.",
+  "late": true,
+  "passed": true,
+  "text_hash": "fc4cb6f0ec7739164be5c839fd3b79ec7cc55968"
+ },
+ "alt_texts": [
+  "Every Indian with a phone has laughed at a meme first and Googled it later.",
+  "This year it was 67. Just the number. Someone dropped it in the group and everyone was dying. You had no idea why. You sent a skull emoji anyway.",
+  "So you typed \"67 meaning\" into Google with the brightness turned down. Like it was a medical problem. You had company. 67 topped Google India's meme list for 2026.",
+  "And the answer was that 67 doesn't really mean anything. You read it twice, sure you had missed something.",
+  "So naturally, you put 67 on your own story. Your friends replied with skulls. You now suspect every one of them.",
+  "It wasn't even your first time. During the World Cup, you sent the office group a football joke you didn't get either. You still call half-time \"interval\".",
+  "Then mummy saw 67 on your story and asked what it means. You laughed and told her, \"Rehne do, you won't get it.\"",
+  "She sat down and said, \"Toh samjha na, main sun rahi hoon.\" So you said you had a call, went to the other room, and Googled it again."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-52/slide_08.jpg"
+ ]
 }
