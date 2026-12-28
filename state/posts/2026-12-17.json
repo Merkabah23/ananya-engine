@@ -1,6 +1,6 @@
 {
  "id": "2026-12-17",
- "status": "planned",
+ "status": "uploaded",
  "due": "2027-01-06T20:30:00+05:30",
  "format": "carousel",
  "topic": {
@@ -41,8 +41,1520 @@
     "because": 4
    },
    "format_fit": "carousel"
+  },
+  "shape": "roast"
+ },
+ "history": [
+  {
+   "attempt": 0,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "slide 9: \"So ignore the designations. To know who decides what your office buys, remember who...\" sounds like advice and re-explains slide 1 just before the punch. Cut the instruction and let the scene show it: at 7 everyone heads home, the purchase head needs two trips to the parking, and that is your org chart. Keep \"You carried your bottle home in one hand.\" as the last line, untouched.",
+     "slide 8: \"And every card says the same warm thing\" jumps back to the cards after the cashews have already gone under the desk, so the story stops moving. Place it right after slide 5, where the handwritten note appears, and link it to that note. Then the thank-you calls, the soan papdi and the parking trips run in order to the close.",
+     "slide 8: \"every card\" can be confused with the \"Team HR\" card on slide 3. Say \"every vendor's card\" or \"every note on his desk\" so it is clear on first read. Keep \"The partnership is up for renewal in March.\" exactly as it is; it is the sharpest line in the post.",
+     "slide 4: \"His first box has almonds. The next one has bigger almonds.\" is a good joke but the thinnest slide, and nothing in the post goes beyond sight. Add one sound here, such as cellophane crackling through everyone's calls, in a short line before the almonds.",
+     "slide 1: \"Swipe to read →\" is filler under a strong claim. Cut it so the slide ends on \"in Diwali hampers.\""
+    ]
+   }
+  },
+  {
+   "attempt": 0,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 9",
+      "line": "So ignore the designations. To know who decides what your office buys, remember who needed two trips to the parking.",
+      "why": "over-explained, reads like advice before the punch",
+      "try": "Forget designations. Whoever needed two trips to the parking decides what your office buys."
+     }
+    ],
+    "best": "The partnership is up for renewal in March.",
+    "claim": "Every Indian office has a secret org chart. It comes out once a year, in Diwali hampers.",
+    "wit": "His first box has almonds. The next one has bigger almonds.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 0,
+   "reader": {
+    "point": "You can tell who really controls purchasing in an office by how many Diwali gifts vendors send them, whatever their designation says.",
+    "reason": "Vendors want to keep the business, especially with contracts up for renewal, so they shower gifts on whoever decides what gets bought.",
+    "lost": [],
+    "ideas": [
+     "Diwali hampers reveal who actually holds buying power in the office"
+    ],
+    "endings": 2,
+    "point_matches": false,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 0,
+   "problems": [
+    "Unclear: a first-time reader took the point as 'You can tell who really controls purchasing in an office by how many Diwali gifts vendors send them, whatever their designation says.'. The cover and slide 2 must make the take obvious in plain words."
+   ]
+  },
+  {
+   "attempt": 1,
+   "problems": [
+    "Slide 3 has 31 words; the limit is 30. It is too much to read on one screen: cut an extra example or repeated line, or move a beat to its own slide.",
+    "Every sentence is about the same length, which reads as a template. Put one longer, concrete sentence next to a short punch on two or three slides; other slides can be one short line."
+   ]
+  },
+  {
+   "attempt": 2,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 5,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": [
+     "Slide 3: the length note is settled. It now has 27 words and one clear contrast, your bottle and diya against his buried keyboard. Leave it as is.",
+     "Slides 5 and 6: the rhythm note is settled. The long vendor-note sentence followed by \"So he can write.\", and the single running sentence on slide 6, break the even beat. Leave both as they are.",
+     "Slide 4 (optional, not a blocker): \"His first box is a neat tray of almonds by his monitor\" steps back in time after slide 3 has already buried his keyboard. \"It started with a neat tray of almonds by his monitor. Then came bigger almonds.\" would make the rewind clear. If you change it, start slide 5 with \"Then came\" to match."
+    ]
+   }
+  },
+  {
+   "attempt": 2,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 9",
+      "line": "Want to know who decides what your office buys? Remember who needed two trips to the parking.",
+      "why": "quiz-style set-up, sounds like a tip; he'd just say it straight",
+      "try": "The person who decides what your office buys is the one who needed two trips to the parking."
+     }
+    ],
+    "best": "The partnership is up for renewal in March.",
+    "claim": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+    "wit": "So he can write.",
+    "late": false
+   }
+  },
+  {
+   "attempt": 2,
+   "reader": {
+    "point": "Vendors send Diwali gifts to the people in the office who decide purchases, to win or keep their business, and the biggest gifts show who holds that power.",
+    "reason": "The hampers are really an investment in next year's deal or contract renewal, so they go to whoever picks the vendors.",
+    "lost": [
+     {
+      "slide": 4,
+      "why": "'Then come bigger almonds' took a second read; I wasn't sure if it meant a bigger box of almonds or literally larger almonds."
+     },
+     {
+      "slide": 5,
+      "why": "'So he can write' confused me; I had to re-read and guess it's a jab that he can write a note but not reply to emails."
+     }
+    ],
+    "ideas": [
+     "Vendor Diwali hampers are a bid for business aimed at the decision-maker, and who gets how much shows who really decides what the office buys"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 2,
+   "problems": [
+    "Unclear (slide 4): a first-time reader got lost here: 'Then come bigger almonds' took a second read; I wasn't sure if it meant a bigger box of almonds or literally larger almonds.. Rewrite that slide so it follows from the one before, or cut it.",
+    "Unclear (slide 5): a first-time reader got lost here: 'So he can write' confused me; I had to re-read and guess it's a jab that he can write a note but not reply to emails.. Rewrite that slide so it follows from the one before, or cut it."
+   ]
+  },
+  {
+   "attempt": 3,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 3
+    },
+    "notes": [
+     "slide 4: the earlier note is settled, the pile-up is now clear on one read. Optional polish: 'His first box is almonds by his monitor' is slightly stiff. Something like 'The first box, almonds, sits politely next to his monitor' reads more naturally and sets up the punch better. Keep the second sentence as it is.",
+     "slide 5: the earlier note is settled, the jab about the vendor ignoring your emails now lands without re-reading. Optional polish: 'The purchase head didn't even have to email' explains the joke a little. If you touch it, make it shorter and drier, or end the slide on 'hasn't replied to your emails'."
+    ]
+   }
+  },
+  {
+   "attempt": 3,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "The purchase head didn't even have to email.",
+      "why": "over-explained: the joke already landed with the vendor who hasn't replied to your emails",
+      "try": "You can't get a reply. He gets handwriting."
+     }
+    ],
+    "best": "The partnership is up for renewal in March.",
+    "claim": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+    "wit": "The partnership is up for renewal in March.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 3,
+   "reader": {
+    "point": "Vendors send Diwali hampers to the people who choose vendors, to win their business, so the purchase head gets piles of boxes while ordinary employees get almost nothing.",
+    "reason": "The hampers are really an investment in next year's deal or renewal, so they go to whoever decides what the office buys.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "'Can't find his keyboard' came out of nowhere. I only understood on slide 4 that boxes had buried it."
+     },
+     {
+      "slide": 5,
+      "why": "Re-read it. 'Your emails' suddenly makes me someone who chases this vendor, and 'didn't even have to email' took a second to get."
+     }
+    ],
+    "ideas": [
+     "Diwali hampers are vendors buying next year's business from the people who decide, which you can see from who gets the boxes"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 3,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'The biggest Diwali hamper in an office always goes to the person who picks the vendor.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Vendors send Diwali hampers to the people in Indian offices who choose vendors, as a way to be remembered when contracts come up for renewal, so the hampers work as a bid for future business.",
+      "sentence": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped. / They go from the vendors to the people who pick the vendors. / The box says remember us when the contract comes up.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "The biggest Diwali hamper in an office always goes to the person who picks the vendor.",
+      "sentence": "The biggest Diwali hamper in the office always goes to the person who picks the vendor.",
+      "type": "superlative",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I found no source that measures who gets the biggest Diwali hamper in offices, so nothing supports 'always'. Neither lead says it. The Zurich field experiment (as reported by Phys.org) found small gifts raised orders more when given to a shop manager than to ordinary employees, in existing relationships. The American Economic Review study found that people deciding for a client responded to small gifts. Neither covers Diwali, hamper size or who in an office receives the biggest one. My search was limited to one general web search and the two leads. If the line is meant as a wry observation, word it clearly as opinion, for example 'You can guess who gets the biggest Diwali hamper: whoever picks the vendor.'",
+      "sources": []
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "fc07de0113682131f365114f1af6b46a26882ce5",
+    "at": "2026-12-28T13:04:26.693672+00:00"
+   }
+  },
+  {
+   "attempt": 3,
+   "problems": [
+    "Could not verify: 'The biggest Diwali hamper in an office always goes to the person who picks the vendor.'. Cut it, or state it only if a source says it."
+   ]
+  },
+  {
+   "attempt": 4,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 5,
+     "informative": 3
+    },
+    "notes": []
+   }
+  },
+  {
+   "attempt": 4,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 5",
+      "line": "The purchase head didn't even have to email.",
+      "why": "over-explained: spells out the joke after the unanswered emails already landed",
+      "try": "You can't get a reply. He's getting handwriting."
+     }
+    ],
+    "best": "The partnership is up for renewal in March.",
+    "claim": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+    "wit": "The partnership is up for renewal in March.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 4,
+   "reader": {
+    "point": "Diwali hampers that vendors send to offices are really a way of buying goodwill from the person who decides their contracts, while everyone else gets very little.",
+    "reason": "The vendors send them to the people who pick the vendors, because they want next year's deal or their partnership renewed in March.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "'Purchase head can't find his keyboard' made no sense until slide 4 showed boxes piling up; I had to guess."
+     },
+     {
+      "slide": 5,
+      "why": "'Vendor who hasn't replied to your emails' and 'didn't even have to email' took a re-read to get that the vendor ignores me but sends him a hamper unasked."
+     }
+    ],
+    "ideas": [
+     "Vendor Diwali hampers go to the decision-maker to secure future business, not to the regular employees"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 4,
+   "verification": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "The biggest corporate Diwali gift in your office goes to whoever decides what gets bought."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.",
+      "sentence": "The biggest corporate Diwali gift in your office goes to whoever decides what gets bought.",
+      "type": "superlative",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Any competing vendor can match a vendor's price.",
+      "sentence": "The price can be matched by any vendor.",
+      "type": "mechanism",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Vendors send Diwali hampers to the people who pick vendors so that they are remembered when business such as a March renewal is decided. The premises are that vendors can match each other on price and that the biggest gifts go to whoever decides purchases; the conclusion is that the hamper is a bid for next year's deal.",
+      "sentence": "Being remembered in March is what the almonds are for.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "unverifiable",
+      "event_date": null,
+      "correct": "I found no survey or data showing that the biggest corporate Diwali gift in Indian offices goes to the person who decides purchases. Neither lead says it: the Zurich field experiment is about how small gifts affect orders, and the American Economic Review study is a lab experiment on how gifts sway people deciding for a client. Neither lead summary mentions India, Diwali or gift size by recipient. One Indian gifting vendor's guide puts the top tier with high-value clients (VIPs, long-term partners, top revenue contributors). That is a recommendation, not evidence of what offices actually do, so it neither proves nor disproves the claim. A safer line would say that a small gift can sway the person who decides, without ranking gift sizes or presenting this as Indian data.",
+      "sources": [
+       {
+        "url": "https://www.chococraft.in/blogs/corporate-diwali-gifts/tiered-diwali-gifting-strategy",
+        "publisher": "ChocoCraft (gifting vendor blog)",
+        "published_date": "2025-09-03",
+        "quote": "High-Value Clients (VIPs, long-term partnerships, top revenue contributors)",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "b51118033b7b2287d1ec36b31c6b69c3ebeaff50",
+    "at": "2026-12-28T13:05:32.544432+00:00"
+   }
+  },
+  {
+   "attempt": 4,
+   "problems": [
+    "Could not verify: 'In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.'. Cut it, or state it only if a source says it.",
+    "'The biggest corporate Diwali gift in your office goes to whoever decides what gets bought.' is what the take rests on. Don't delete it and carry on: rebuild the reason on what the sources say. If no source supports a reason, the take is dropped."
+   ]
+  },
+  {
+   "attempt": 5,
+   "review": {
+    "pass": true,
+    "violations": [],
+    "scores": {
+     "hook": 4,
+     "relatable": 5,
+     "fresh_angle": 4,
+     "pull": 4,
+     "payoff": 4,
+     "voice": 4,
+     "eq": 4,
+     "iq": 4,
+     "story": 4,
+     "tight": 4,
+     "clear": 4,
+     "informative": 4
+    },
+    "notes": [
+     "slide 3: both earlier notes are settled. The unsupported 'biggest gift' line is gone and the reason now rests on the Zurich experiment, with the existing relationship, the boss and the fourfold rise all matching the source. Keep those limits if you touch the line.",
+     "slide 3: optional polish. 'a familiar rep's small gift to the boss' is packed tight for one read. Try: 'In a Swiss experiment, a rep the shop already knew gave the boss a small gift. Orders grew over four times. The same gift to staff did nothing.' Add no new figures.",
+     "slide 3: optional polish. 'You got a steel bottle.' lands a little suddenly after the experiment. A small link such as 'Which explains your steel bottle.' would tie the study back to the reader's desk and keep the joke, and it still sets up the bottle in the close."
+    ]
+   }
+  },
+  {
+   "attempt": 5,
+   "varun": {
+    "pass": true,
+    "score": 4,
+    "misses": [
+     {
+      "where": "slide 3",
+      "line": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+      "why": "reads like a study summary; \"a familiar rep's\" and \"Staff gifts\" are stiff, written words",
+      "try": "The Swiss actually ran an experiment on this. A rep the boss already knows sends the boss one small gift, and the orders get over four times bigger. Gifts for the staff? Did nothing."
+     }
+    ],
+    "best": "They go from the vendors to the people who pick the vendors.",
+    "claim": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+    "wit": "The partnership is up for renewal in March.",
+    "late": true
+   }
+  },
+  {
+   "attempt": 5,
+   "reader": {
+    "point": "Diwali hampers from vendors to office purchase people aren't just festive kindness; they're a way to win the next contract, and the person who decides gets most of the goodies.",
+    "reason": "Gifts to the decision-maker make him favour that vendor with bigger orders, as a Swiss experiment found, and the partnership is coming up for renewal.",
+    "lost": [
+     {
+      "slide": 3,
+      "why": "Swiss experiment came suddenly, and 'You got a steel bottle' jumped to me as staff; had to re-read."
+     },
+     {
+      "slide": 4,
+      "why": "'Meanwhile... can't find his keyboard' took a second read; 'Meanwhile' didn't follow from my steel bottle."
+     },
+     {
+      "slide": 5,
+      "why": "'You' emailing the vendor who hasn't replied, then 'didn't even have to email', was a bit confusing about who 'you' is."
+     }
+    ],
+    "ideas": [
+     "Vendor Diwali gifts are aimed at the decision-maker to buy the next deal, while other staff get very little"
+    ],
+    "endings": 3,
+    "point_matches": true,
+    "reason_matches": true
+   }
+  },
+  {
+   "attempt": 5,
+   "verification": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "An experiment conducted in Switzerland tested the effect of small gifts from sales representatives on business customers' orders.",
+      "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c2",
+      "text": "In the experiment, the gift was small and came from a sales representative the recipients already knew.",
+      "sentence": "a familiar rep's small gift to the boss",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c3",
+      "text": "In the experiment, a small gift to the boss made orders more than four times bigger.",
+      "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. / It cites a Swiss experiment where a small gift to the boss made orders over four times bigger",
+      "type": "figure",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "In the experiment, gifts to ordinary staff had no effect on orders.",
+      "sentence": "Staff gifts did nothing. / while gifts to ordinary staff did nothing",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c5",
+      "text": "Vendors give the biggest Diwali hampers to the people who decide purchases, and these gifts help secure future business, because a small gift to a decision-maker can sharply raise orders while gifts to other staff do not.",
+      "sentence": "The biggest Diwali hamper in your office goes to whoever decides what gets bought. / The box says remember us in March. / In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://www.econ.uzh.ch/apps/workingpapers/wp/econwp227.pdf",
+        "publisher": "University of Zurich, Department of Economics (Working Paper No. 227, Maréchal and Thöni)",
+        "published_date": "2018-05-01",
+        "quote": "Swiss subsidiary",
+        "tier": 1
+       },
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "controlled field experiment carried out in pharmacies and drugstores",
+        "tier": 3
+       }
+      ],
+      "note": "The working paper did not load directly. The 'Swiss subsidiary' wording and the May 2018 revision date come from search results, and the day in that date is a placeholder. Check the wording against the PDF before quoting it."
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "misframed",
+      "correct": "The gift was small (six tubes of toothpaste, about 10 francs), but not every recipient already knew the sales representative. The experiment also included first-time meetings, where the gift tended to reduce orders. The boost applied to existing relationships. Suggested wording: 'When the sales rep was someone the customer already knew, a small gift raised orders.'",
+      "sources": [
+       {
+        "url": "https://ideas.repec.org/a/inm/ormnsc/v65y2019i8p3877-3888.html",
+        "publisher": "IDEAS/RePEc (Management Science abstract)",
+        "published_date": "2019-08-01",
+        "quote": "small gifts tend to be counterproductive",
+        "tier": 1
+       },
+       {
+        "url": "https://www.sciencedaily.com/releases/2018/10/181004095943.htm",
+        "publisher": "ScienceDaily (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "If a gift was given at the first encounter, it was more likely to have the opposite effect:",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "the value of the order increased more than four times, from an average of 61 francs to 271 francs.",
+        "tier": 3
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "With ordinary employees, however, no effect was seen.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "0627f005714101f8209e796e4cbdc6d8a3e0d3ef",
+    "at": "2026-12-28T13:09:46.814495+00:00"
+   }
+  }
+ ],
+ "updated_at": "2026-12-28T13:10:17.976653+00:00",
+ "sources": [
+  {
+   "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+   "fact": "In a University of Zurich field experiment, a small gift from a sales rep nearly doubled orders in existing relationships and raised them more than fourfold when handed to the shop manager, but tended to lower them at a first meeting.",
+   "stance": "supports, with limits: a gift to the person with more decision power had a much larger effect, but it could backfire with new contacts. The study measured immediate orders after a gift at the start of a negotiation (toothpaste, pharmacies and drugstores), not festive hampers, next year's deals, India, or gift versus price.",
+   "excerpt": "This seemingly insignificant token led to orders that were on average almost twice as high. ... This effect only occurred, however, if there was an existing business relationship ... If a gift was given at the first encounter, it was more likely to have the opposite effect: ... the customer perceives the gift as a token of thanks and an indication that the relationship is appreciated. ... This works particularly well when the person receiving the gift is the boss. ... the value of the order increased more than four times, from an average of 61 francs to 271 francs. ... With ordinary employees, however, no effect was seen.",
+   "date": "2018-10-05"
+  },
+  {
+   "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:107:y:2017:i:2:p:493-526",
+   "fact": "In a lab experiment published in the American Economic Review, people deciding on a client's behalf responded strongly to small gifts even though they understood the giver's intention.",
+   "stance": "supports in part: a small gift can sway the person who decides, through a felt obligation to reciprocate. It does not test whether the decision-maker matters more than price, and it is not about India or festive gifting.",
+   "excerpt": "In business and politics, gifts are often aimed at influencing the recipient at the expense of third parties. In an experimental study, which removes informational and incentive confounds, subjects strongly respond to small gifts even though they understand the gift giver's intention. Our findings question existing models of social preferences. They point to anthropological and sociological theories about gifts creating an obligation to reciprocate. ... We show that common policy responses (disclosure, size limits) may be ineffective, consistent with our model. Financial incentives are effective but can backfire.",
+   "date": "2017-02-01"
+  }
+ ],
+ "verification_cache": {
+  "_ledger": {
+   "text": "[cover] Every vendor's Diwali hamper is [next year's deal], gift-wrapped\nCheck whose desk the boxes land on.\n \n\n[slide 1] Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.\nSwipe to read →\n\n[slide 2] The week before Diwali, boxes start landing at reception. They go from the vendors to the people who pick the vendors.\n\n[slide 3] In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.\nYou got a steel bottle.\n\n[slide 4] Meanwhile, the purchase head can't find his keyboard.\nHis first box is almonds by his monitor. By the fourth box, you can't see the monitor.\n\n[slide 5] Then comes a hamper with a handwritten note. It's from the same vendor who hasn't replied to your emails.\nThe purchase head didn't even have to email.\n\n[slide 6] \"Arre, what was the need?\" the purchase head says on every thank-you call, while checking if it'll all fit in the car.\n\n[slide 7] But he's a good man, so he shares. The soan papdi gets opened for the team, with a loud \"Guys, please have.\"\n\n[slide 8] And every card says the same warm thing about \"our valued partnership\".\nThe partnership is up for renewal in March.\n\n[slide 9] That evening, the purchase head made two trips to the parking.\nYou carried your bottle home in one hand.\n\n[end card] Read it again next Diwali, when the first box reaches reception.\nSend to the colleague whose desk turned into a dry-fruit shop this Diwali.\n\n[caption] The biggest Diwali hamper in your office goes to whoever decides what gets bought.\n\nThe card says thank you. The box says remember us in March.\n\nSend this to the colleague whose desk turned into a dry-fruit shop this Diwali.\n\n[alt text] A text-only post in nine slides, joking that the Diwali hampers vendors send to Indian offices are next year's deal, gift-wrapped. It cites a Swiss experiment where a small gift to the boss made orders over four times bigger, while gifts to ordinary staff did nothing. The purchase head's desk fills with dry-fruit boxes and he makes two trips to the parking, while you carry home a steel bottle in one hand.",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "An experiment conducted in Switzerland tested the effect of small gifts from sales representatives on business customers' orders.",
+     "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger.",
+     "type": "event",
+     "core": false,
+     "framed_as": "past"
+    },
+    {
+     "id": "c2",
+     "text": "In the experiment, the gift was small and came from a sales representative the recipients already knew.",
+     "sentence": "a familiar rep's small gift to the boss",
+     "type": "event",
+     "core": false,
+     "framed_as": "past"
+    },
+    {
+     "id": "c3",
+     "text": "In the experiment, a small gift to the boss made orders more than four times bigger.",
+     "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. / It cites a Swiss experiment where a small gift to the boss made orders over four times bigger",
+     "type": "figure",
+     "core": true,
+     "framed_as": "past"
+    },
+    {
+     "id": "c4",
+     "text": "In the experiment, gifts to ordinary staff had no effect on orders.",
+     "sentence": "Staff gifts did nothing. / while gifts to ordinary staff did nothing",
+     "type": "event",
+     "core": false,
+     "framed_as": "past"
+    },
+    {
+     "id": "c5",
+     "text": "Vendors give the biggest Diwali hampers to the people who decide purchases, and these gifts help secure future business, because a small gift to a decision-maker can sharply raise orders while gifts to other staff do not.",
+     "sentence": "The biggest Diwali hamper in your office goes to whoever decides what gets bought. / The box says remember us in March. / In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+     "type": "mechanism",
+     "core": true,
+     "framed_as": "timeless"
+    }
+   ]
+  },
+  "The biggest Diwali hamper in an office always goes to the person who picks the vendor.": {
+   "id": "c2",
+   "verdict": "unverifiable",
+   "correct": "I found no source that measures who gets the biggest Diwali hamper in offices, so nothing supports 'always'. Neither lead says it. The Zurich field experiment (as reported by Phys.org) found small gifts raised orders more when given to a shop manager than to ordinary employees, in existing relationships. The American Economic Review study found that people deciding for a client responded to small gifts. Neither covers Diwali, hamper size or who in an office receives the biggest one. My search was limited to one general web search and the two leads. If the line is meant as a wry observation, word it clearly as opinion, for example 'You can guess who gets the biggest Diwali hamper: whoever picks the vendor.'",
+   "sources": []
+  },
+  "_skeptic": {
+   "68e8a89bc10cc49a6e6abf3cf8a90fbf865d38ab": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+      "published_date": "2012",
+      "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+     },
+     {
+      "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+      "published_date": "2018",
+      "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+     },
+     {
+      "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+      "published_date": "08/10/2026 (day/month order not specified)",
+      "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+     },
+     {
+      "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+      "published_date": "2017-10-09",
+      "quote": "Gifting per se is not an illegal activity under Indian law."
+     }
+    ]
+   },
+   "82ded7ae0195c3f63183ea72a7e15802aed36038": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+      "published_date": "2012",
+      "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+     },
+     {
+      "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+      "published_date": "2018",
+      "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+     },
+     {
+      "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+      "published_date": "08/10/2026 (day/month order not specified)",
+      "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+     },
+     {
+      "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+      "published_date": "2017-10-09",
+      "quote": "Gifting per se is not an illegal activity under Indian law."
+     }
+    ]
+   },
+   "2f0e062692da2a5375437f58f3c688f4998cdea6": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+      "published_date": "2012",
+      "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+     },
+     {
+      "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+      "published_date": "2018",
+      "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+     },
+     {
+      "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+      "published_date": "08/10/2026 (day/month order not specified)",
+      "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+     },
+     {
+      "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+      "published_date": "2017-10-09",
+      "quote": "Gifting per se is not an illegal activity under Indian law."
+     }
+    ]
+   }
+  },
+  "_skeptic_take": {
+   "430bc87a938c44ab442bae9d541d9d24fc8597da": {
+    "holds": true,
+    "broken_premise": "",
+    "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+    "take_survives": true,
+    "sources": [
+     {
+      "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+      "published_date": "2012",
+      "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+     },
+     {
+      "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+      "published_date": "2018",
+      "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+     },
+     {
+      "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+      "published_date": "08/10/2026 (day/month order not specified)",
+      "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+     },
+     {
+      "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+      "published_date": "2017-10-09",
+      "quote": "Gifting per se is not an illegal activity under Indian law."
+     }
+    ]
+   }
+  },
+  "_by_text": {
+   "fc07de0113682131f365114f1af6b46a26882ce5": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'The biggest Diwali hamper in an office always goes to the person who picks the vendor.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "Vendors send Diwali hampers to the people in Indian offices who choose vendors, as a way to be remembered when contracts come up for renewal, so the hampers work as a bid for future business.",
+      "sentence": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped. / They go from the vendors to the people who pick the vendors. / The box says remember us when the contract comes up.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "The biggest Diwali hamper in an office always goes to the person who picks the vendor.",
+      "sentence": "The biggest Diwali hamper in the office always goes to the person who picks the vendor.",
+      "type": "superlative",
+      "core": false,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c2": {
+      "id": "c2",
+      "verdict": "unverifiable",
+      "correct": "I found no source that measures who gets the biggest Diwali hamper in offices, so nothing supports 'always'. Neither lead says it. The Zurich field experiment (as reported by Phys.org) found small gifts raised orders more when given to a shop manager than to ordinary employees, in existing relationships. The American Economic Review study found that people deciding for a client responded to small gifts. Neither covers Diwali, hamper size or who in an office receives the biggest one. My search was limited to one general web search and the two leads. If the line is meant as a wry observation, word it clearly as opinion, for example 'You can guess who gets the biggest Diwali hamper: whoever picks the vendor.'",
+      "sources": []
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "fc07de0113682131f365114f1af6b46a26882ce5",
+    "at": "2026-12-28T13:04:26.693672+00:00"
+   },
+   "b51118033b7b2287d1ec36b31c6b69c3ebeaff50": {
+    "passed": false,
+    "take_dead": false,
+    "notes": [
+     "Could not verify: 'In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.'. Cut it, or state it only if a source says it."
+    ],
+    "core_cut": [
+     "The biggest corporate Diwali gift in your office goes to whoever decides what gets bought."
+    ],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.",
+      "sentence": "The biggest corporate Diwali gift in your office goes to whoever decides what gets bought.",
+      "type": "superlative",
+      "core": true,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c2",
+      "text": "Any competing vendor can match a vendor's price.",
+      "sentence": "The price can be matched by any vendor.",
+      "type": "mechanism",
+      "core": false,
+      "framed_as": "timeless"
+     },
+     {
+      "id": "c3",
+      "text": "Vendors send Diwali hampers to the people who pick vendors so that they are remembered when business such as a March renewal is decided. The premises are that vendors can match each other on price and that the biggest gifts go to whoever decides purchases; the conclusion is that the hamper is a bid for next year's deal.",
+      "sentence": "Being remembered in March is what the almonds are for.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "unverifiable",
+      "event_date": null,
+      "correct": "I found no survey or data showing that the biggest corporate Diwali gift in Indian offices goes to the person who decides purchases. Neither lead says it: the Zurich field experiment is about how small gifts affect orders, and the American Economic Review study is a lab experiment on how gifts sway people deciding for a client. Neither lead summary mentions India, Diwali or gift size by recipient. One Indian gifting vendor's guide puts the top tier with high-value clients (VIPs, long-term partners, top revenue contributors). That is a recommendation, not evidence of what offices actually do, so it neither proves nor disproves the claim. A safer line would say that a small gift can sway the person who decides, without ranking gift sizes or presenting this as Indian data.",
+      "sources": [
+       {
+        "url": "https://www.chococraft.in/blogs/corporate-diwali-gifts/tiered-diwali-gifting-strategy",
+        "publisher": "ChocoCraft (gifting vendor blog)",
+        "published_date": "2025-09-03",
+        "quote": "High-Value Clients (VIPs, long-term partnerships, top revenue contributors)",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "b51118033b7b2287d1ec36b31c6b69c3ebeaff50",
+    "at": "2026-12-28T13:05:32.544432+00:00"
+   },
+   "0627f005714101f8209e796e4cbdc6d8a3e0d3ef": {
+    "passed": true,
+    "take_dead": false,
+    "notes": [],
+    "core_cut": [],
+    "ledger": [
+     {
+      "id": "c1",
+      "text": "An experiment conducted in Switzerland tested the effect of small gifts from sales representatives on business customers' orders.",
+      "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger.",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c2",
+      "text": "In the experiment, the gift was small and came from a sales representative the recipients already knew.",
+      "sentence": "a familiar rep's small gift to the boss",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c3",
+      "text": "In the experiment, a small gift to the boss made orders more than four times bigger.",
+      "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. / It cites a Swiss experiment where a small gift to the boss made orders over four times bigger",
+      "type": "figure",
+      "core": true,
+      "framed_as": "past"
+     },
+     {
+      "id": "c4",
+      "text": "In the experiment, gifts to ordinary staff had no effect on orders.",
+      "sentence": "Staff gifts did nothing. / while gifts to ordinary staff did nothing",
+      "type": "event",
+      "core": false,
+      "framed_as": "past"
+     },
+     {
+      "id": "c5",
+      "text": "Vendors give the biggest Diwali hampers to the people who decide purchases, and these gifts help secure future business, because a small gift to a decision-maker can sharply raise orders while gifts to other staff do not.",
+      "sentence": "The biggest Diwali hamper in your office goes to whoever decides what gets bought. / The box says remember us in March. / In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+      "type": "mechanism",
+      "core": true,
+      "framed_as": "timeless"
+     }
+    ],
+    "verdicts": {
+     "c1": {
+      "id": "c1",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://www.econ.uzh.ch/apps/workingpapers/wp/econwp227.pdf",
+        "publisher": "University of Zurich, Department of Economics (Working Paper No. 227, Maréchal and Thöni)",
+        "published_date": "2018-05-01",
+        "quote": "Swiss subsidiary",
+        "tier": 1
+       },
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "controlled field experiment carried out in pharmacies and drugstores",
+        "tier": 3
+       }
+      ],
+      "note": "The working paper did not load directly. The 'Swiss subsidiary' wording and the May 2018 revision date come from search results, and the day in that date is a placeholder. Check the wording against the PDF before quoting it."
+     },
+     "c2": {
+      "id": "c2",
+      "verdict": "misframed",
+      "correct": "The gift was small (six tubes of toothpaste, about 10 francs), but not every recipient already knew the sales representative. The experiment also included first-time meetings, where the gift tended to reduce orders. The boost applied to existing relationships. Suggested wording: 'When the sales rep was someone the customer already knew, a small gift raised orders.'",
+      "sources": [
+       {
+        "url": "https://ideas.repec.org/a/inm/ormnsc/v65y2019i8p3877-3888.html",
+        "publisher": "IDEAS/RePEc (Management Science abstract)",
+        "published_date": "2019-08-01",
+        "quote": "small gifts tend to be counterproductive",
+        "tier": 1
+       },
+       {
+        "url": "https://www.sciencedaily.com/releases/2018/10/181004095943.htm",
+        "publisher": "ScienceDaily (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "If a gift was given at the first encounter, it was more likely to have the opposite effect:",
+        "tier": 3
+       }
+      ]
+     },
+     "c3": {
+      "id": "c3",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "the value of the order increased more than four times, from an average of 61 francs to 271 francs.",
+        "tier": 3
+       }
+      ]
+     },
+     "c4": {
+      "id": "c4",
+      "verdict": "supported",
+      "sources": [
+       {
+        "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+        "publisher": "Phys.org (University of Zurich release)",
+        "published_date": "2018-10-05",
+        "quote": "With ordinary employees, however, no effect was seen.",
+        "tier": 3
+       }
+      ]
+     }
+    },
+    "mechanism": {
+     "holds": true,
+     "broken_premise": "",
+     "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+     "take_survives": true,
+     "sources": [
+      {
+       "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+       "published_date": "2012",
+       "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+      },
+      {
+       "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+       "published_date": "2018",
+       "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+      },
+      {
+       "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+       "published_date": "08/10/2026 (day/month order not specified)",
+       "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+      },
+      {
+       "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+       "published_date": "2017-10-09",
+       "quote": "Gifting per se is not an illegal activity under Indian law."
+      }
+     ]
+    },
+    "text_hash": "0627f005714101f8209e796e4cbdc6d8a3e0d3ef",
+    "at": "2026-12-28T13:09:46.814495+00:00"
+   }
+  },
+  "In an Indian office, the biggest corporate Diwali gift goes to the person who decides what gets bought.": {
+   "id": "c1",
+   "verdict": "unverifiable",
+   "event_date": null,
+   "correct": "I found no survey or data showing that the biggest corporate Diwali gift in Indian offices goes to the person who decides purchases. Neither lead says it: the Zurich field experiment is about how small gifts affect orders, and the American Economic Review study is a lab experiment on how gifts sway people deciding for a client. Neither lead summary mentions India, Diwali or gift size by recipient. One Indian gifting vendor's guide puts the top tier with high-value clients (VIPs, long-term partners, top revenue contributors). That is a recommendation, not evidence of what offices actually do, so it neither proves nor disproves the claim. A safer line would say that a small gift can sway the person who decides, without ranking gift sizes or presenting this as Indian data.",
+   "sources": [
+    {
+     "url": "https://www.chococraft.in/blogs/corporate-diwali-gifts/tiered-diwali-gifting-strategy",
+     "publisher": "ChocoCraft (gifting vendor blog)",
+     "published_date": "2025-09-03",
+     "quote": "High-Value Clients (VIPs, long-term partnerships, top revenue contributors)",
+     "tier": 3
+    }
+   ]
+  },
+  "An experiment conducted in Switzerland tested the effect of small gifts from sales representatives on business customers' orders.": {
+   "id": "c1",
+   "verdict": "supported",
+   "sources": [
+    {
+     "url": "https://www.econ.uzh.ch/apps/workingpapers/wp/econwp227.pdf",
+     "publisher": "University of Zurich, Department of Economics (Working Paper No. 227, Maréchal and Thöni)",
+     "published_date": "2018-05-01",
+     "quote": "Swiss subsidiary",
+     "tier": 1
+    },
+    {
+     "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+     "publisher": "Phys.org (University of Zurich release)",
+     "published_date": "2018-10-05",
+     "quote": "controlled field experiment carried out in pharmacies and drugstores",
+     "tier": 3
+    }
+   ],
+   "note": "The working paper did not load directly. The 'Swiss subsidiary' wording and the May 2018 revision date come from search results, and the day in that date is a placeholder. Check the wording against the PDF before quoting it."
+  },
+  "In the experiment, the gift was small and came from a sales representative the recipients already knew.": {
+   "id": "c2",
+   "verdict": "misframed",
+   "correct": "The gift was small (six tubes of toothpaste, about 10 francs), but not every recipient already knew the sales representative. The experiment also included first-time meetings, where the gift tended to reduce orders. The boost applied to existing relationships. Suggested wording: 'When the sales rep was someone the customer already knew, a small gift raised orders.'",
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/a/inm/ormnsc/v65y2019i8p3877-3888.html",
+     "publisher": "IDEAS/RePEc (Management Science abstract)",
+     "published_date": "2019-08-01",
+     "quote": "small gifts tend to be counterproductive",
+     "tier": 1
+    },
+    {
+     "url": "https://www.sciencedaily.com/releases/2018/10/181004095943.htm",
+     "publisher": "ScienceDaily (University of Zurich release)",
+     "published_date": "2018-10-05",
+     "quote": "If a gift was given at the first encounter, it was more likely to have the opposite effect:",
+     "tier": 3
+    }
+   ]
+  },
+  "In the experiment, a small gift to the boss made orders more than four times bigger.": {
+   "id": "c3",
+   "verdict": "supported",
+   "sources": [
+    {
+     "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+     "publisher": "Phys.org (University of Zurich release)",
+     "published_date": "2018-10-05",
+     "quote": "the value of the order increased more than four times, from an average of 61 francs to 271 francs.",
+     "tier": 3
+    }
+   ]
+  },
+  "In the experiment, gifts to ordinary staff had no effect on orders.": {
+   "id": "c4",
+   "verdict": "supported",
+   "sources": [
+    {
+     "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+     "publisher": "Phys.org (University of Zurich release)",
+     "published_date": "2018-10-05",
+     "quote": "With ordinary employees, however, no effect was seen.",
+     "tier": 3
+    }
+   ]
   }
  },
- "history": [],
- "updated_at": "2026-11-25T03:15:19.195058+00:00"
+ "draft": {
+  "cover": {
+   "headline": "Every vendor's Diwali hamper is [next year's deal], gift-wrapped",
+   "sub": "Check whose desk the boxes land on."
+  },
+  "slides": [
+   {
+    "paragraphs": [
+     "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+     "Swipe to read →"
+    ],
+    "why_swipe": "So who in my office is getting them?"
+   },
+   {
+    "paragraphs": [
+     "The week before Diwali, boxes start landing at reception. They go from the vendors to the people who pick the vendors."
+    ],
+    "why_swipe": "Is any of it for me?"
+   },
+   {
+    "paragraphs": [
+     "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+     "You got a steel bottle."
+    ],
+    "why_swipe": "So what does the boss's desk look like?"
+   },
+   {
+    "paragraphs": [
+     "Meanwhile, the purchase head can't find his keyboard.",
+     "His first box is almonds by his monitor. By the fourth box, you can't see the monitor."
+    ],
+    "why_swipe": "Who is sending him all this?"
+   },
+   {
+    "paragraphs": [
+     "Then comes a hamper with a handwritten note. It's from the same vendor who hasn't replied to your emails.",
+     "The purchase head didn't even have to email."
+    ],
+    "why_swipe": "How does the purchase head react to all this?"
+   },
+   {
+    "paragraphs": [
+     "\"Arre, what was the need?\" the purchase head says on every thank-you call, while checking if it'll all fit in the car."
+    ],
+    "why_swipe": "Does the team get any of it?"
+   },
+   {
+    "paragraphs": [
+     "But he's a good man, so he shares. The soan papdi gets opened for the team, with a loud \"Guys, please have.\""
+    ],
+    "why_swipe": "What did the vendor want from all this?"
+   },
+   {
+    "paragraphs": [
+     "And every card says the same warm thing about \"our valued partnership\".",
+     "The partnership is up for renewal in March."
+    ],
+    "why_swipe": "So how does all of this get home?"
+   },
+   {
+    "paragraphs": [
+     "That evening, the purchase head made two trips to the parking.",
+     "You carried your bottle home in one hand."
+    ]
+   }
+  ],
+  "end": {
+   "save": "Read it again next Diwali, when the first box reaches reception.",
+   "send": "Send to the colleague whose desk turned into a dry-fruit shop this Diwali.",
+   "promise": "How Indian offices really work."
+  },
+  "alt_text": "A text-only post in nine slides, joking that the Diwali hampers vendors send to Indian offices are next year's deal, gift-wrapped. It cites a Swiss experiment where a small gift to the boss made orders over four times bigger, while gifts to ordinary staff did nothing. The purchase head's desk fills with dry-fruit boxes and he makes two trips to the parking, while you carry home a steel bottle in one hand.",
+  "claims": [
+   {
+    "text": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+    "source_url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+    "derived_from": ""
+   }
+  ],
+  "caption": "The biggest Diwali hamper in your office goes to whoever decides what gets bought.\n\nThe card says thank you. The box says remember us in March.\n\nSend this to the colleague whose desk turned into a dry-fruit shop this Diwali.",
+  "hashtags": [
+   "#DiwaliHamper",
+   "#MarketingIndia"
+  ],
+  "caption_style": "send",
+  "search_phrase": "Diwali hamper",
+  "caption_v": 2
+ },
+ "verification": {
+  "passed": true,
+  "take_dead": false,
+  "notes": [],
+  "core_cut": [],
+  "ledger": [
+   {
+    "id": "c1",
+    "text": "An experiment conducted in Switzerland tested the effect of small gifts from sales representatives on business customers' orders.",
+    "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger.",
+    "type": "event",
+    "core": false,
+    "framed_as": "past"
+   },
+   {
+    "id": "c2",
+    "text": "In the experiment, the gift was small and came from a sales representative the recipients already knew.",
+    "sentence": "a familiar rep's small gift to the boss",
+    "type": "event",
+    "core": false,
+    "framed_as": "past"
+   },
+   {
+    "id": "c3",
+    "text": "In the experiment, a small gift to the boss made orders more than four times bigger.",
+    "sentence": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. / It cites a Swiss experiment where a small gift to the boss made orders over four times bigger",
+    "type": "figure",
+    "core": true,
+    "framed_as": "past"
+   },
+   {
+    "id": "c4",
+    "text": "In the experiment, gifts to ordinary staff had no effect on orders.",
+    "sentence": "Staff gifts did nothing. / while gifts to ordinary staff did nothing",
+    "type": "event",
+    "core": false,
+    "framed_as": "past"
+   },
+   {
+    "id": "c5",
+    "text": "Vendors give the biggest Diwali hampers to the people who decide purchases, and these gifts help secure future business, because a small gift to a decision-maker can sharply raise orders while gifts to other staff do not.",
+    "sentence": "The biggest Diwali hamper in your office goes to whoever decides what gets bought. / The box says remember us in March. / In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+    "type": "mechanism",
+    "core": true,
+    "framed_as": "timeless"
+   }
+  ],
+  "verdicts": {
+   "c1": {
+    "id": "c1",
+    "verdict": "supported",
+    "sources": [
+     {
+      "url": "https://www.econ.uzh.ch/apps/workingpapers/wp/econwp227.pdf",
+      "publisher": "University of Zurich, Department of Economics (Working Paper No. 227, Maréchal and Thöni)",
+      "published_date": "2018-05-01",
+      "quote": "Swiss subsidiary",
+      "tier": 1
+     },
+     {
+      "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+      "publisher": "Phys.org (University of Zurich release)",
+      "published_date": "2018-10-05",
+      "quote": "controlled field experiment carried out in pharmacies and drugstores",
+      "tier": 3
+     }
+    ],
+    "note": "The working paper did not load directly. The 'Swiss subsidiary' wording and the May 2018 revision date come from search results, and the day in that date is a placeholder. Check the wording against the PDF before quoting it."
+   },
+   "c2": {
+    "id": "c2",
+    "verdict": "misframed",
+    "correct": "The gift was small (six tubes of toothpaste, about 10 francs), but not every recipient already knew the sales representative. The experiment also included first-time meetings, where the gift tended to reduce orders. The boost applied to existing relationships. Suggested wording: 'When the sales rep was someone the customer already knew, a small gift raised orders.'",
+    "sources": [
+     {
+      "url": "https://ideas.repec.org/a/inm/ormnsc/v65y2019i8p3877-3888.html",
+      "publisher": "IDEAS/RePEc (Management Science abstract)",
+      "published_date": "2019-08-01",
+      "quote": "small gifts tend to be counterproductive",
+      "tier": 1
+     },
+     {
+      "url": "https://www.sciencedaily.com/releases/2018/10/181004095943.htm",
+      "publisher": "ScienceDaily (University of Zurich release)",
+      "published_date": "2018-10-05",
+      "quote": "If a gift was given at the first encounter, it was more likely to have the opposite effect:",
+      "tier": 3
+     }
+    ]
+   },
+   "c3": {
+    "id": "c3",
+    "verdict": "supported",
+    "sources": [
+     {
+      "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+      "publisher": "Phys.org (University of Zurich release)",
+      "published_date": "2018-10-05",
+      "quote": "the value of the order increased more than four times, from an average of 61 francs to 271 francs.",
+      "tier": 3
+     }
+    ]
+   },
+   "c4": {
+    "id": "c4",
+    "verdict": "supported",
+    "sources": [
+     {
+      "url": "https://phys.org/news/2018-10-small-gifts-boost-business.html",
+      "publisher": "Phys.org (University of Zurich release)",
+      "published_date": "2018-10-05",
+      "quote": "With ordinary employees, however, no effect was seen.",
+      "tier": 3
+     }
+    ]
+   }
+  },
+  "mechanism": {
+   "holds": true,
+   "broken_premise": "",
+   "actual_mechanism": "Vendors do send Diwali gifts to clients, and the people who choose suppliers are a natural target. Experiments show small gifts shift decisions toward the giver even when the recipient knows the intent, especially when a third party (here, the employer) bears the cost. In a field experiment, small gifts at the start of sales negotiations more than doubled average revenue, though they tended to backfire at first meetings, so they work best in existing relationships like the renewal in the post. A hamper does not contractually secure a deal: price, performance and approvals still count, some companies restrict or ban vendor gifts, and some gifts are plain courtesy, so 'every' and 'next year's deal' read as comic exaggeration, not factual claims. I found no India-specific data on how often Diwali hampers affect renewals.",
+   "take_survives": true,
+   "sources": [
+    {
+     "url": "https://ideas.repec.org/p/cpr/ceprdp/9230.html",
+     "published_date": "2012",
+     "quote": "small gifts strongly influence the recipient's behavior in favor of the gift giver"
+    },
+    {
+     "url": "https://ideas.repec.org/p/ces/ceswps/_7070.html",
+     "published_date": "2018",
+     "quote": "small gifts tend to be counterproductive when purchasing and sales agents meet for the first time"
+    },
+    {
+     "url": "https://arrowgifter.com/vendor-procurement-gifting-rules-etiquette-and-best-practices/",
+     "published_date": "08/10/2026 (day/month order not specified)",
+     "quote": "A gift should never create an obligation—or appear capable of influencing a procurement decision."
+    },
+    {
+     "url": "https://corporate.cyrilamarchandblogs.com/2017/10/diwali-gifts-wrapping-bribe/",
+     "published_date": "2017-10-09",
+     "quote": "Gifting per se is not an illegal activity under Indian law."
+    }
+   ]
+  },
+  "text_hash": "0627f005714101f8209e796e4cbdc6d8a3e0d3ef",
+  "at": "2026-12-28T13:09:46.814495+00:00"
+ },
+ "varun": {
+  "pass": true,
+  "score": 4,
+  "misses": [
+   {
+    "where": "slide 3",
+    "line": "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing.",
+    "why": "reads like a study summary; \"a familiar rep's\" and \"Staff gifts\" are stiff, written words",
+    "try": "The Swiss actually ran an experiment on this. A rep the boss already knows sends the boss one small gift, and the orders get over four times bigger. Gifts for the staff? Did nothing."
+   }
+  ],
+  "best": "They go from the vendors to the people who pick the vendors.",
+  "claim": "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+  "wit": "The partnership is up for renewal in March.",
+  "late": true,
+  "passed": true,
+  "text_hash": "0627f005714101f8209e796e4cbdc6d8a3e0d3ef"
+ },
+ "alt_texts": [
+  "Every Diwali hamper a vendor sends to an Indian office is next year's deal, gift-wrapped.",
+  "The week before Diwali, boxes start landing at reception. They go from the vendors to the people who pick the vendors.",
+  "In a Swiss experiment, a familiar rep's small gift to the boss made orders over four times bigger. Staff gifts did nothing. You got a steel bottle.",
+  "Meanwhile, the purchase head can't find his keyboard. His first box is almonds by his monitor. By the fourth box, you can't see the monitor.",
+  "Then comes a hamper with a handwritten note. It's from the same vendor who hasn't replied to your emails. The purchase head didn't even have to email.",
+  "\"Arre, what was the need?\" the purchase head says on every thank-you call, while checking if it'll all fit in the car.",
+  "But he's a good man, so he shares. The soan papdi gets opened for the team, with a loud \"Guys, please have.\"",
+  "And every card says the same warm thing about \"our valued partnership\". The partnership is up for renewal in March.",
+  "That evening, the purchase head made two trips to the parking. You carried your bottle home in one hand."
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_01.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_02.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_03.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_04.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_05.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_06.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_07.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_08.jpg",
+  "https://raw.githubusercontent.com/Merkabah23/ananya-media/main/slides/2026-12-17/slide_09.jpg"
+ ]
 }
